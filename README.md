@@ -20,6 +20,14 @@ for the hard token budget guard.
 
 ## Documentation
 
+- [Live archive](https://brianleach.github.io/dial-mtv/): browse each broadcast's chart and search artists and songs,
+  with links to the moment each entry airs. Built from `site/` and `data/out/dial_mtv_charts.json` on every push to
+  `main` that changes either. To preview locally:
+
+  ```bash
+  mkdir -p _site/data && cp site/* _site/ && cp data/out/dial_mtv_charts.json _site/data/
+  python3 -m http.server -d _site
+  ```
 - [docs/how-it-works.md](docs/how-it-works.md): the stages, what runs locally, caching, fusion rules, limitations.
 - [docs/costs-and-quota.md](docs/costs-and-quota.md): keys, which calls cost tokens, Nexus plan metering, the token
   budget guard, measured cost of one clip.
