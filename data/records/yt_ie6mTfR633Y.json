@@ -1,0 +1,126 @@
+{
+  "source_id": "yt:ie6mTfR633Y",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y",
+  "region": "US",
+  "air_date": "1990-04-16",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": 44.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Slaughter",
+      "song_raw": "Up All Night",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.612,
+      "t": 332.0,
+      "alternatives": [
+        {
+          "artist": "Faster Pussycat",
+          "song": "Cathedral",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Mötley Crüe",
+      "song_raw": "Without You",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 320.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Faster Pussycat",
+      "song_raw": "House of Pain",
+      "extraction_method": "hybrid",
+      "confidence": 0.95,
+      "t": 320.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Madonna",
+      "song_raw": "Vogue",
+      "extraction_method": "hybrid",
+      "confidence": 0.9,
+      "t": 320.0,
+      "alternatives": [
+        {
+          "artist": "Madonna",
+          "song": "Fever",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Tommy Page",
+      "song_raw": "I'll Be Your Everything",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.528,
+      "t": 320.0,
+      "alternatives": [
+        {
+          "artist": "Faster Pussycat",
+          "song": "Bathroom Wall",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Aerosmith",
+      "song_raw": "What It Takes",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 43.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Alice Cooper",
+      "song_raw": "Only My Heart Talking",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.577,
+      "t": 320.0,
+      "alternatives": [
+        {
+          "artist": "Alice Cooper",
+          "song": "Poison",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Danger Danger",
+      "song_raw": "Bang Bang",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.85,
+      "t": 320.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Janet Jackson",
+      "song_raw": "Alright",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.582,
+      "t": 320.0,
+      "alternatives": [
+        {
+          "artist": "Janet Jackson",
+          "song": "Escapade",
+          "support": 1
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,181 @@
+[
+  {
+    "reason": "conflicting_dates",
+    "broadcast_id": "e8678ddd8ab34388",
+    "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+    "chosen": "1993-04-29",
+    "other": [
+      "1993-04-30"
+    ]
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "465454616aef2a92",
+    "entry": {
+      "rank": 2,
+      "artist_raw": "Mötley Crüe",
+      "song_raw": "Don't Go Away Mad (Just Go Away)",
+      "artist_normalized": "Mötley Crüe",
+      "song_normalized": "Don’t Go Away Mad (Just Go Away)",
+      "musicbrainz_id": "bad38f02-f179-4cb5-af07-c0319d082d9d",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.493,
+      "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=840s",
+      "source_timestamp": "00:14:00"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "e8678ddd8ab34388",
+    "entry": {
+      "rank": 4,
+      "artist_raw": "Take That",
+      "song_raw": "Why Can't I Wake Up with You",
+      "artist_normalized": "Take That",
+      "song_normalized": "Why Can’t I Wake Up With You",
+      "musicbrainz_id": "b48b7347-461e-460e-815c-3126fbf73fb3",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "e8678ddd8ab34388",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "Michael Jackson",
+      "song_raw": "Give In to Me",
+      "artist_normalized": "Michael Jackson",
+      "song_normalized": "Give in To Me",
+      "musicbrainz_id": "412d4767-5c64-4f49-956d-ef1bf88c1e5a",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "58d5954634dd56f7",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Slaughter",
+      "song_raw": "Up All Night",
+      "artist_normalized": "Slaughter",
+      "song_normalized": "Up All Night",
+      "musicbrainz_id": "8b46eeec-ef6d-4048-bb77-1e6b08f94396",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.612,
+      "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=332s",
+      "source_timestamp": "00:05:32"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "58d5954634dd56f7",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "Tommy Page",
+      "song_raw": "I'll Be Your Everything",
+      "artist_normalized": "Tommy Page",
+      "song_normalized": "I’ll Be Your Everything",
+      "musicbrainz_id": "1a67fb0c-9ed1-4907-9d19-e984761a04b1",
+      "match_score": 100.0,
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.528,
+      "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+      "source_timestamp": "00:05:20"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "58d5954634dd56f7",
+    "entry": {
+      "rank": 7,
+      "artist_raw": "Alice Cooper",
+      "song_raw": "Only My Heart Talking",
+      "artist_normalized": "Alice Cooper",
+      "song_normalized": "Only My Heart Talkin’",
+      "musicbrainz_id": "432c8de0-6b16-408c-a117-29e1f00359b7",
+      "match_score": 98.8,
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.577,
+      "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+      "source_timestamp": "00:05:20"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "58d5954634dd56f7",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "Janet Jackson",
+      "song_raw": "Alright",
+      "artist_normalized": "Janet Jackson",
+      "song_normalized": "Alright",
+      "musicbrainz_id": "75a35a7e-762c-42a0-9d0d-c73970c7b795",
+      "match_score": 100.0,
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.582,
+      "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+      "source_timestamp": "00:05:20"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "f38aa78b9207fa76",
+    "entry": {
+      "rank": 8,
+      "artist_raw": "Van Halen",
+      "song_raw": "When It's Love",
+      "artist_normalized": "Van Halen",
+      "song_normalized": "When It’s Love",
+      "musicbrainz_id": "ca8bbe5e-cfad-437c-aa3f-c545999d5fde",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "f38aa78b9207fa76",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Rag Doll",
+      "artist_normalized": "Aerosmith",
+      "song_normalized": "Rag Doll",
+      "musicbrainz_id": "9ab7a46b-fa54-44ba-9df3-21b346d35bc9",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "f38aa78b9207fa76",
+    "entry": {
+      "rank": 10,
+      "artist_raw": "Cheap Trick",
+      "song_raw": "Don't Be Cruel",
+      "artist_normalized": "Cheap Trick",
+      "song_normalized": "Don’t Be Cruel",
+      "musicbrainz_id": "7e649eab-a26e-437d-83e4-4916a331ebf1",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+      "source_timestamp": null
+    }
+  }
+]

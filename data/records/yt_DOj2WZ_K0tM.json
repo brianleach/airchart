@@ -1,0 +1,84 @@
+{
+  "source_id": "yt:DOj2WZ_K0tM",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM",
+  "region": "US",
+  "air_date": "1990-06-01",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 2,
+      "artist_raw": "Mötley Crüe",
+      "song_raw": "Don't Go Away Mad (Just Go Away)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.493,
+      "t": 840.0,
+      "alternatives": [
+        {
+          "artist": "Motley Crue",
+          "song": "Don't Go Away Mad",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "artist_raw": "L.A. Guns",
+      "song_raw": "The Ballad Of Jayne",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 638.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "M.C. Hammer",
+      "song_raw": "U Can't Touch This",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 606.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Kiss",
+      "song_raw": "Rise To It",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 561.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Whitesnake",
+      "song_raw": "Now You're Gone",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 306.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Faith No More",
+      "song_raw": "Epic",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 284.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Aerosmith",
+      "song_raw": "What It Takes",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 43.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}
