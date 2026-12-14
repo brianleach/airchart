@@ -106,6 +106,21 @@ that matches nothing stays out of the chart rather than being guessed.
 Placeholder values (`not stated`, `unknown`, `n/a` and similar) are dropped for all three origins. YouTube
 auto-captions emit them whenever a rank was heard but the act was not.
 
+## Where the archive lives
+
+| Path | In git | Why |
+|---|---|---|
+| `data/records/` | yes | one fused record per clip; the paid result, and `export` rebuilds everything from it |
+| `data/out/` | yes | the exported archive: JSON, CSV, SQLite, review queue |
+| `data/cache/` | no | per-stage artifacts, some carry absolute local paths |
+| `data/media/` | no | downloaded video, audio and frames, hundreds of MB |
+| `data/state.sqlite`, `data/spend.sqlite` | no | local run state and the token ledger |
+| `data/candidates.json` | no | the discovery queue, rewritten on every `discover` |
+
+`export` is deterministic: running it twice on the same records produces byte-identical files, so `data/out` only
+changes in git when the records change. Anyone with the repo can rebuild `data/out` from `data/records` with
+`dial-mtv export`, at no token cost.
+
 ## Merge and export
 
 Clips with the same region and a full air date share a `broadcast_id` and are merged, keeping every source.
@@ -114,7 +129,8 @@ Clips without a full date key on their own source, so undated clips never collap
 `data/out/` receives:
 
 - `dial_mtv_charts.json`, `dial_mtv_charts.csv`, `dial_mtv.sqlite`
-- `review_queue.json`, everything below the confidence threshold or in conflict
+- `review_queue.json`, everything below the confidence threshold or in conflict, plus any song that appears at two
+  ranks in one broadcast (`duplicate_song`)
 - `validation.json`, agreement between video-derived and forum-derived entries for the same broadcast
 
 `EXPECTED_RANKS` treats the show as a top 10, so a partial clip reports only the missing ranks within 1 to 10.

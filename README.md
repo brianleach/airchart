@@ -42,8 +42,10 @@ for the hard token budget guard.
 | `python query.py --artist "Metallica"` | query the exported SQLite (also `--song`, `--date 1989-06`, `--rank`, `--region`) | no |
 
 Outputs land in `data/out/`: `dial_mtv_charts.json`, `dial_mtv_charts.csv`, `dial_mtv.sqlite`,
-`review_queue.json` (confidence below 0.75, conflicting dates, rank conflicts, unresolved MusicBrainz) and
-`validation.json` (agreement between video-derived entries and forum entries for the same broadcast).
+`review_queue.json` (confidence below 0.75, conflicting dates, rank conflicts, a song at two ranks, unresolved
+MusicBrainz) and `validation.json` (agreement between video-derived entries and forum entries for the same
+broadcast). `data/out/` and the per-clip records in `data/records/` are tracked in git, so the archive is in the repo
+and `dial-mtv export` rebuilds `data/out/` from the records at no token cost.
 
 ## How extraction works
 
@@ -109,5 +111,5 @@ the only workable default. Override the model variables only when calling Firewo
 uv run pytest
 ```
 
-46 tests, no network and no model calls. See [docs/testing.md](docs/testing.md) for what is covered, the local smoke
+48 tests, no network and no model calls. See [docs/testing.md](docs/testing.md) for what is covered, the local smoke
 test, and how to prove a rerun is cache-served.

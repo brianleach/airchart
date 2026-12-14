@@ -42,7 +42,7 @@ def extract_media(state: State, cand: dict, window: tuple[float, float] | None, 
         log.info("%s: %d of %d frames go to the vision model", sid, len(candidates), len(frames))
         result["vlm"] = vision.read_frames(state, candidates)
         if transcript:
-            result["announcements"] = state.cached(f"announcements_{config.WHISPER_MODEL}", sid,
+            result["announcements"] = state.cached(f"announcements_{config.WHISPER_MODEL}_{audio.PROMPT_VERSION}", sid,
                                                    lambda: audio.announcements(transcript))
     return result
 

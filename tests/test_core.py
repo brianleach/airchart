@@ -150,6 +150,39 @@ def test_placeholder_announcement_and_chyron_are_dropped():
                                "kind": "lower_third"}], [], [], 0.0)) == []
 
 
+def test_same_song_at_two_ranks_goes_to_review(monkeypatch):
+    # Seen on the 1988 clip: a caller's favourite put Aerosmith "Rag Doll" at both rank 9 and rank 10.
+    monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
+                                                              "musicbrainz_id": f"mb:{a}:{s}", "match_score": 99})
+    rec = record("yt:a", "https://www.youtube.com/watch?v=a", "chyron_vlm", "Aerosmith", "Rag Doll", 0.95)
+    rec["entries"].append({"rank": 4, "artist_raw": "Aerosmith", "song_raw": "Rag Doll",
+                           "extraction_method": "audio_transcript", "confidence": 0.9, "t": 80, "alternatives": []})
+    rec["entries"].append({"rank": 5, "artist_raw": "Poison", "song_raw": "Unskinny Bop",
+                           "extraction_method": "chyron_vlm", "confidence": 0.9, "t": 90, "alternatives": []})
+    _, review, _ = build.merge([rec], None)
+    dupes = [r for r in review if r["reason"] == "duplicate_song"]
+    assert [d["ranks"] for d in dupes] == [[3, 4]]
+
+
+def test_announcements_are_cached_under_the_prompt_version(monkeypatch, tmp_path):
+    from dial_mtv import audio, pipeline
+    stages = []
+
+    class RecordingState:
+        def cached(self, stage, key, fn):
+            stages.append(stage)
+            return {"announcements": [], "vj_name": None, "spoken_date_clues": []} if "announce" in stage else (
+                [{"start": 0.0, "end": 1.0, "text": "x"}] if "whisper" in stage else
+                {"path": str(tmp_path / "v.mp4"), "offset": 0.0} if stage == "download" else [])
+
+    monkeypatch.setattr(pipeline.importlib.util, "find_spec", lambda name: True)
+    monkeypatch.setattr(pipeline.media, "extract_audio", lambda v, w: w)
+    monkeypatch.setattr(pipeline.vision, "read_frames", lambda state, frames: [])
+    monkeypatch.setattr(pipeline.textgate, "keep", lambda frames: frames)
+    pipeline.extract_media(RecordingState(), {"source_id": "yt:a", "url": "u"}, None, use_llm=True)
+    assert f"announcements_{config.WHISPER_MODEL}_{audio.PROMPT_VERSION}" in stages
+
+
 def test_undated_forum_charts_stay_separate(monkeypatch):
     monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
                                                               "musicbrainz_id": None, "match_score": None})

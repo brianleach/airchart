@@ -194,12 +194,18 @@ Aerosmith "Rag Doll", and the chyron at 12:50 then anchored to it. The actual ra
 its chyron at 12:20 was read correctly, and the auto-captions list it at rank 10, but captions carry no timestamp so
 the chyron could not anchor to them, and the higher confidence Aerosmith cluster won.
 
-Two separate gaps, neither fixed yet:
+Two separate gaps, both now fixed:
 
-- A caller's request or favourite can be read as a chart position. The announcement prompt already excludes "redial"
-  positions but not caller segments.
-- A song can appear at two ranks and nothing flags it. A duplicate act and title across ranks in one broadcast should
-  go to the review queue.
+- The announcement prompt now says a caller's favourite is not a countdown position, and that a rank whose act the VJ
+  does not name is skipped. `audio.PROMPT_VERSION` is part of the announcements cache key, so the change took effect
+  without clearing the cache by hand.
+- A song at two ranks in one broadcast now goes to the review queue as `duplicate_song`.
+
+Rerunning the clip cost 4,288 tokens, one announcements call, since frames, triage and Whisper were cached. The new
+prompt returned no announcements at all for this clip, which is correct: the only ranked sentence never names the act.
+The chart now reads rank 8 Van Halen, rank 9 Aerosmith "Rag Doll", rank 10 Cheap Trick "Don't Be Cruel", matching the
+transcript and the chyrons. All three sit at 0.5 confidence because they rest on auto-captions alone, so they are in
+the review queue rather than presented as certain.
 
 ## 11. Things that did not work as expected
 
