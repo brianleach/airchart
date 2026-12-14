@@ -8,7 +8,9 @@ from pydantic import BaseModel, Field
 from . import config, llm
 from .state import State
 
-PROMPT_VERSION = "v1"
+# Bumped whenever the prompt or the reasoning setting changes: the batch cache key is this plus the frame bytes,
+# so stale readings from an earlier prompt or effort are never reused.
+PROMPT_VERSION = "v2"
 
 
 class FrameReading(BaseModel):
@@ -57,6 +59,8 @@ def read_batch(frames: list[dict]) -> dict:
         content.append({"type": "text", "text": f"Frame {i} at {f['t']:.0f}s ({label}):"})
         content.append(llm.image_block(Path(f["path"])))
     content.append({"type": "text", "text": f"Report one entry per frame, indices 0-{len(frames) - 1}."})
+    # Degraded VHS text needs deliberation: with reasoning off, the router's cheaper model returned partial or
+    # wrong artist names on a chyron it reads correctly otherwise. max_tokens is large enough to absorb the thinking.
     return llm.structured(config.VISION_MODEL, SYSTEM, content, FrameBatch, effort="low").model_dump()
 
 
