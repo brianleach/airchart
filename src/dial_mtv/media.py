@@ -1,0 +1,92 @@
+"""Download, audio extraction and frame sampling with yt-dlp and ffmpeg."""
+
+import re
+import subprocess
+from pathlib import Path
+
+from yt_dlp import YoutubeDL
+from yt_dlp.utils import download_range_func
+
+from . import config
+
+WINDOW_PAD_S = 60
+
+
+def download(url: str, dest: Path, window: tuple[float, float] | None) -> dict:
+    """Fetch at most 480p (VHS sources hold nothing above that), only the countdown window when triage found one."""
+    dest.mkdir(parents=True, exist_ok=True)
+    opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "noprogress": True,
+        "format": "bv*[height<=480]+ba/b[height<=480]/bv*+ba/b",
+        "merge_output_format": "mp4",
+        "outtmpl": str(dest / "video.%(ext)s"),
+    }
+    offset = 0.0
+    if window:
+        offset = max(0.0, window[0] - WINDOW_PAD_S)
+        opts["download_ranges"] = download_range_func(None, [(offset, window[1] + WINDOW_PAD_S)])
+    with YoutubeDL(opts) as ydl:
+        ydl.download([url])
+    files = [p for p in dest.glob("video.*") if p.suffix not in {".part", ".ytdl"}]
+    if not files:
+        raise RuntimeError(f"yt-dlp produced no file for {url}")
+    return {"path": str(files[0]), "offset": offset}
+
+
+def run(cmd: list[str]) -> subprocess.CompletedProcess:
+    proc = subprocess.run(cmd, capture_output=True, text=True)
+    if proc.returncode != 0:
+        raise RuntimeError(f"{cmd[0]} failed: {proc.stderr[-2000:]}")
+    return proc
+
+
+def extract_audio(video: Path, out: Path) -> Path:
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vn", "-ac", "1", "-ar", "16000", str(out)])
+    return out
+
+
+def lower_third_frames(video: Path, out_dir: Path) -> list[dict]:
+    """Sample every FRAME_INTERVAL_S and crop the lower third, dropping frames with no visible change.
+
+    The uncropped frame at each sample time is kept on disk as full_path: a recap slate scrolls past the crop, so
+    vision re-reads the full frame wherever the crop shows a countdown graphic."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    keep = 1 - config.LOWER_THIRD
+    graph = (
+        f"[0:v]fps=1/{config.FRAME_INTERVAL_S},split[a][b];"
+        f"[a]crop=iw:ih*{config.LOWER_THIRD}:0:ih*{keep},mpdecimate=hi=64*48:lo=64*24:frac=0.33[lt];"
+        "[b]scale=640:-2[full]"
+    )
+    # After the fps filter the output time base is FRAME_INTERVAL_S, so -frame_pts numbers frames in those units.
+    common = ["-fps_mode", "vfr", "-frame_pts", "1", "-q:v", "3"]
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-filter_complex", graph,
+         "-map", "[lt]", *common, str(out_dir / "lt_%08d.jpg"),
+         "-map", "[full]", *common, str(out_dir / "full_%08d.jpg")])
+    frames = []
+    for p in sorted(out_dir.glob("lt_*.jpg")):
+        n = p.stem.split("_")[1]
+        frames.append({"path": str(p), "full_path": str(out_dir / f"full_{n}.jpg"),
+                       "t": int(n) * config.FRAME_INTERVAL_S, "kind": "lower_third"})
+    return frames
+
+
+SHOWINFO_T = re.compile(r"pts_time:([0-9.]+)")
+
+
+def scene_frames(video: Path, out_dir: Path) -> list[dict]:
+    """Full frames at hard cuts, to catch full-screen countdown recap slates the lower-third crop would miss."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    vf = f"select='gt(scene,{config.SCENE_THRESHOLD})',scale=640:-2,showinfo"
+    proc = run(["ffmpeg", "-y", "-i", str(video), "-vf", vf, "-fps_mode", "vfr", "-q:v", "3",
+                str(out_dir / "sc_%06d.jpg")])
+    times = [float(m.group(1)) for line in proc.stderr.splitlines() if "showinfo" in line and (m := SHOWINFO_T.search(line))]
+    files = sorted(out_dir.glob("sc_*.jpg"))
+    frames, last = [], float("-inf")
+    for p, t in zip(files, times, strict=True):
+        # VHS tracking noise reads as a cut; one full frame per SCENE_MIN_GAP_S is enough to catch a slate.
+        if t - last >= config.SCENE_MIN_GAP_S:
+            frames.append({"path": str(p), "t": t, "kind": "full_frame"})
+            last = t
+    return frames

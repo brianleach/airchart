@@ -1,0 +1,169 @@
+import json
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
+
+from dial_mtv import build, config, discover, media
+from dial_mtv.dates import parse_date
+from dial_mtv.fuse import fuse, observations
+from dial_mtv.pipeline import choose_date
+from dial_mtv.resolve import best_match, clean_ocr, fold
+from dial_mtv.state import State
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Dial MTV - rank 9 to 2 - June 1st 1990", "1990-06-01"),
+    ("Faster Pussycat - Dial MTV 4/16/90", "1990-04-16"),
+    ("MTV Europe - Dial MTV hosted by Rebecca de Ruvo (April 29, 1993)", "1993-04-29"),
+    ("Dial MTV promo (1990.11.11)", "1990-11-11"),
+    ("Dial MTV October 1989", "1989-10"),
+    ("Dial MTV (1993)", "1993"),
+    ("Dial MTV 2023 reunion", None),
+])
+def test_parse_date(text, expected):
+    assert parse_date(text) == expected
+
+
+def test_classify_rejects_reactions_and_keeps_title_matches():
+    assert discover.classify("Dial MTV reaction!", "", 300) == (False, "negative keyword in title")
+    assert discover.classify("Dial MTV (1993)", "", 46) == (True, "title match")
+    assert discover.classify("MTV 1989", "taped off dial mtv", 600) == (True, "description match")
+    assert discover.classify("Dial MTV", "", 10)[0] is False
+
+
+def test_state_caches_and_records_failure(tmp_path):
+    s = State(tmp_path / "s.sqlite", tmp_path / "cache")
+    calls = []
+    assert s.cached("stage", "k", lambda: calls.append(1) or {"v": 1}) == {"v": 1}
+    assert s.cached("stage", "k", lambda: calls.append(1) or {"v": 2}) == {"v": 1}
+    assert calls == [1]
+    with pytest.raises(ValueError):
+        s.cached("stage", "bad", lambda: (_ for _ in ()).throw(ValueError("boom")))
+    assert s.failures() == [("stage", "bad", "ValueError: boom")]
+
+
+def test_broadcast_id_keeps_undated_clips_apart():
+    assert build.broadcast_id("US", "1990-06-01", "yt:a") == build.broadcast_id("US", "1990-06-01", "yt:b")
+    assert build.broadcast_id("US", "1990-06", "yt:a") != build.broadcast_id("US", "1990-06", "yt:b")
+    assert build.broadcast_id("US", None, "yt:a") != build.broadcast_id("US", None, "yt:b")
+
+
+def test_clean_ocr_fixes_vhs_digits_only_inside_words():
+    assert clean_ocr("M0TLEY CRUE") == "MOTLEY CRUE"
+    assert clean_ocr("UB40") == "UB40"
+    assert clean_ocr("GUNS N ROSES") == "GUNS N' Roses"
+    assert fold("Mötley Crüe") == fold("MOTLEY CRUE")
+
+
+def rec(title, artist, year, rid="x"):
+    return {"id": rid, "title": title, "first-release-date": f"{year}-01-01",
+            "artist-credit": [{"name": artist, "joinphrase": ""}]}
+
+
+def test_best_match_prefers_period_release_and_rejects_weak_matches():
+    recs = [rec("Dr. Feelgood", "Mötley Crüe", 2005, "late"), rec("Dr. Feelgood", "Mötley Crüe", 1989, "orig")]
+    m = best_match("MOTLEY CRUE", "DR FEELGOOD", recs)
+    assert m["musicbrainz_id"] == "orig" and m["artist_normalized"] == "Mötley Crüe"
+    assert best_match("Metallica", "One", [rec("Enter Sandman", "Metallica", 1991)]) is None
+    assert best_match("Faster Pussycat", "House of Pain", [rec("House of Pain", "Faster Pussycat", 2001, "re")])["musicbrainz_id"] == "re"
+    assert best_match("White Snake", "Now You're Gone", [rec("Now You’re Gone", "Whitesnake", 1990)]) is not None
+
+
+def obs(rank, artist, song, conf, origin, t=0.0):
+    return {"rank": rank, "artist": artist, "song": song, "conf": conf, "origin": origin, "t": t}
+
+
+def test_fuse_majority_and_hybrid():
+    out = fuse([
+        obs(1, "Warrant", "Cherry Pie", 0.9, "lower_third", 100),
+        obs(1, "Warrant", "Cherry Pie", 0.8, "lower_third", 102),
+        obs(1, "Poison", "Unskinny Bop", 0.3, "lower_third", 104),
+        obs(1, "Warrant", "Cherry Pi", 0.7, "whisper", 95),
+        obs(2, "Poison", "Unskinny Bop", 0.6, "captions", 50),
+    ])
+    first, second = out
+    assert (first["artist_raw"], first["extraction_method"], first["t"]) == ("Warrant", "hybrid", 95)
+    assert first["alternatives"] == [{"artist": "Poison", "song": "Unskinny Bop", "support": 1}]
+    assert second["extraction_method"] == "audio_transcript" and second["confidence"] == 0.6
+
+
+def test_unnumbered_chyron_takes_rank_from_matching_announcement():
+    vlm = [
+        {"rank": None, "artist": "Aerosmith", "song": "What It Takes", "t": 70, "legibility": 0.95, "kind": "lower_third"},
+        {"rank": None, "artist": "Great White", "song": "Babe I'm Gonna Leave You", "t": 30, "legibility": 0.9, "kind": "lower_third"},
+        {"rank": None, "artist": "Aerosmith", "song": "What It Takes", "t": 900, "legibility": 0.9, "kind": "lower_third"},
+    ]
+    spoken = [{"rank": 8, "artist": "Aerosmith's", "song": "What It Takes", "seconds": 47, "confidence": 0.8}]
+    obs = observations(vlm, spoken, [], offset=100)
+    assert sorted((o["origin"], o["rank"], o["t"]) for o in obs) == [("lower_third", 8, 170), ("whisper", 8, 147)]
+    (entry,) = fuse(obs)
+    assert (entry["artist_raw"], entry["extraction_method"]) == ("Aerosmith", "hybrid")
+
+
+def test_choose_date_prefers_onscreen_full_date_and_flags_conflicts():
+    triage = {"regex_date": "1990-06", "air_date": "1991-02-02", "date_source": "transcript"}
+    date, kind, conflicts = choose_date(triage, [{"onscreen_date": "June 1, 1990"}])
+    assert (date, kind) == ("1990-06-01", "exact")
+    assert conflicts == ["1991-02-02"]
+
+
+def record(sid, url, method, artist, song, conf, date="1990-06-01"):
+    return {"source_id": sid, "source_type": "youtube", "source_url": url, "region": "US", "air_date": date,
+            "date_confidence": "inferred_from_title", "date_conflicts": [], "vj": None,
+            "source_timestamp_start": None, "notes": [],
+            "entries": [{"rank": 3, "artist_raw": artist, "song_raw": song, "extraction_method": method,
+                         "confidence": conf, "t": 61, "alternatives": []}]}
+
+
+def test_merge_combines_clips_and_flags_rank_conflicts(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
+                                                              "musicbrainz_id": None, "match_score": None})
+    a = record("yt:a", "https://www.youtube.com/watch?v=a", "chyron_vlm", "Poison", "Unskinny Bop", 0.9)
+    b = record("yt:b", "https://www.youtube.com/watch?v=b", "forum_text", "Poison", "Unskinny Bop", 0.9)
+    c = record("yt:c", "https://www.youtube.com/watch?v=c", "chyron_vlm", "Warrant", "Cherry Pie", 0.5)
+    out, review, validation = build.merge([a, b, c], None)
+    assert len(out) == 1
+    b0 = out[0]
+    assert [s["source_id"] for s in b0["sources"]] == ["yt:a", "yt:b", "yt:c"]
+    e = b0["entries"][0]
+    assert e["source_url"] == "https://www.youtube.com/watch?v=a&t=61s" and e["confidence"] == 1.0
+    assert "missing ranks 1, 2, 4" in b0["notes"]
+    assert validation["compared"] == 1 and validation["agreement_rate"] == 1.0
+    assert [r["reason"] for r in review] == ["rank_conflict", "unresolved_musicbrainz"]
+
+
+def test_undated_forum_charts_stay_separate(monkeypatch):
+    monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
+                                                              "musicbrainz_id": None, "match_score": None})
+    a = record("forum:k:0:0", "f.txt", "forum_text", "Poison", "Unskinny Bop", 0.9, date="1990-06")
+    b = record("forum:k:0:1", "f.txt", "forum_text", "Warrant", "Cherry Pie", 0.9, date="1990-06")
+    out, _, _ = build.merge([a, b], None)
+    assert len(out) == 2
+
+
+def test_export_writes_all_formats(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "DATA", tmp_path)
+    monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
+                                                              "musicbrainz_id": "mb", "match_score": 99})
+    (tmp_path / "records").mkdir()
+    (tmp_path / "records" / "a.json").write_text(json.dumps(
+        record("yt:a", "https://www.youtube.com/watch?v=a", "chyron_vlm", "Poison", "Unskinny Bop", 0.9)))
+    summary = build.export(None, tmp_path / "out")
+    assert summary["broadcasts"] == 1 and summary["entries"] == 1
+    for name in ["dial_mtv_charts.json", "dial_mtv_charts.csv", "dial_mtv.sqlite", "review_queue.json"]:
+        assert (tmp_path / "out" / name).exists()
+    assert "Unskinny Bop" in (tmp_path / "out" / "dial_mtv_charts.csv").read_text()
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")
+def test_lower_third_frames_carry_video_time(tmp_path):
+    video = tmp_path / "v.mp4"
+    # A color change every 4 s: mpdecimate should keep only frames where the picture changes.
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=red:s=320x240:d=4:r=25",
+                    "-f", "lavfi", "-i", "color=c=blue:s=320x240:d=4:r=25", "-filter_complex",
+                    "[0:v][1:v]concat=n=2:v=1", str(video)], check=True)
+    frames = media.lower_third_frames(video, tmp_path / "frames")
+    assert [f["t"] for f in frames] == [0.0, 4.0]
+    assert all(Path(f["full_path"]).exists() for f in frames)

@@ -1,0 +1,123 @@
+"""Per-candidate orchestration: triage, then media extraction, then a fused per-video record."""
+
+import importlib.util
+import json
+import logging
+from pathlib import Path
+
+from . import audio, config, media, vision
+from .dates import is_full_date, parse_date
+from .fuse import fuse, observations
+from .state import State
+from .triage import triage_one
+
+log = logging.getLogger(__name__)
+RECORDS = config.DATA / "records"
+
+
+def media_dir(sid: str) -> Path:
+    return config.MEDIA / sid.replace(":", "_")
+
+
+def extract_media(state: State, cand: dict, window: tuple[float, float] | None, use_llm: bool) -> dict:
+    sid, url = cand["source_id"], cand["url"]
+    d = media_dir(sid)
+    dl = state.cached("download", sid, lambda: media.download(url, d / "video", window))
+    video = Path(dl["path"])
+
+    transcript: list[dict] = []
+    if importlib.util.find_spec("faster_whisper"):
+        wav = d / "audio.wav"
+        transcript = state.cached(f"whisper_{config.WHISPER_MODEL}", sid,
+                                  lambda: audio.transcribe(str(media.extract_audio(video, wav))))
+    else:
+        log.warning("faster-whisper not installed (uv sync --extra audio); skipping audio for %s", sid)
+
+    frames = state.cached("frames", sid, lambda: media.lower_third_frames(video, d / "frames")
+                          + media.scene_frames(video, d / "frames"))
+    result = {"offset": dl["offset"], "frames": len(frames), "transcript_segments": len(transcript),
+              "vlm": [], "announcements": {"announcements": [], "vj_name": None, "spoken_date_clues": []}}
+    if use_llm:
+        result["vlm"] = vision.read_frames(state, frames)
+        if transcript:
+            result["announcements"] = state.cached(f"announcements_{config.WHISPER_MODEL}", sid,
+                                                   lambda: audio.announcements(transcript))
+    return result
+
+
+def choose_date(triage: dict, vlm: list[dict]) -> tuple[str | None, str, list[str]]:
+    onscreen = [p for r in vlm if r.get("onscreen_date") and (p := parse_date(r["onscreen_date"]))]
+    candidates = []
+    if onscreen:
+        candidates.append((max(onscreen, key=onscreen.count), "exact"))
+    if triage.get("regex_date"):
+        candidates.append((triage["regex_date"], "inferred_from_title"))
+    if triage.get("air_date"):
+        kind = "inferred_from_title" if triage["date_source"] in ("title", "description") else "inferred_from_context"
+        candidates.append((triage["air_date"], kind))
+    if not candidates:
+        return None, "unknown", []
+    # Prefer a full date at the strongest evidence level, then any partial date.
+    full = [c for c in candidates if is_full_date(c[0])]
+    value, kind = (full or candidates)[0]
+    distinct = sorted({c[0] for c in candidates})
+    conflicts = [v for v in distinct if not (value.startswith(v) or v.startswith(value))]
+    return value, kind, conflicts
+
+
+def infer_region(triage: dict, air_date: str | None) -> tuple[str, bool]:
+    if triage.get("region") in ("US", "EU"):
+        return triage["region"], False
+    if air_date and int(air_date[:4]) >= 1992:
+        return "EU", True
+    return "US", True
+
+
+def process(state: State, cand: dict, use_llm: bool = True) -> dict | None:
+    sid = cand["source_id"]
+    triage = triage_one(state, cand) if use_llm else None
+    manual = cand.get("manual", False)
+    if triage and not manual and not (triage["contains_dial_mtv"] and triage["worth_media_extraction"]):
+        if triage["contains_dial_mtv"] and triage["preliminary_entries"]:
+            log.info("%s: no media extraction; keeping %d entries from text", sid, len(triage["preliminary_entries"]))
+            return make_record(cand, triage, None, observations([], [], triage["preliminary_entries"], 0.0), [], None)
+        log.info("%s: triage says skip (%s)", sid, triage["segment_kind"])
+        return None
+    window = None
+    if triage and triage.get("countdown_start_seconds") is not None and triage.get("countdown_end_seconds"):
+        window = (triage["countdown_start_seconds"], triage["countdown_end_seconds"])
+    m = extract_media(state, cand, window, use_llm)
+    if not use_llm:
+        return {"source_id": sid, "media": {k: v for k, v in m.items() if k != "vlm"}}
+
+    obs = observations(m["vlm"], m["announcements"]["announcements"], triage["preliminary_entries"], m["offset"])
+    return make_record(cand, triage, window, obs, m["vlm"], m["announcements"].get("vj_name"))
+
+
+def make_record(cand: dict, triage: dict, window: tuple[float, float] | None, obs: list[dict], vlm: list[dict],
+                spoken_vj: str | None) -> dict:
+    sid = cand["source_id"]
+    air_date, date_conf, conflicts = choose_date(triage, vlm)
+    region, region_inferred = infer_region(triage, air_date)
+    notes = []
+    if region_inferred:
+        notes.append("region inferred")
+    if conflicts:
+        notes.append(f"conflicting date evidence: {', '.join(conflicts)}")
+    record = {
+        "source_id": sid,
+        "source_type": cand["source_type"],
+        "source_url": cand["url"],
+        "region": region,
+        "air_date": air_date,
+        "date_confidence": date_conf,
+        "date_conflicts": conflicts,
+        "vj": triage.get("vj") or spoken_vj,
+        "source_timestamp_start": window[0] if window else None,
+        "segment_kind": triage["segment_kind"],
+        "entries": fuse(obs),
+        "notes": notes,
+    }
+    RECORDS.mkdir(parents=True, exist_ok=True)
+    (RECORDS / f"{sid.replace(':', '_')}.json").write_text(json.dumps(record, indent=2, ensure_ascii=False))
+    return record
