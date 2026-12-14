@@ -8,14 +8,28 @@ with a source link (and timestamp, where known) on every entry.
 
 ```bash
 uv sync --extra audio            # Python 3.12; the audio extra installs faster-whisper
-ant auth login                   # or export ANTHROPIC_API_KEY=...
+nexus opencode on                # or put FIREWORKS_API_KEY=fw_... in .env
 ```
 
 `ffmpeg` must be on PATH.
 
+Most users run this on a Fireworks Nexus plan rather than per-token API billing. On a Nexus plan only the triage,
+frame OCR and rank extraction calls are paid, and they draw on the plan allowance; download, Whisper and frame
+sampling are local and free. See [docs/costs-and-quota.md](docs/costs-and-quota.md) for how the plan meters usage and
+for the hard token budget guard.
+
+## Documentation
+
+- [docs/how-it-works.md](docs/how-it-works.md): the stages, what runs locally, caching, fusion rules, limitations.
+- [docs/costs-and-quota.md](docs/costs-and-quota.md): keys, which calls cost tokens, Nexus plan metering, the token
+  budget guard, measured cost of one clip.
+- [docs/findings.md](docs/findings.md): what was measured on real footage, including the local model bake off, the
+  text gate, and the router behaviour that produced wrong chyrons.
+- [docs/testing.md](docs/testing.md): unit tests, local smoke tests, and how to prove a rerun is cache-served.
+
 ## Pipeline
 
-| Command | Stage | Needs Claude |
+| Command | Stage | Needs a model |
 |---|---|---|
 | `dial-mtv discover` | YouTube and Internet Archive search, keyword filter, writes `data/candidates.json` | no |
 | `dial-mtv add URL...` | add known URLs as candidates (always processed) | no |
@@ -28,42 +42,59 @@ ant auth login                   # or export ANTHROPIC_API_KEY=...
 | `python query.py --artist "Metallica"` | query the exported SQLite (also `--song`, `--date 1989-06`, `--rank`, `--region`) | no |
 
 Outputs land in `data/out/`: `dial_mtv_charts.json`, `dial_mtv_charts.csv`, `dial_mtv.sqlite`,
-`review_queue.json` (confidence below 0.75, conflicting dates, rank conflicts, unresolved MusicBrainz) and
-`validation.json` (agreement between video-derived entries and forum entries for the same broadcast).
+`review_queue.json` (confidence below 0.75, conflicting dates, rank conflicts, a song at two ranks, unresolved
+MusicBrainz) and `validation.json` (agreement between video-derived entries and forum entries for the same
+broadcast). `data/out/` and the per-clip records in `data/records/` are tracked in git, so the archive is in the repo
+and `dial-mtv export` rebuilds `data/out/` from the records at no token cost.
 
 ## How extraction works
 
-- **Triage** reads title, description, chapters and YouTube auto-captions with Claude Sonnet and decides whether the
-  upload holds countdown footage, the countdown window, region, VJ, a date with its evidence, and any ranks already
-  stated. Only the countdown window (plus 60 s each side) is downloaded, at 480p or less.
-- **Audio**: faster-whisper transcribes the clip; segments near rank cues ("number six", "top two") go to Claude to
-  pull out each announced position.
-- **Frames**: one lower-third crop (bottom 35%) every 2 s, plus full frames at hard cuts (at most one per 6 s) to catch
-  recap slates. `mpdecimate` drops only frames with no visible change (freeze frames, held slates); on moving VHS
-  footage it keeps nearly every crop, so a 19-minute clip yields about 650 frames, or 66 Claude Haiku calls of 10.
-- **Chyrons without numbers**: on the 1990 US show the music-video chyron names artist and song but not the rank,
-  which only the VJ says. An unnumbered chyron that matches an announcement and appears within 6 minutes after it
-  takes that rank and confirms the entry (`hybrid`).
-- **Fusion** votes per rank across chyrons, Whisper and captions; agreement between visual and audio evidence makes an
-  entry `hybrid` and raises its confidence.
-- **Merge**: clips with the same region and full air date share a `broadcast_id` and are merged, keeping every source.
-  Clips without a full date key on their own source, so undated clips never collapse together.
+Short version, with the details in [docs/how-it-works.md](docs/how-it-works.md):
+
+- **Triage** reads title, description, chapters and YouTube auto-captions and decides whether the upload holds
+  countdown footage, which window to download, the date, region and VJ. Only the window plus 60 s each side is
+  downloaded, at 480p or less.
+- **Local media**: faster-whisper transcribes the clip, then ffmpeg samples one lower-third crop every 2 s plus full
+  frames at hard cuts. No model calls, no cost.
+- **Text gate**: lower-third frames with no shadowed static text are dropped before the vision call, about 70% of them
+  on a typical broadcast. Full-screen frames always pass, because rank bugs are drawn there.
+- **Frame OCR**: the remaining frames go to the vision model in batches of 10, with reasoning on. A 19 minute clip is
+  about 27 calls instead of 66 without the gate.
+- **Chyrons without numbers**: on the 1990 US show the music-video chyron names artist and song but not the rank, which
+  only the VJ says. An unnumbered chyron takes a rank only when it matches a spoken announcement within 30 s before to
+  6 minutes after it. Rank is never inferred from position.
+- **Fusion**: votes per rank across chyrons, Whisper and captions; visual plus audio agreement makes an entry `hybrid`.
+- **Merge**: clips with the same region and full air date share a `broadcast_id`; clips without a full date key on
+  their own source, so undated clips never collapse together.
 
 ## Caching and resume
 
 Every stage writes its artifact to `data/cache/<stage>/` and records it in `data/state.sqlite`. Reruns skip
-finished stages, so an interrupted run resumes without re-downloading or re-calling the API. VLM batches are keyed by a
-hash of the frame bytes. MusicBrainz responses are cached in `data/cache/musicbrainz.sqlite` and requests are spaced
-1.1 s apart with backoff on 503.
+finished stages, so an interrupted run resumes without re-downloading or re-calling the model. Vision batches are keyed
+by `PROMPT_VERSION` plus a hash of the frame bytes, so bump the version when the prompt or reasoning setting changes.
+MusicBrainz responses are cached in `data/cache/musicbrainz.sqlite` and requests are spaced 1.1 s apart with backoff
+on 503.
 
 ## Configuration
 
 | Variable | Default |
 |---|---|
-| `DIAL_MTV_TEXT_MODEL` | `claude-sonnet-5-5` |
-| `DIAL_MTV_VISION_MODEL` | `claude-haiku-5-5` |
+| `DIAL_MTV_PROVIDER` | `fireworks` (`anthropic` to call Claude directly) |
+| `DIAL_MTV_TEXT_MODEL` | `auto` (`claude-sonnet-5-5` when the provider is `anthropic`) |
+| `DIAL_MTV_VISION_MODEL` | `auto` (`claude-haiku-5-5` when the provider is `anthropic`) |
+| `DIAL_MTV_FIREWORKS_BASE_URL` | `https://api.fireworks.ai/inference/v1` |
+| `DIAL_MTV_NEXUS_CONFIG` | `~/.config/opencode/opencode.json` |
 | `DIAL_MTV_WHISPER_MODEL` | `large-v3` (`small` is much faster on CPU and still hears most rank announcements) |
 | `DIAL_MTV_HOME` | current directory |
+| `DIAL_MTV_TOKEN_BUDGET` | `50000` tokens, across all runs |
+
+Every paid model call is logged to `data/spend.sqlite` (`dial-mtv spend` shows it), and a call is refused before it is
+sent once the total reaches `DIAL_MTV_TOKEN_BUDGET`. The ledger persists, so restarting a batch never resets it. A
+refusal stops the whole batch rather than failing each remaining clip. One measured 19-minute clip cost 118,900 tokens
+after the text gate, so size the budget to the number of clips in the batch.
+
+Nexus tokens reach the Nexus router only: a pinned Fireworks model id is rejected with `403 FORBIDDEN`, so `auto` is
+the only workable default. Override the model variables only when calling Fireworks with a full account key.
 
 ## Differences from the PRD
 
@@ -79,3 +110,6 @@ hash of the frame bytes. MusicBrainz responses are cached in `data/cache/musicbr
 ```bash
 uv run pytest
 ```
+
+48 tests, no network and no model calls. See [docs/testing.md](docs/testing.md) for what is covered, the local smoke
+test, and how to prove a rerun is cache-served.

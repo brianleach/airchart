@@ -124,6 +124,12 @@ def merge(records: list[dict], state: State) -> tuple[list[dict], list[dict], di
                 review.append({"reason": "low_confidence", "broadcast_id": b["broadcast_id"], "entry": e})
             elif e["musicbrainz_id"] is None:
                 review.append({"reason": "unresolved_musicbrainz", "broadcast_id": b["broadcast_id"], "entry": e})
+        # A video holds one position per countdown, so the same song at two ranks means at least one is misread.
+        for i, a in enumerate(entries):
+            for later in entries[i + 1 :]:
+                if same_song(a, later):
+                    review.append({"reason": "duplicate_song", "broadcast_id": b["broadcast_id"],
+                                   "ranks": [a["rank"], later["rank"]], "candidates": [a, later]})
     out.sort(key=lambda b: (b["air_date"] or "9999", b["region"], b["broadcast_id"]))
     validation["agreement_rate"] = round(validation["agreed"] / validation["compared"], 3) if validation["compared"] else None
     return out, review, validation

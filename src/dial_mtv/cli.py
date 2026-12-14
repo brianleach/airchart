@@ -4,7 +4,7 @@ import argparse
 import json
 import logging
 
-from . import build, discover, forum, pipeline
+from . import build, discover, forum, pipeline, spend
 from .state import State
 
 log = logging.getLogger("dial_mtv")
@@ -20,6 +20,8 @@ def run_candidates(state: State, ids: list[str] | None, use_llm: bool) -> list[d
             if rec:
                 results.append(rec)
                 log.info("%s: %d entries", cand["source_id"], len(rec.get("entries", [])))
+        except spend.BudgetExceeded:
+            raise  # every later candidate would hit the same wall; stop the batch instead of logging each one
         except Exception as exc:  # one bad upload must not stop the batch; the state DB records the failure
             log.error("%s failed: %s", cand["source_id"], exc)
     return results
@@ -44,6 +46,7 @@ def main(argv: list[str] | None = None) -> None:
     r = sub.add_parser("run", help="end to end on given URLs: add, extract, export")
     r.add_argument("urls", nargs="+")
     sub.add_parser("status", help="list failed stages")
+    sub.add_parser("spend", help="tokens used against DIAL_MTV_TOKEN_BUDGET, by call type")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(message)s")
     for noisy in ("httpx", "httpx2", "urllib3", "requests_cache", "faster_whisper"):
@@ -69,3 +72,5 @@ def main(argv: list[str] | None = None) -> None:
     elif args.cmd == "status":
         for stage, key, err in state.failures():
             print(f"{stage}\t{key}\t{err}")
+    elif args.cmd == "spend":
+        print(json.dumps(spend.summary(), indent=2))

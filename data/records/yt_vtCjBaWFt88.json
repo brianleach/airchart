@@ -1,0 +1,42 @@
+{
+  "source_id": "yt:vtCjBaWFt88",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+  "region": "US",
+  "air_date": "1988-08-15",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 8,
+      "artist_raw": "Van Halen",
+      "song_raw": "When It's Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Rag Doll",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Cheap Trick",
+      "song_raw": "Don't Be Cruel",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

@@ -134,6 +134,55 @@ def test_merge_combines_clips_and_flags_rank_conflicts(tmp_path, monkeypatch):
     assert [r["reason"] for r in review] == ["rank_conflict", "unresolved_musicbrainz"]
 
 
+def test_placeholder_caption_entry_never_reaches_the_chart():
+    # Seen in the June 1 1990 clip: auto-captions heard "number nine" but no act, and "not stated" became a song.
+    prelim = [{"rank": 9, "artist": "not stated", "song": "not stated", "evidence_seconds": None},
+              {"rank": 4, "artist": "MC Hammer", "song": "U Can't Touch This", "evidence_seconds": 606}]
+    out = fuse(observations([], [], prelim, 0.0))
+    assert [e["rank"] for e in out] == [4]
+    assert out[0]["artist_raw"] == "MC Hammer"
+
+
+def test_placeholder_announcement_and_chyron_are_dropped():
+    assert fuse(observations([], [{"rank": 3, "artist": "Unknown", "song": "unknown", "seconds": 10,
+                                   "confidence": 0.9}], [], 0.0)) == []
+    assert fuse(observations([{"rank": 5, "artist": "", "song": "Rise To It", "t": 0, "legibility": 0.9,
+                               "kind": "lower_third"}], [], [], 0.0)) == []
+
+
+def test_same_song_at_two_ranks_goes_to_review(monkeypatch):
+    # Seen on the 1988 clip: a caller's favourite put Aerosmith "Rag Doll" at both rank 9 and rank 10.
+    monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
+                                                              "musicbrainz_id": f"mb:{a}:{s}", "match_score": 99})
+    rec = record("yt:a", "https://www.youtube.com/watch?v=a", "chyron_vlm", "Aerosmith", "Rag Doll", 0.95)
+    rec["entries"].append({"rank": 4, "artist_raw": "Aerosmith", "song_raw": "Rag Doll",
+                           "extraction_method": "audio_transcript", "confidence": 0.9, "t": 80, "alternatives": []})
+    rec["entries"].append({"rank": 5, "artist_raw": "Poison", "song_raw": "Unskinny Bop",
+                           "extraction_method": "chyron_vlm", "confidence": 0.9, "t": 90, "alternatives": []})
+    _, review, _ = build.merge([rec], None)
+    dupes = [r for r in review if r["reason"] == "duplicate_song"]
+    assert [d["ranks"] for d in dupes] == [[3, 4]]
+
+
+def test_announcements_are_cached_under_the_prompt_version(monkeypatch, tmp_path):
+    from dial_mtv import audio, pipeline
+    stages = []
+
+    class RecordingState:
+        def cached(self, stage, key, fn):
+            stages.append(stage)
+            return {"announcements": [], "vj_name": None, "spoken_date_clues": []} if "announce" in stage else (
+                [{"start": 0.0, "end": 1.0, "text": "x"}] if "whisper" in stage else
+                {"path": str(tmp_path / "v.mp4"), "offset": 0.0} if stage == "download" else [])
+
+    monkeypatch.setattr(pipeline.importlib.util, "find_spec", lambda name: True)
+    monkeypatch.setattr(pipeline.media, "extract_audio", lambda v, w: w)
+    monkeypatch.setattr(pipeline.vision, "read_frames", lambda state, frames: [])
+    monkeypatch.setattr(pipeline.textgate, "keep", lambda frames: frames)
+    pipeline.extract_media(RecordingState(), {"source_id": "yt:a", "url": "u"}, None, use_llm=True)
+    assert f"announcements_{config.WHISPER_MODEL}_{audio.PROMPT_VERSION}" in stages
+
+
 def test_undated_forum_charts_stay_separate(monkeypatch):
     monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
                                                               "musicbrainz_id": None, "match_score": None})
@@ -155,6 +204,15 @@ def test_export_writes_all_formats(tmp_path, monkeypatch):
     for name in ["dial_mtv_charts.json", "dial_mtv_charts.csv", "dial_mtv.sqlite", "review_queue.json"]:
         assert (tmp_path / "out" / name).exists()
     assert "Unskinny Bop" in (tmp_path / "out" / "dial_mtv_charts.csv").read_text()
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")
+def test_scene_frames_returns_nothing_for_a_clip_without_a_hard_cut(tmp_path):
+    # Seen on yt:ie6mTfR633Y: no scene score reached the threshold, and ffmpeg 9 failed instead of writing zero files.
+    video = tmp_path / "v.mp4"
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=red:s=320x240:d=3:r=25",
+                    "-pix_fmt", "yuv420p", str(video)], check=True)
+    assert media.scene_frames(video, tmp_path / "frames") == []
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")

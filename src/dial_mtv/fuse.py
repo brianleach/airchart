@@ -8,6 +8,9 @@ AGREE = 80
 # A ranked video's chyron appears just after the VJ names it and again near its end.
 CHYRON_BEFORE_S, CHYRON_AFTER_S = 30, 360
 HYBRID_BONUS = 0.15
+# Whisper and auto-captions emit these when a rank was heard but the act was not. That is a missing value,
+# not an entry, so it must never reach the chart as if it were a song.
+PLACEHOLDERS = {"", "-", "?", "n/a", "na", "none", "not stated", "unidentified", "unknown", "unreadable"}
 METHOD = {
     "lower_third": "chyron_vlm",
     "full_frame": "chyron_vlm",
@@ -34,19 +37,29 @@ def attach_chyrons(chyrons: list[dict], anchors: list[dict]) -> list[dict]:
     return out
 
 
+def usable(artist: str | None, song: str | None) -> bool:
+    return bool(artist and song
+                and artist.strip().lower() not in PLACEHOLDERS
+                and song.strip().lower() not in PLACEHOLDERS)
+
+
 def observations(vlm: list[dict], announcements: list[dict], prelim: list[dict], offset: float) -> list[dict]:
     obs, unranked = [], []
     for r in vlm:
-        if not (r.get("artist") and r.get("song")):
+        if not usable(r.get("artist"), r.get("song")):
             continue
         o = {"rank": r.get("rank"), "artist": r["artist"], "song": r["song"], "t": r["t"] + offset,
              "conf": float(r.get("legibility") or 0.5), "origin": r["kind"]}
         (obs if o["rank"] else unranked).append(o)
     spoken = []
     for a in announcements:
+        if not usable(a.get("artist"), a.get("song")):
+            continue
         spoken.append({"rank": a["rank"], "artist": a["artist"], "song": a["song"], "t": a["seconds"] + offset,
                        "conf": float(a["confidence"]), "origin": "whisper"})
     for p in prelim:
+        if not usable(p.get("artist"), p.get("song")):
+            continue
         # Auto-captions are an unreviewed audio transcript; weight them below Whisper and chyrons.
         spoken.append({"rank": p["rank"], "artist": p["artist"], "song": p["song"], "t": p.get("evidence_seconds"),
                        "conf": 0.5, "origin": "captions"})

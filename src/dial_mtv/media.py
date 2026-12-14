@@ -78,7 +78,9 @@ SHOWINFO_T = re.compile(r"pts_time:([0-9.]+)")
 def scene_frames(video: Path, out_dir: Path) -> list[dict]:
     """Full frames at hard cuts, to catch full-screen countdown recap slates the lower-third crop would miss."""
     out_dir.mkdir(parents=True, exist_ok=True)
-    vf = f"select='gt(scene,{config.SCENE_THRESHOLD})',scale=640:-2,showinfo"
+    # yuvj420p fixes the range before the mjpeg encoder opens. Without it, ffmpeg 9 cannot infer the range when the
+    # select filter passes no frames at all (a clip with no hard cut), and the whole command fails.
+    vf = f"select='gt(scene,{config.SCENE_THRESHOLD})',scale=640:-2,format=yuvj420p,showinfo"
     proc = run(["ffmpeg", "-y", "-i", str(video), "-vf", vf, "-fps_mode", "vfr", "-q:v", "3",
                 str(out_dir / "sc_%06d.jpg")])
     times = [float(m.group(1)) for line in proc.stderr.splitlines() if "showinfo" in line and (m := SHOWINFO_T.search(line))]

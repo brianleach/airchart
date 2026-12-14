@@ -9,5 +9,10 @@ wheels/
 # Virtual environments
 .venv
 
-# pipeline artifacts: media, caches, state and exports
-data/
+# local secrets: FIREWORKS_API_KEY lives here when not exported
+.env
+
+# pipeline artifacts: media, caches and state stay local; per-clip records and the exported archive are tracked
+data/*
+!data/records/
+!data/out/

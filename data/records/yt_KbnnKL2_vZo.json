@@ -1,0 +1,64 @@
+{
+  "source_id": "yt:KbnnKL2_vZo",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+  "region": "EU",
+  "air_date": "1993-04-29",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [
+    "1993-04-30"
+  ],
+  "vj": "Rebecca de Ruvo",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "BON JOVI",
+      "song_raw": "BED OF ROSES",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 115.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "GUNS N' ROSES",
+      "song_raw": "DEAD HORSE",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 58.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "SNOW",
+      "song_raw": "INFORMER",
+      "extraction_method": "hybrid",
+      "confidence": 0.8,
+      "t": 0.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Take That",
+      "song_raw": "Why Can't I Wake Up with You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Michael Jackson",
+      "song_raw": "Give In to Me",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": [
+    "conflicting date evidence: 1993-04-30"
+  ]
+}

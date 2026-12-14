@@ -54,12 +54,19 @@ class Announcements(BaseModel):
     spoken_date_clues: list[str]
 
 
+# Part of the announcements cache key: bump it whenever SYSTEM changes, so an answer from an older prompt is not reused.
+PROMPT_VERSION = "v2"
+
 SYSTEM = """You read Whisper transcripts of VJ talk from MTV's "Dial MTV" viewer-request countdown (1986-1993).
 Extract each countdown position the VJ announces (for example "at number four, it's Def Leppard with Pour Some Sugar
 On Me"), with the transcript time of the announcement. Speech recognition garbles band names: give your best
 reading of the artist and song as spoken and lower the confidence when you are reconstructing. Skip positions that are
 not announced. Exclude ranks the VJ gives for an older chart (for example a "redial" video that was "number five one
-year ago today"): only the current countdown counts. Also report the VJ's name if they say it, and any spoken clues to the air date (day of week, holidays,
+year ago today"): only the current countdown counts.
+Viewers phone in and name their favourite video ("my favorite video is Ragdoll by Aerosmith"). A caller's favourite is
+not a countdown position, even when it comes right after the VJ says a rank. Take the artist and song for a position
+only from what the VJ says about that position; if the VJ gives the rank but not the act, skip that position.
+Also report the VJ's name if they say it, and any spoken clues to the air date (day of week, holidays,
 upcoming concerts or film releases)."""
 
 
