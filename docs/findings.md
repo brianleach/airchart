@@ -1,0 +1,210 @@
+# Findings
+
+Measurements taken 2026-12-14 on a 32 core AMD Ryzen AI MAX+ 395 with 125 GiB of RAM and no working CUDA driver, so
+all local inference is CPU or the ROCm-backed iGPU through Ollama. Everything below was measured on this machine, not
+estimated, unless a line says otherwise.
+
+## 1. yt-dlp needs `yt-dlp-ejs` to download YouTube
+
+Without it, every YouTube extraction printed:
+
+```
+WARNING: Signature solving failed: Some (or all) formats may be missing.
+WARNING: n challenge solving failed
+```
+
+Metadata still resolved, so the failure is easy to miss until a download produces no usable format. `deno` was not
+installed; `node` and `bun` were, but the runtime alone was not enough because the challenge solver script was also
+missing. Adding `yt-dlp-ejs` as a dependency fixed it with no warnings. A 480p AV1 download of a 180 second window
+produced an 11.6 MB file.
+
+## 2. The Nexus router is not deterministic, and reasoning matters
+
+`auto` picks a model per request. Across repeated identical requests it served either `glm-5p3-flash` or
+`deepseek-v4p1-flash-1017-ultrafast`. It cannot be pinned: pinned ids and `firerouter/auto` both return 403 on a
+Nexus plan.
+
+On a clear chyron reading "Kiss / Rise To It", with reasoning on:
+
+| Setting | Runs correct |
+|---|---|
+| `reasoning_effort=low`, 4 frame batches | 6 of 6 |
+| `reasoning_effort=medium`, 4 frame batches | 6 of 6 |
+| `reasoning_effort=low`, single frame | 6 of 6 |
+
+With `reasoning_effort=none`, every run that the router sent to deepseek was wrong or partial, 5 of 5. Examples of the
+wrong answers on that same frame: "Mr. Mister / Is It Love", "- / Live To Tell", "- / Rise To It". `glm-5p3-flash`
+was correct even with reasoning off.
+
+What it means: never set reasoning off for frame OCR. The initial implementation did exactly that to avoid truncated
+JSON, and it produced wrong artist names. `vision.py` now uses `effort="low"`, and `PROMPT_VERSION` was bumped so the
+bad cached readings could never be reused.
+
+A genuinely faint chyron (legibility 0.08 to 0.10) is still read inconsistently: one run claimed "Madonna / Express
+Yourself", five runs said nothing. That reading enters at confidence 0.1 and lands in the review queue rather than the
+chart.
+
+## 3. Local vision models are not good enough for VHS chyrons
+
+Tested through Ollama on the GPU, one frame per call, using the pipeline's own system prompt and schema. Ground truth
+was "Kiss / Rise To It", plus three frames that must not produce a reading.
+
+| Model | Clear chyron | Invented text on other frames | Speed |
+|---|---|---|---|
+| `qwen3.8:27b` | "Aha / Aha To It" | yes, "Tangerine Dream" | 6.9 s/frame |
+| `qwen3.5:27b` | "Alis / Rise To It" | no | 11 to 42 s/frame |
+| `qwen3.6:35b-a3b` | "Alice / Rise To It" | yes, "Tanger / Headed for a Heartbreak" | 3.9 to 15.8 s/frame |
+| `gemma4:e4b` | "Mercury / Hot In The Shade" | crashed on 2 of 4 frames | 13.5 to 14.1 s/frame |
+| `gemma4:26b` | runner crash | runner crash | n/a |
+| `gemma4-nothink` | runner crash | runner crash | n/a |
+| `qwen2.5vl:7b` | same answer for all four frames, `legibility: 2.00` | yes, degenerate | 7.7 s/frame |
+
+Every model that ran gets the artist wrong. Two also invent artists on frames with no text, which would enter the
+archive as real entries. The gemma runner crash reproduces on a plain "say ok" request, so it is an Ollama or model
+problem, not the schema.
+
+At 4 to 40 seconds per frame, a 553 frame clip would also take 40 minutes to 6 hours of local compute, against about 4
+minutes on Fireworks.
+
+What it means: local vision is free but not usable yet. The zero cost path today is the text gate plus a small Fireworks
+budget.
+
+## 4. A local text gate cuts about 60 percent of the vision cost
+
+Goal: stop paying to look at frames that cannot contain a chyron. Ground truth came from hand labelling all 553
+lower-third frames of the June 1 1990 broadcast: 42 frames carry a song chyron, covering 9 songs.
+
+| Approach | Frames kept | Chyron frames found | Songs found |
+|---|---|---|---|
+| Tesseract, raw crop | 12.1% | 14 of 42 | 6 of 9 |
+| Tesseract, cleaned and upscaled | 5.4% | 15 of 42 | 5 of 9 |
+| **Shadowed static text (shipped)** | **30.2%** | **39 of 42** | **9 of 9** |
+| Same, stricter threshold | 21.0% | 37 of 42 | 9 of 9 |
+
+Tesseract cannot read text this degraded, so OCR based gating loses whole songs. The shipped method exploits how MTV
+drew the chyron: bright glyph pixels with a dark drop shadow, in the left half, holding still for several seconds. A
+frame is kept when enough of those pixels also appear in a sample within 6 seconds.
+
+Full-screen frames are never gated. They carry the on-screen "#5 This Week" and "#2 This Week" rank bugs, which the
+lower-third crop does not contain at all.
+
+Cost effect on the clip: 655 frames down to 269, about 66 vision calls down to 27.
+
+Caveat: tuned on one 1990 US broadcast. MTV Europe 1991 to 1993 graphics are not yet measured.
+
+## 5. A placeholder act reached the chart
+
+The first end-to-end run produced this entry:
+
+```
+#9  not stated | not stated   audio_transcript  0.5
+```
+
+Cause: YouTube auto-captions heard "number nine" but no act, and the triage call wrote that out as an entry. Any
+placeholder artist or song is now dropped for chyrons, Whisper and captions alike. After the fix the chart had 7 clean
+entries and the placeholder disappeared.
+
+The fix was verified without spending anything: re-running with `DIAL_MTV_TOKEN_BUDGET=0` refused any model call,
+which proves the rebuild came entirely from cache.
+
+## 6. Whisper is local and cheap in time, not tokens
+
+`large-v3` weights are 3.09 GB, cached under `~/.cache/huggingface/hub/models--Systran--faster-whisper-large-v3`.
+
+| Measurement | Value |
+|---|---|
+| 180 s of audio, model load included | 54.2 s |
+| Effective speed | about 3.3x realtime |
+| 19 minute clip, extrapolated | about 6 minutes of CPU |
+| Cost | zero tokens |
+
+## 7. First full clip, verified against hand labelling
+
+June 1 1990, US, Adam Curry, "rank 9 to 2" upload:
+
+```
+#2  Mötley Crüe   - Don't Go Away Mad   audio_transcript  0.49  00:14:00
+#3  L.A. Guns     - The Ballad of Jayne hybrid          1.00  00:10:38
+#4  MC Hammer     - U Can't Touch This  hybrid          1.00  00:10:06
+#5  Kiss          - Rise to It          hybrid          1.00  00:09:21
+#6  Whitesnake   - Now You're Gone      hybrid          1.00  00:05:06
+#7  Faith No More - Epic                hybrid          1.00  00:04:44
+#8  Aerosmith    - What It Takes        hybrid          1.00  00:00:43
+partial broadcast, missing ranks 1, 9, 10
+```
+
+Every rank the VJ announced is correct and carries a timestamp. Ranks 3 to 8 have both a chyron and a spoken
+announcement, so they agree at 1.00. Rank 2 is audio only and sits in the review queue at 0.49, which is the review
+queue working as intended.
+
+Two chyrons were read correctly and deliberately left out of the chart:
+
+- Great White, "Babe, I'm Gonna Leave You" at 0:14, no rank on screen. It precedes the rank 8 announcement at 0:43, so
+  it is almost certainly rank 9, but the pipeline does not infer rank from position.
+- Winger, "Headed For A Heartbreak" at 13:56, no rank on screen, no matching announcement.
+
+What it means: the pipeline prefers a missing rank to a guessed one, and the missing ranks are reported in the
+broadcast notes.
+
+## 8. First batch of three clips
+
+Three clips in one `extract` run, chosen to cover a US 1988 partial countdown, a US 1990 clip and an MTV Europe 1993
+clip. Total cost 126,677 tokens, including one retry.
+
+| Clip | Length | Frames sent | Entries | Result |
+|---|---|---|---|---|
+| `yt:vtCjBaWFt88` 1988-08-15 US | 13 min | 158 of 417 | 3 | ranks 8 to 10 only, partial countdown |
+| `yt:ie6mTfR633Y` 1990-04-16 US | 6 min | 15 of 130 | 9 | ranks 1 to 9, recap slate read correctly |
+| `yt:KbnnKL2_vZo` 1993-04-29 EU | 2.5 min | 28 of 84 | 5 | ranks 1 to 5, MTV Europe graphics |
+
+The 1990 clip confirms the recap slate path: full-screen rank lists at 5:20 were read as ranks 9 and 8 for Janet
+Jackson and Danger Danger, which I verified by looking at the frame. The EU clip is the first evidence that the text
+gate does not destroy MTV Europe graphics, but its recall is unmeasured because that clip was not hand labelled.
+
+## 9. ffmpeg scene sampling failed on a clip with no hard cut
+
+`yt:ie6mTfR633Y` failed at the frame stage with:
+
+```
+[mjpeg] Non full-range YUV is non-standard, set strict_std_compliance to at most unofficial to use it.
+Error while opening encoder
+```
+
+Cause: no frame in that clip crossed the 0.4 scene threshold, the highest score was 0.338. With no frames selected,
+the mjpeg encoder was initialised without a known pixel range and ffmpeg 9 refused it, so the command failed instead
+of writing zero files. A clip with no hard cut is a normal input, not an error.
+
+Fix: force `format=yuvj420p` before the encoder in `scene_frames`. Covered by a test that builds a static colour clip
+and asserts an empty list; removing the fix makes that test fail.
+
+The failure was recorded in the state database, so the rerun retried only that clip, and triage was served from cache.
+
+## 10. Whisper can attribute a caller's favourite to a chart position
+
+The 1988 clip's chart put Aerosmith "Rag Doll" at both rank 9 and rank 10, with rank 10 at confidence 0.952. The
+transcript shows why:
+
+```
+[725.3] Right now at number ten is their new one with the specially fabricated bass ...
+[739.5] Hi, my name is Kathy Poplar ... my favorite video is Ragdoll by Aerosmith.
+```
+
+A caller naming a favourite is not a chart position. The announcements call turned the rank 10 sentence into
+Aerosmith "Rag Doll", and the chyron at 12:50 then anchored to it. The actual rank 10 is Cheap Trick "Don't Be Cruel":
+its chyron at 12:20 was read correctly, and the auto-captions list it at rank 10, but captions carry no timestamp so
+the chyron could not anchor to them, and the higher confidence Aerosmith cluster won.
+
+Two separate gaps, neither fixed yet:
+
+- A caller's request or favourite can be read as a chart position. The announcement prompt already excludes "redial"
+  positions but not caller segments.
+- A song can appear at two ranks and nothing flags it. A duplicate act and title across ranks in one broadcast should
+  go to the review queue.
+
+## 11. Things that did not work as expected
+
+- `--skip-llm` writes no record, so it warms the cache but produces no chart rows.
+- `dial-mtv spend` prints the default 50,000 budget unless `DIAL_MTV_TOKEN_BUDGET` is set in the same shell as the
+  command. Pass it again to see the right remaining figure.
+- Test fakes were writing rows into the real `data/spend.sqlite` until `tests/conftest.py` isolated `config.DATA` for
+  every test.
