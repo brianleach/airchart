@@ -5,7 +5,7 @@ import json
 import logging
 from pathlib import Path
 
-from . import audio, config, media, vision
+from . import audio, config, media, textgate, vision
 from .dates import is_full_date, parse_date
 from .fuse import fuse, observations
 from .state import State
@@ -38,7 +38,9 @@ def extract_media(state: State, cand: dict, window: tuple[float, float] | None, 
     result = {"offset": dl["offset"], "frames": len(frames), "transcript_segments": len(transcript),
               "vlm": [], "announcements": {"announcements": [], "vj_name": None, "spoken_date_clues": []}}
     if use_llm:
-        result["vlm"] = vision.read_frames(state, frames)
+        candidates = textgate.keep(frames)
+        log.info("%s: %d of %d frames go to the vision model", sid, len(candidates), len(frames))
+        result["vlm"] = vision.read_frames(state, candidates)
         if transcript:
             result["announcements"] = state.cached(f"announcements_{config.WHISPER_MODEL}", sid,
                                                    lambda: audio.announcements(transcript))
