@@ -73,7 +73,7 @@ class PrelimEntry(BaseModel):
 class Triage(BaseModel):
     contains_dial_mtv: bool
     segment_kind: Literal["full_countdown", "partial_countdown", "single_video_intro", "promo_or_mention", "unrelated"]
-    region: Literal["US", "EU", "unknown"]
+    region: Literal[tuple([*profile.active().regions, "unknown"])]  # type: ignore[valid-type]
     air_date: str | None = Field(description="YYYY-MM-DD, YYYY-MM or YYYY; null when nothing supports a date")
     date_source: Literal["title", "description", "transcript", "none"]
     date_evidence: str

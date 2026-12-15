@@ -23,7 +23,7 @@ class ForumEntry(BaseModel):
 
 
 class ForumCountdown(BaseModel):
-    region: Literal["US", "EU", "unknown"]
+    region: Literal[tuple([*profile.active().regions, "unknown"])]  # type: ignore[valid-type]
     air_date: str | None
     date_text: str
     vj: str | None
@@ -73,7 +73,10 @@ def ingest(state: State, source: str, region: str | None) -> list[dict]:
         parsed = state.cached("forum", f"{key}-{i}", lambda c=chunk: llm.structured(config.TEXT_MODEL, SYSTEM, c, ForumParse).model_dump())
         for j, cd in enumerate(parsed["countdowns"]):
             air_date = cd["air_date"] or parse_date(cd["date_text"])
-            reg = region or (cd["region"] if cd["region"] != "unknown" else ("EU" if air_date and air_date[:4] >= "1992" else "US"))
+            show = profile.active()
+            late = show.late_region
+            fallback = late[1] if late and air_date and int(air_date[:4]) >= late[0] else show.default_region
+            reg = region or (cd["region"] if cd["region"] != "unknown" else fallback)
             records.append({
                 # One id per chart, so undated charts from one thread never share a broadcast_id.
                 "source_id": f"forum:{key}:{i}:{j}",
