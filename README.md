@@ -123,3 +123,9 @@ uv run pytest
 
 48 tests, no network and no model calls. See [docs/testing.md](docs/testing.md) for what is covered, the local smoke
 test, and how to prove a rerun is cache-served.
+
+## License
+
+Code is MIT, see [LICENSE](LICENSE). The chart data in `data/` and `docs/data/` is CC BY 4.0, see
+[LICENSE-DATA.md](LICENSE-DATA.md). This is an unofficial fan archive, not affiliated with or endorsed by MTV or
+Paramount; it hosts no footage and links to uploads on YouTube.

@@ -32,6 +32,14 @@ h1 {
 
 .lede { color: var(--muted); max-width: 60ch; margin: 8px 0 0; }
 
+.links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 0.9rem; }
+
+.about h2 { font-size: 1rem; color: var(--text); margin: 0 0 8px; }
+.about p { max-width: 70ch; }
+.about ul { margin: 8px 0 0; padding-left: 18px; }
+.about li { margin: 4px 0; }
+.disclaimer { font-size: 0.8rem; margin-top: 16px; }
+
 .controls {
   display: grid;
   grid-template-columns: 1fr auto auto;
