@@ -50,6 +50,9 @@ _models = _PROVIDER_MODELS.get(PROVIDER, _PROVIDER_MODELS["fireworks"])
 TEXT_MODEL = os.environ.get("AIRCHART_TEXT_MODEL", _models["text"])
 VISION_MODEL = os.environ.get("AIRCHART_VISION_MODEL", _models["vision"])
 WHISPER_MODEL = os.environ.get("AIRCHART_WHISPER_MODEL", "large-v3")
+# faster-whisper defaults to 4 threads, which left 29 of 32 cores idle and ran at 0.57x realtime. 16 threads
+# measured 3x faster. Cap at the core count so small machines are not oversubscribed.
+WHISPER_THREADS = int(os.environ.get("AIRCHART_WHISPER_THREADS", str(min(16, os.cpu_count() or 4))))
 
 # Hard cap on model tokens across all runs, counted in data/spend.sqlite. Every call is refused once the ledger
 # reaches it, so a batch can never bill more than this plus one call. Raise it deliberately, per batch.

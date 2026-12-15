@@ -1,8 +1,10 @@
-const DATA_URL = "data/dial_mtv_charts.json";
+// Each archive page sets window.ARCHIVE: { data: url, regions: { CODE: display name } }.
+const ARCHIVE = window.ARCHIVE || {};
+const DATA_URL = ARCHIVE.data;
 // Matches config.REVIEW_THRESHOLD: entries below it are in the review queue and are marked as uncertain.
 const REVIEW_THRESHOLD = 0.75;
 
-const REGIONS = { US: "MTV US", EU: "MTV Europe" };
+const REGIONS = ARCHIVE.regions || {};
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
   "November", "December"];
 
