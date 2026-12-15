@@ -13,6 +13,11 @@
   <h1>Dial MTV archive</h1>
   <p class="lede">Viewer-request countdowns from MTV's <em>Dial MTV</em>, reconstructed from surviving broadcast
     footage. Every entry links to the moment it airs.</p>
+  <nav class="links" aria-label="Project">
+    <a href="https://github.com/brianleach/dial-mtv">Source on GitHub</a>
+    <a href="https://github.com/brianleach/dial-mtv/blob/main/docs/how-it-works.md">How it works</a>
+    <a href="https://github.com/brianleach/dial-mtv/tree/main/data/out">Download the data</a>
+  </nav>
 </header>
 
 <main>
@@ -48,8 +53,27 @@
 </main>
 
 <footer>
-  <p>Ranks come from on-screen titles and the VJ's own words. A rank is never guessed from position, so a missing rank
-    means it was not seen or heard in the surviving footage. Lower-confidence entries are marked.</p>
+  <section class="about" aria-labelledby="about-h">
+    <h2 id="about-h">About this archive</h2>
+    <p>Ranks come from on-screen titles and the VJ's own words. A rank is never guessed from position, so a missing
+      rank means it was not seen or heard in the surviving footage. Lower-confidence entries are marked
+      unconfirmed.</p>
+    <p>The charts are built by an open source pipeline that finds surviving uploads, transcribes the VJ, reads the
+      on-screen titles and cross-checks the two.</p>
+    <ul>
+      <li><a href="https://github.com/brianleach/dial-mtv">Source code and README</a></li>
+      <li><a href="https://github.com/brianleach/dial-mtv/blob/main/docs/how-it-works.md">How the charts are
+        reconstructed</a></li>
+      <li><a href="https://github.com/brianleach/dial-mtv/blob/main/docs/findings.md">What was measured on real
+        footage</a></li>
+      <li><a href="https://github.com/brianleach/dial-mtv/tree/main/data/out">Full data as JSON, CSV and SQLite</a></li>
+      <li><a href="https://github.com/brianleach/dial-mtv/issues">Report a wrong rank or add a broadcast</a></li>
+    </ul>
+    <p class="disclaimer">An unofficial fan archive, not affiliated with or endorsed by MTV or Paramount. No footage is
+      hosted here; entries link to uploads on YouTube. Code is
+      <a href="https://github.com/brianleach/dial-mtv/blob/main/LICENSE">MIT</a>, chart data is
+      <a href="https://github.com/brianleach/dial-mtv/blob/main/LICENSE-DATA.md">CC BY 4.0</a>.</p>
+  </section>
   <p id="meta"></p>
 </footer>
 
