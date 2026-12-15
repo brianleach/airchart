@@ -1,0 +1,398 @@
+[
+  {
+    "broadcast_id": "f38aa78b9207fa76",
+    "region": "US",
+    "air_date": "1988-08-15",
+    "date_confidence": "inferred_from_title",
+    "vj": "Adam Curry",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+        "source_timestamp_start": null,
+        "source_id": "yt:vtCjBaWFt88"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 8,
+        "artist_raw": "Van Halen",
+        "song_raw": "When It's Love",
+        "artist_normalized": "Van Halen",
+        "song_normalized": "When It’s Love",
+        "musicbrainz_id": "ca8bbe5e-cfad-437c-aa3f-c545999d5fde",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+        "source_timestamp": null
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Aerosmith",
+        "song_raw": "Rag Doll",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "Rag Doll",
+        "musicbrainz_id": "9ab7a46b-fa54-44ba-9df3-21b346d35bc9",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+        "source_timestamp": null
+      },
+      {
+        "rank": 10,
+        "artist_raw": "Cheap Trick",
+        "song_raw": "Don't Be Cruel",
+        "artist_normalized": "Cheap Trick",
+        "song_normalized": "Don’t Be Cruel",
+        "musicbrainz_id": "7e649eab-a26e-437d-83e4-4916a331ebf1",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
+        "source_timestamp": null
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7"
+  },
+  {
+    "broadcast_id": "58d5954634dd56f7",
+    "region": "US",
+    "air_date": "1990-04-16",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y",
+    "source_timestamp_start": "00:00:44",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y",
+        "source_timestamp_start": "00:00:44",
+        "source_id": "yt:ie6mTfR633Y"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Slaughter",
+        "song_raw": "Up All Night",
+        "artist_normalized": "Slaughter",
+        "song_normalized": "Up All Night",
+        "musicbrainz_id": "8b46eeec-ef6d-4048-bb77-1e6b08f94396",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.612,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=332s",
+        "source_timestamp": "00:05:32"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Mötley Crüe",
+        "song_raw": "Without You",
+        "artist_normalized": "Mötley Crüe",
+        "song_normalized": "Without You",
+        "musicbrainz_id": "dd0a5e9f-2c96-444c-b095-7a467898ccf1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+        "source_timestamp": "00:05:20"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Faster Pussycat",
+        "song_raw": "House of Pain",
+        "artist_normalized": "Faster Pussycat",
+        "song_normalized": "House of Pain",
+        "musicbrainz_id": "6004feec-2be7-4ee0-8545-731663f26fd4",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+        "source_timestamp": "00:05:20"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Madonna",
+        "song_raw": "Vogue",
+        "artist_normalized": "Madonna",
+        "song_normalized": "Vogue",
+        "musicbrainz_id": "1111fd1f-7868-40a5-9dec-15dcd9b175a3",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.9,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+        "source_timestamp": "00:05:20"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Tommy Page",
+        "song_raw": "I'll Be Your Everything",
+        "artist_normalized": "Tommy Page",
+        "song_normalized": "I’ll Be Your Everything",
+        "musicbrainz_id": "1a67fb0c-9ed1-4907-9d19-e984761a04b1",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.528,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+        "source_timestamp": "00:05:20"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "Aerosmith",
+        "song_raw": "What It Takes",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "What It Takes",
+        "musicbrainz_id": "2b86dbad-840e-4407-9687-a9a719b57287",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=43s",
+        "source_timestamp": "00:00:43"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Alice Cooper",
+        "song_raw": "Only My Heart Talking",
+        "artist_normalized": "Alice Cooper",
+        "song_normalized": "Only My Heart Talkin’",
+        "musicbrainz_id": "432c8de0-6b16-408c-a117-29e1f00359b7",
+        "match_score": 98.8,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.577,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+        "source_timestamp": "00:05:20"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Danger Danger",
+        "song_raw": "Bang Bang",
+        "artist_normalized": "Danger Danger",
+        "song_normalized": "Bang Bang",
+        "musicbrainz_id": "403afdc7-98bc-4bcf-be56-50c4663c94d1",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.85,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+        "source_timestamp": "00:05:20"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Janet Jackson",
+        "song_raw": "Alright",
+        "artist_normalized": "Janet Jackson",
+        "song_normalized": "Alright",
+        "musicbrainz_id": "75a35a7e-762c-42a0-9d0d-c73970c7b795",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.582,
+        "source_url": "https://www.youtube.com/watch?v=ie6mTfR633Y&t=320s",
+        "source_timestamp": "00:05:20"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 10"
+  },
+  {
+    "broadcast_id": "465454616aef2a92",
+    "region": "US",
+    "air_date": "1990-06-01",
+    "date_confidence": "inferred_from_title",
+    "vj": "Adam Curry",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM",
+        "source_timestamp_start": null,
+        "source_id": "yt:DOj2WZ_K0tM"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 2,
+        "artist_raw": "Mötley Crüe",
+        "song_raw": "Don't Go Away Mad (Just Go Away)",
+        "artist_normalized": "Mötley Crüe",
+        "song_normalized": "Don’t Go Away Mad (Just Go Away)",
+        "musicbrainz_id": "bad38f02-f179-4cb5-af07-c0319d082d9d",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.493,
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=840s",
+        "source_timestamp": "00:14:00"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "L.A. Guns",
+        "song_raw": "The Ballad Of Jayne",
+        "artist_normalized": "L.A. Guns",
+        "song_normalized": "The Ballad of Jayne",
+        "musicbrainz_id": "e047905e-eb54-4834-a8a8-a4ef1f42485f",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=638s",
+        "source_timestamp": "00:10:38"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "M.C. Hammer",
+        "song_raw": "U Can't Touch This",
+        "artist_normalized": "MC Hammer",
+        "song_normalized": "U Can’t Touch This",
+        "musicbrainz_id": "666483ed-1b7d-463b-a404-94e7bd6e38f4",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=606s",
+        "source_timestamp": "00:10:06"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Kiss",
+        "song_raw": "Rise To It",
+        "artist_normalized": "KISS",
+        "song_normalized": "Rise to It",
+        "musicbrainz_id": "67c316e9-f084-48c2-98fa-fc74b7f8b535",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=561s",
+        "source_timestamp": "00:09:21"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "Whitesnake",
+        "song_raw": "Now You're Gone",
+        "artist_normalized": "Whitesnake",
+        "song_normalized": "Now You’re Gone",
+        "musicbrainz_id": "a1fc68ce-a635-48ee-939b-b921816a5b93",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=306s",
+        "source_timestamp": "00:05:06"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Faith No More",
+        "song_raw": "Epic",
+        "artist_normalized": "Faith No More",
+        "song_normalized": "Epic",
+        "musicbrainz_id": "d0758ff7-99b2-463f-9d02-c42171e0070f",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=284s",
+        "source_timestamp": "00:04:44"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Aerosmith",
+        "song_raw": "What It Takes",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "What It Takes",
+        "musicbrainz_id": "2b86dbad-840e-4407-9687-a9a719b57287",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=43s",
+        "source_timestamp": "00:00:43"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 9, 10"
+  },
+  {
+    "broadcast_id": "e8678ddd8ab34388",
+    "region": "EU",
+    "air_date": "1993-04-29",
+    "date_confidence": "inferred_from_title",
+    "vj": "Rebecca de Ruvo",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+        "source_timestamp_start": null,
+        "source_id": "yt:KbnnKL2_vZo"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "BON JOVI",
+        "song_raw": "BED OF ROSES",
+        "artist_normalized": "Bon Jovi",
+        "song_normalized": "Bed of Roses",
+        "musicbrainz_id": "cee0dbc3-dee8-469f-bf48-2340f21e5a2b",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo&t=115s",
+        "source_timestamp": "00:01:55"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "GUNS N' ROSES",
+        "song_raw": "DEAD HORSE",
+        "artist_normalized": "Guns N’ Roses",
+        "song_normalized": "Dead Horse",
+        "musicbrainz_id": "51f73984-da17-48b2-b83d-ecd867b8325e",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo&t=58s",
+        "source_timestamp": "00:00:58"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "SNOW",
+        "song_raw": "INFORMER",
+        "artist_normalized": "Snow",
+        "song_normalized": "Informer",
+        "musicbrainz_id": "e0bd3744-00ef-4468-8b76-df55d569bee4",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo&t=0s",
+        "source_timestamp": "00:00:00"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Take That",
+        "song_raw": "Why Can't I Wake Up with You",
+        "artist_normalized": "Take That",
+        "song_normalized": "Why Can’t I Wake Up With You",
+        "musicbrainz_id": "b48b7347-461e-460e-815c-3126fbf73fb3",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+        "source_timestamp": null
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Michael Jackson",
+        "song_raw": "Give In to Me",
+        "artist_normalized": "Michael Jackson",
+        "song_normalized": "Give in To Me",
+        "musicbrainz_id": "412d4767-5c64-4f49-956d-ef1bf88c1e5a",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+        "source_timestamp": null
+      }
+    ],
+    "notes": "conflicting date evidence: 1993-04-30; partial broadcast, missing ranks 6, 7, 8, 9, 10"
+  }
+]
