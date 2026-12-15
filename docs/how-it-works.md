@@ -65,8 +65,8 @@ human already said it was.
 ## Media
 
 - Download at most 480p: VHS sources hold nothing above that.
-- Whisper `large-v3` transcribes 16 kHz mono audio. On a 32 core CPU this runs about 3.3x realtime, so a 19 minute
-  clip costs roughly 6 minutes of local compute and nothing in tokens.
+- Whisper `large-v3` transcribes 16 kHz mono audio locally, for zero tokens. On real VJ speech with default threads
+  it runs at about 0.57x realtime, so a 26 minute window takes about 45 minutes and dominates a batch's wall time.
 - One lower-third crop every 2 seconds, plus one full frame per 6 seconds at hard cuts. `mpdecimate` drops frames with
   no visible change, which removes held slates and freeze frames but keeps nearly every crop on moving VHS footage.
 

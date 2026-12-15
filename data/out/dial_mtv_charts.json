@@ -1,5 +1,39 @@
 [
   {
+    "broadcast_id": "de77ae26f9a955f5",
+    "region": "US",
+    "air_date": "1987-04-24",
+    "date_confidence": "inferred_from_title",
+    "vj": "Mark Goodman",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=DYCwz7Jongg",
+    "source_timestamp_start": "00:00:02",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=DYCwz7Jongg",
+        "source_timestamp_start": "00:00:02",
+        "source_id": "yt:DYCwz7Jongg"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Stryper",
+        "song_raw": "Free",
+        "artist_normalized": "Stryper",
+        "song_normalized": "Free",
+        "musicbrainz_id": "cd2cde4e-2fc7-4b78-b66f-209399ca2af9",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=DYCwz7Jongg&t=450s",
+        "source_timestamp": "00:07:30"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  {
     "broadcast_id": "f38aa78b9207fa76",
     "region": "US",
     "air_date": "1988-08-15",
@@ -58,6 +92,334 @@
       }
     ],
     "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7"
+  },
+  {
+    "broadcast_id": "d1b4b13bd7182e55",
+    "region": "US",
+    "air_date": "1989-08-30",
+    "date_confidence": "inferred_from_title",
+    "vj": "Adam Curry",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A",
+    "source_timestamp_start": "00:00:13",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A",
+        "source_timestamp_start": "00:00:13",
+        "source_id": "yt:vykc0pJAm9A"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Skid Row",
+        "song_raw": "18 and Life",
+        "artist_normalized": "Skid Row",
+        "song_normalized": "18 and Life",
+        "musicbrainz_id": "775411ef-b2dd-4498-96e6-6256e26b8393",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.98,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=1434s",
+        "source_timestamp": "00:23:54"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Warrant",
+        "song_raw": "Heaven",
+        "artist_normalized": "Warrant",
+        "song_normalized": "Heaven",
+        "musicbrainz_id": "9d9927ab-bfa2-41f4-aa74-1becca68218b",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.99,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=1222s",
+        "source_timestamp": "00:20:22"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Motley Crue",
+        "song_raw": "Dr. Feelgood",
+        "artist_normalized": "Mötley Crüe",
+        "song_normalized": "Dr. Feelgood",
+        "musicbrainz_id": "b6589e55-5632-4f48-8ad7-e871e2d75e31",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=1210s",
+        "source_timestamp": "00:20:10"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "King's X",
+        "song_raw": "Over My Head",
+        "artist_normalized": "King’s X",
+        "song_normalized": "Over My Head",
+        "musicbrainz_id": "91789d4f-92dc-4f19-96cb-ab2677d7f6fa",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=965s",
+        "source_timestamp": "00:16:05"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Bon Jovi",
+        "song_raw": "Lay Your Hands on Me",
+        "artist_normalized": "Bon Jovi",
+        "song_normalized": "Lay Your Hands on Me",
+        "musicbrainz_id": "0efa8a29-9126-4bb0-825e-4a0ca0137085",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.99,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=952s",
+        "source_timestamp": "00:15:52"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "Tesla",
+        "song_raw": "Love Song",
+        "artist_normalized": "Tesla",
+        "song_normalized": "Love Song",
+        "musicbrainz_id": "bd537855-b44b-4ce7-95f3-c377896910d1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=940s",
+        "source_timestamp": "00:15:40"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Alice Cooper",
+        "song_raw": "Poison",
+        "artist_normalized": "Alice Cooper",
+        "song_normalized": "Poison",
+        "musicbrainz_id": "6d7eb7d2-4607-48cb-817b-eab0b7addd0a",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=732s",
+        "source_timestamp": "00:12:12"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Dangerous Toys",
+        "song_raw": "Teas'n, Pleas'n",
+        "artist_normalized": "Dangerous Toys",
+        "song_normalized": "Teas’n, Pleas’n",
+        "musicbrainz_id": "823cf925-fb4c-406a-953f-92bd611ec0fb",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.82,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=1418s",
+        "source_timestamp": "00:23:38"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Bang Tango",
+        "song_raw": "Someone Like You",
+        "artist_normalized": "Bang Tango",
+        "song_normalized": "Someone Like You",
+        "musicbrainz_id": "5b0de409-4f6e-4036-b311-35987a5cb7e1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=467s",
+        "source_timestamp": "00:07:47"
+      },
+      {
+        "rank": 10,
+        "artist_raw": "Milli Vanilli",
+        "song_raw": "Girl I'm Gonna Miss You",
+        "artist_normalized": "Milli Vanilli",
+        "song_normalized": "Girl I’m Gonna Miss You",
+        "musicbrainz_id": "6c222e68-d3ab-4ead-931f-8d2b06ba4bd2",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=454s",
+        "source_timestamp": "00:07:34"
+      },
+      {
+        "rank": 11,
+        "artist_raw": "Tora Tora",
+        "song_raw": "Walkin' Shoes",
+        "artist_normalized": "Tora Tora",
+        "song_normalized": "Walkin’ Shoes",
+        "musicbrainz_id": "90509cd2-e865-48a8-8d50-cafc2c419c71",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=432s",
+        "source_timestamp": "00:07:12"
+      },
+      {
+        "rank": 12,
+        "artist_raw": "Madonna",
+        "song_raw": "Cherish",
+        "artist_normalized": "Madonna",
+        "song_normalized": "Cherish",
+        "musicbrainz_id": "a6e7e308-6dbe-46e4-8300-4dba7cce1df0",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A&t=249s",
+        "source_timestamp": "00:04:09"
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "broadcast_id": "6bb1cb3bb8d17c1b",
+    "region": "US",
+    "air_date": "1990-01-23",
+    "date_confidence": "inferred_from_title",
+    "vj": "Adam Curry",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ",
+        "source_timestamp_start": null,
+        "source_id": "yt:4741Zc-aGJQ"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Skid Row",
+        "song_raw": "I Remember You",
+        "artist_normalized": "Skid Row",
+        "song_normalized": "I Remember You",
+        "musicbrainz_id": "12ff0abe-fe86-4b6d-bd7c-22ec3e721633",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.628,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=320s",
+        "source_timestamp": "00:05:20"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "WARRANT",
+        "song_raw": "SOMETIMES SHE CRIES",
+        "artist_normalized": "Warrant",
+        "song_normalized": "Sometimes She Cries",
+        "musicbrainz_id": "69ed4510-d8b3-415a-9a85-7e470126ba6d",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=278s",
+        "source_timestamp": "00:04:38"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Paula Abdul",
+        "song_raw": "Opposites Attract",
+        "artist_normalized": "Paula Abdul",
+        "song_normalized": "Opposites Attract",
+        "musicbrainz_id": "21167073-1b9a-407e-8502-c015672cc4d8",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=310s",
+        "source_timestamp": "00:05:10"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Motley Crue",
+        "song_raw": "Kickstart My Heart",
+        "artist_normalized": "Mötley Crüe",
+        "song_normalized": "Kickstart My Heart",
+        "musicbrainz_id": "111c21f9-c152-4316-95d8-1044ae342ffa",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=310s",
+        "source_timestamp": "00:05:10"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Aerosmith",
+        "song_raw": "Janie's Got a Gun",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "Janie’s Got a Gun",
+        "musicbrainz_id": "3a2c5485-69c7-418d-a704-100a2ca999f3",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=310s",
+        "source_timestamp": "00:05:10"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "Kiss",
+        "song_raw": "Forever",
+        "artist_normalized": "KISS",
+        "song_normalized": "Forever",
+        "musicbrainz_id": "1038e604-4d5d-4761-b16f-5247d1a3e5a1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=310s",
+        "source_timestamp": "00:05:10"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Alice Cooper",
+        "song_raw": "House of Fire",
+        "artist_normalized": "Alice Cooper",
+        "song_normalized": "House of Fire",
+        "musicbrainz_id": "74eb6eed-2a70-47ef-a8f8-34dca9425da6",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=204s",
+        "source_timestamp": "00:03:24"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Janet Jackson",
+        "song_raw": "Escapade",
+        "artist_normalized": "Janet Jackson",
+        "song_normalized": "Escapade",
+        "musicbrainz_id": "16db3b75-c58b-42cf-b5b8-0f5e7e332fe8",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=180s",
+        "source_timestamp": "00:03:00"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Great White",
+        "song_raw": "House of Broken Love",
+        "artist_normalized": "Great White",
+        "song_normalized": "House of Broken Love",
+        "musicbrainz_id": "faa22fc1-deeb-41d7-9589-99233509cd4d",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.533,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=310s",
+        "source_timestamp": "00:05:10"
+      },
+      {
+        "rank": 10,
+        "artist_raw": "Enuff Z'Nuff",
+        "song_raw": "Fly High Michelle",
+        "artist_normalized": "Enuff Z’Nuff",
+        "song_normalized": "Fly High Michelle",
+        "musicbrainz_id": "5616705c-8cc9-4779-b343-20cf1d78cf66",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=310s",
+        "source_timestamp": "00:05:10"
+      }
+    ],
+    "notes": ""
   },
   {
     "broadcast_id": "58d5954634dd56f7",
@@ -308,6 +670,257 @@
       }
     ],
     "notes": "partial broadcast, missing ranks 1, 9, 10"
+  },
+  {
+    "broadcast_id": "ebe7fd48e8d4d3f3",
+    "region": "US",
+    "air_date": "1990-07-30",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg",
+    "source_timestamp_start": "00:00:17",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg",
+        "source_timestamp_start": "00:00:17",
+        "source_id": "yt:dHMjo07pdEg"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Poison",
+        "song_raw": "Unskinny Bop",
+        "artist_normalized": "Poison",
+        "song_normalized": "Unskinny Bop",
+        "musicbrainz_id": "a565d330-4fa9-4ef7-89f9-e87bfcfafb1a",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.6,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=29s",
+        "source_timestamp": "00:00:29"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Jon Bon Jovi",
+        "song_raw": "Blaze of Glory",
+        "artist_normalized": "Jon Bon Jovi",
+        "song_normalized": "Blaze of Glory",
+        "musicbrainz_id": "ccd47045-0a8a-4480-b4fb-8e6164a4126f",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.85,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=28s",
+        "source_timestamp": "00:00:28"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "SLAUGHTER",
+        "song_raw": "FLY TO THE ANGELS",
+        "artist_normalized": "Slaughter",
+        "song_normalized": "Fly to the Angels",
+        "musicbrainz_id": "15e0a5d8-7fbd-4cc9-92fb-b0e89008a7d3",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=20s",
+        "source_timestamp": "00:00:20"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "NELSON",
+        "song_raw": "LOVE AND AFFECTION",
+        "artist_normalized": "Nelson",
+        "song_normalized": "Love and Affection",
+        "musicbrainz_id": "db42ebc7-f9e0-4a49-9646-a5928663323b",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.82,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=20s",
+        "source_timestamp": "00:00:20"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "FAITH NO MORE",
+        "song_raw": "EPIC",
+        "artist_normalized": "Faith No More",
+        "song_normalized": "Epic",
+        "musicbrainz_id": "d0758ff7-99b2-463f-9d02-c42171e0070f",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=20s",
+        "source_timestamp": "00:00:20"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "VIXEN",
+        "song_raw": "HOW MUCH LOVE",
+        "artist_normalized": "Vixen",
+        "song_normalized": "How Much Love",
+        "musicbrainz_id": "8f9952ba-7a44-4bcf-8ca1-02d52a6d1c70",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.82,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=20s",
+        "source_timestamp": "00:00:20"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "WINGER",
+        "song_raw": "CAN'T GET ENOUGH",
+        "artist_normalized": "Winger",
+        "song_normalized": "Can’t Get Enough",
+        "musicbrainz_id": "61ef12dd-2020-47d5-8103-0678a74d7405",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=20s",
+        "source_timestamp": "00:00:20"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "THE BLACK CROWES",
+        "song_raw": "TWICE AS HARD",
+        "artist_normalized": "The Black Crowes",
+        "song_normalized": "Twice As Hard",
+        "musicbrainz_id": "53fd4a3b-8151-4887-ac58-f85d159780a5",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.84,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=20s",
+        "source_timestamp": "00:00:20"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "2 LIVE CREW",
+        "song_raw": "BANNED IN THE U.S.A.",
+        "artist_normalized": "The 2 Live Crew",
+        "song_normalized": "Banned in the U.S.A.",
+        "musicbrainz_id": "1b30f9cf-b403-4d17-b70b-653c8f22b102",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=18s",
+        "source_timestamp": "00:00:18"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 10"
+  },
+  {
+    "broadcast_id": "c9ea0213571f023b",
+    "region": "EU",
+    "air_date": "1992-07-21",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+        "source_timestamp_start": null,
+        "source_id": "yt:78wrNqLu-Mo"
+      },
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=84iAnmV84Z0",
+        "source_timestamp_start": null,
+        "source_id": "yt:84iAnmV84Z0"
+      },
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=cc4e7PNMK7M",
+        "source_timestamp_start": null,
+        "source_id": "yt:cc4e7PNMK7M"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "GUNS N' ROSES",
+        "song_raw": "KNOCKIN' ON HEAVEN'S DOOR",
+        "artist_normalized": "Guns N’ Roses",
+        "song_normalized": "Knockin' on Heaven's Door",
+        "musicbrainz_id": "94520c0b-1a97-44ee-9e1c-bbc1e46b3101",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=cc4e7PNMK7M&t=102s",
+        "source_timestamp": "00:01:42",
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=78wrNqLu-Mo"
+        ]
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Mr. Big",
+        "song_raw": "Just Take My Heart",
+        "artist_normalized": "Mr. Big",
+        "song_normalized": "Just Take My Heart",
+        "musicbrainz_id": "a3d74622-9029-4b6c-adcc-996a44c0a97d",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.6,
+        "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+        "source_timestamp": null,
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+        ]
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Roxette",
+        "song_raw": "How Do You Do",
+        "artist_normalized": "Roxette",
+        "song_normalized": "How Do You Do!",
+        "musicbrainz_id": "83c4ae60-48ca-4a84-9c15-c1b744989eb1",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.6,
+        "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+        "source_timestamp": null,
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+        ]
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Madonna",
+        "song_raw": "This Used to Be My Playground",
+        "artist_normalized": "Madonna",
+        "song_normalized": "This Used to Be My Playground",
+        "musicbrainz_id": "a571d542-5e31-415d-9a7c-7ff8ccffd11e",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.6,
+        "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+        "source_timestamp": null,
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+        ]
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Michael Jackson",
+        "song_raw": "Who Is It",
+        "artist_normalized": "Michael Jackson",
+        "song_normalized": "Who Is It",
+        "musicbrainz_id": "21670900-3194-4cf3-8db0-d5f91cdd27ee",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.6,
+        "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+        "source_timestamp": null,
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+        ]
+      }
+    ],
+    "notes": "region inferred; partial broadcast, missing ranks 6, 7, 8, 9, 10; merged from 3 sources"
   },
   {
     "broadcast_id": "e8678ddd8ab34388",

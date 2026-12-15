@@ -164,6 +164,11 @@ which proves the rebuild came entirely from cache.
 | 19 minute clip, extrapolated | about 6 minutes of CPU |
 | Cost | zero tokens |
 
+Correction: that measurement was wrong. The preflight clip was a music video and produced 0 segments, because voice
+activity detection skipped almost all of it. On real VJ speech in a batch run, `large-v3` with default threads ran at
+about 0.57x realtime: a 26 minute window took 45.5 minutes, roughly 75% of that batch's wall time. A benchmark on
+180 s of VJ audio, taken while a batch competed for CPU, measured 0.55x realtime with 4 threads and 0.91x with 16.
+
 ## 7. First full clip, verified against hand labelling
 
 June 1 1990, US, Adam Curry, "rank 9 to 2" upload:
@@ -260,3 +265,30 @@ the review queue rather than presented as certain.
   command. Pass it again to see the right remaining figure.
 - Test fakes were writing rows into the real `data/spend.sqlite` until `tests/conftest.py` isolated `config.DATA` for
   every test.
+
+## 14. Second batch: seven clips, one region bug, first cross-clip merge
+
+Eight dated clips under an 820,000 token cap. The cap stopped the batch on the last clip, the May 1994 upload, after
+the ledger reached 821,395: the guard refused the next call before sending it and overshot by one call, 1,395 tokens.
+
+| | |
+|---|---|
+| Clips finished | 7 of 8 |
+| Calls | 86, 353,957 tokens, 82 of them frame OCR |
+| Router | 75 calls to `deepseek-v4p1-flash-1214-ultrafast`, 11 to `glm-5p3-flash` |
+| Archive after the batch | 9 broadcasts, 61 entries, up from 4 and 24 |
+
+The deepseek build behind `auto` changed from `1017` to `1214` between the first and second batches, with
+no change on our side.
+
+The best result is 1989-08-30 with Adam Curry, a complete top 12 with 9 entries confirmed by both chyron and voice.
+
+The three uploads of 1992-07-21 exposed a region bug. One was titled "Mr. Big - Just Take My Heart (1992) (Dial MTV)"
+and described as "MTV Europe - Dial MTV (July 21, 1992)", but triage tagged it US, so it would have become a separate
+US broadcast. The uploader's own "MTV Europe" label now outranks the model's region. After the fix, all three uploads
+merged into one EU broadcast with five entries; Guns N' Roses at number one is confirmed by chyron and voice, and the
+four others rest on the uploader's description, so they stay unconfirmed. The rebuild ran at a token budget of zero.
+
+The 1987-04-24 "vidcheck" clip produced one entry. The vision model read two chyrons correctly, Eddie Money
+"Endless Night" and Sammy Hagar "Winner Takes It All", but neither carries a rank and the VJ named none, so by design
+neither became an entry.

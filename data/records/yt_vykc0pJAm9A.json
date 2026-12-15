@@ -1,0 +1,123 @@
+{
+  "source_id": "yt:vykc0pJAm9A",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=vykc0pJAm9A",
+  "region": "US",
+  "air_date": "1989-08-30",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Adam Curry",
+  "source_timestamp_start": 13.0,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Skid Row",
+      "song_raw": "18 and Life",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 1434.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Warrant",
+      "song_raw": "Heaven",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.99,
+      "t": 1222.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Motley Crue",
+      "song_raw": "Dr. Feelgood",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1210.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "King's X",
+      "song_raw": "Over My Head",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 965.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Bon Jovi",
+      "song_raw": "Lay Your Hands on Me",
+      "extraction_method": "hybrid",
+      "confidence": 0.99,
+      "t": 952.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Tesla",
+      "song_raw": "Love Song",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 940.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Alice Cooper",
+      "song_raw": "Poison",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 732.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Dangerous Toys",
+      "song_raw": "Teas'n, Pleas'n",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.82,
+      "t": 1418.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Bang Tango",
+      "song_raw": "Someone Like You",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 467.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Milli Vanilli",
+      "song_raw": "Girl I'm Gonna Miss You",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 454.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Tora Tora",
+      "song_raw": "Walkin' Shoes",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 432.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Madonna",
+      "song_raw": "Cherish",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 249.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

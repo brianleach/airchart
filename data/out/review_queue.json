@@ -10,6 +10,120 @@
   },
   {
     "reason": "low_confidence",
+    "broadcast_id": "6bb1cb3bb8d17c1b",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Skid Row",
+      "song_raw": "I Remember You",
+      "artist_normalized": "Skid Row",
+      "song_normalized": "I Remember You",
+      "musicbrainz_id": "12ff0abe-fe86-4b6d-bd7c-22ec3e721633",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.628,
+      "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=320s",
+      "source_timestamp": "00:05:20"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "6bb1cb3bb8d17c1b",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "Great White",
+      "song_raw": "House of Broken Love",
+      "artist_normalized": "Great White",
+      "song_normalized": "House of Broken Love",
+      "musicbrainz_id": "faa22fc1-deeb-41d7-9589-99233509cd4d",
+      "match_score": 100.0,
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.533,
+      "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ&t=310s",
+      "source_timestamp": "00:05:10"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "c9ea0213571f023b",
+    "entry": {
+      "rank": 2,
+      "artist_raw": "Mr. Big",
+      "song_raw": "Just Take My Heart",
+      "artist_normalized": "Mr. Big",
+      "song_normalized": "Just Take My Heart",
+      "musicbrainz_id": "a3d74622-9029-4b6c-adcc-996a44c0a97d",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.6,
+      "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+      "source_timestamp": null,
+      "corroborating_urls": [
+        "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+      ]
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "c9ea0213571f023b",
+    "entry": {
+      "rank": 3,
+      "artist_raw": "Roxette",
+      "song_raw": "How Do You Do",
+      "artist_normalized": "Roxette",
+      "song_normalized": "How Do You Do!",
+      "musicbrainz_id": "83c4ae60-48ca-4a84-9c15-c1b744989eb1",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.6,
+      "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+      "source_timestamp": null,
+      "corroborating_urls": [
+        "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+      ]
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "c9ea0213571f023b",
+    "entry": {
+      "rank": 4,
+      "artist_raw": "Madonna",
+      "song_raw": "This Used to Be My Playground",
+      "artist_normalized": "Madonna",
+      "song_normalized": "This Used to Be My Playground",
+      "musicbrainz_id": "a571d542-5e31-415d-9a7c-7ff8ccffd11e",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.6,
+      "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+      "source_timestamp": null,
+      "corroborating_urls": [
+        "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+      ]
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "c9ea0213571f023b",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "Michael Jackson",
+      "song_raw": "Who Is It",
+      "artist_normalized": "Michael Jackson",
+      "song_normalized": "Who Is It",
+      "musicbrainz_id": "21670900-3194-4cf3-8db0-d5f91cdd27ee",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.6,
+      "source_url": "https://www.youtube.com/watch?v=78wrNqLu-Mo",
+      "source_timestamp": null,
+      "corroborating_urls": [
+        "https://www.youtube.com/watch?v=cc4e7PNMK7M"
+      ]
+    }
+  },
+  {
+    "reason": "low_confidence",
     "broadcast_id": "465454616aef2a92",
     "entry": {
       "rank": 2,
@@ -23,6 +137,23 @@
       "confidence": 0.493,
       "source_url": "https://www.youtube.com/watch?v=DOj2WZ_K0tM&t=840s",
       "source_timestamp": "00:14:00"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "de77ae26f9a955f5",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Stryper",
+      "song_raw": "Free",
+      "artist_normalized": "Stryper",
+      "song_normalized": "Free",
+      "musicbrainz_id": "cd2cde4e-2fc7-4b78-b66f-209399ca2af9",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=DYCwz7Jongg&t=450s",
+      "source_timestamp": "00:07:30"
     }
   },
   {
@@ -57,6 +188,23 @@
       "confidence": 0.5,
       "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
       "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "ebe7fd48e8d4d3f3",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Poison",
+      "song_raw": "Unskinny Bop",
+      "artist_normalized": "Poison",
+      "song_normalized": "Unskinny Bop",
+      "musicbrainz_id": "a565d330-4fa9-4ef7-89f9-e87bfcfafb1a",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.6,
+      "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg&t=29s",
+      "source_timestamp": "00:00:29"
     }
   },
   {

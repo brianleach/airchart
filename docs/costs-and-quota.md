@@ -102,7 +102,8 @@ Without the text gate those clips would have sent every sampled frame, roughly 2
 
 Planning numbers, measured on about 22 minutes of footage:
 
-- About 5,000 tokens per minute of source video, including triage and rank extraction.
+- About 5,000 tokens per minute of source video, including triage and rank extraction. The second batch
+  measured about 6,600 per minute on 53 minutes of footage, so budget on the higher figure.
 - A 19 minute broadcast: about 119k tokens, roughly 0.4 monthly points.
 - 14 fully dated broadcasts: about 1.7M tokens, roughly 5 monthly points.
 - All 53 kept candidates, about 18 hours of footage: about 5 to 6M tokens, roughly 17 to 20 monthly points.

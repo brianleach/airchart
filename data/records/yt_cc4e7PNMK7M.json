@@ -1,0 +1,60 @@
+{
+  "source_id": "yt:cc4e7PNMK7M",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=cc4e7PNMK7M",
+  "region": "EU",
+  "air_date": "1992-07-21",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "GUNS N' ROSES",
+      "song_raw": "KNOCKIN' ON HEAVEN'S DOOR",
+      "extraction_method": "hybrid",
+      "confidence": 0.95,
+      "t": 102.04,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Mr. Big",
+      "song_raw": "Just Take My Heart",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Roxette",
+      "song_raw": "How Do You Do",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Madonna",
+      "song_raw": "This Used to Be My Playground",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Michael Jackson",
+      "song_raw": "Who Is It",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}
