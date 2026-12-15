@@ -3,7 +3,7 @@ import subprocess
 
 import pytest
 
-from dial_mtv import textgate
+from airchart import textgate
 
 pytestmark = pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")
 

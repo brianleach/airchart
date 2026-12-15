@@ -1,8 +1,12 @@
-# Dial MTV archive and chart reconstructor
+# airchart
 
-Finds surviving Dial MTV footage (YouTube, Internet Archive) and forum transcripts, reads the countdowns from
-chyrons, VJ audio and captions, resolves artists and songs to MusicBrainz, and exports a searchable dataset
-with a source link (and timestamp, where known) on every entry.
+Rebuilds TV countdown charts from surviving broadcast footage. It finds uploads of a show on YouTube and the Internet
+Archive, reads each countdown from the on-screen titles and the host's own words, cross-checks the two, resolves
+artists and songs to MusicBrainz, and exports a searchable dataset with a link to the second each entry airs.
+
+Everything specific to one show lives in a profile under `profiles/`. The reference example is MTV's *Dial MTV*
+(1986 to 1996): see the [live Dial MTV archive](https://brianleach.github.io/airchart/) and
+[docs/profiles.md](docs/profiles.md) for adding another show.
 
 ## Setup
 
@@ -20,7 +24,7 @@ for the hard token budget guard.
 
 ## Documentation
 
-- [Live archive](https://brianleach.github.io/dial-mtv/): browse each broadcast's chart and search artists and songs,
+- [Live archive](https://brianleach.github.io/airchart/): browse each broadcast's chart and search artists and songs,
   with links to the moment each entry airs. Pages publishes `docs/` from `main`, so the site goes live on merge. To
   preview locally after an export:
 
@@ -43,22 +47,22 @@ for the hard token budget guard.
 
 | Command | Stage | Needs a model |
 |---|---|---|
-| `dial-mtv discover` | YouTube and Internet Archive search, keyword filter, writes `data/candidates.json` | no |
-| `dial-mtv add URL...` | add known URLs as candidates (always processed) | no |
-| `dial-mtv extract [--ids ...]` | metadata and captions, LLM triage, then download, Whisper, frame sampling and chyron reading | yes |
-| `dial-mtv extract --triage-only` | classify candidates and write `data/triage_summary.json`, no media download | yes |
-| `dial-mtv extract --skip-llm` | only download, Whisper and frame sampling | no |
-| `dial-mtv ingest-forum URL_OR_FILE [--region EU]` | parse a forum thread into countdown records | yes |
-| `dial-mtv export` | MusicBrainz resolution, cross-source merge, JSON/CSV/SQLite and review queue | no |
-| `dial-mtv run URL...` | add, extract and export the given URLs end to end | yes |
-| `dial-mtv status` | list failed stages | no |
+| `airchart discover` | YouTube and Internet Archive search, keyword filter, writes `data/candidates.json` | no |
+| `airchart add URL...` | add known URLs as candidates (always processed) | no |
+| `airchart extract [--ids ...]` | metadata and captions, LLM triage, then download, Whisper, frame sampling and chyron reading | yes |
+| `airchart extract --triage-only` | classify candidates and write `data/triage_summary.json`, no media download | yes |
+| `airchart extract --skip-llm` | only download, Whisper and frame sampling | no |
+| `airchart ingest-forum URL_OR_FILE [--region EU]` | parse a forum thread into countdown records | yes |
+| `airchart export` | MusicBrainz resolution, cross-source merge, JSON/CSV/SQLite and review queue | no |
+| `airchart run URL...` | add, extract and export the given URLs end to end | yes |
+| `airchart status` | list failed stages | no |
 | `python query.py --artist "Metallica"` | query the exported SQLite (also `--song`, `--date 1989-06`, `--rank`, `--region`) | no |
 
 Outputs land in `data/out/`: `dial_mtv_charts.json`, `dial_mtv_charts.csv`, `dial_mtv.sqlite`,
 `review_queue.json` (confidence below 0.75, conflicting dates, rank conflicts, a song at two ranks, unresolved
 MusicBrainz) and `validation.json` (agreement between video-derived entries and forum entries for the same
 broadcast). `data/out/` and the per-clip records in `data/records/` are tracked in git, so the archive is in the repo
-and `dial-mtv export` rebuilds `data/out/` from the records at no token cost.
+and `airchart export` rebuilds `data/out/` from the records at no token cost.
 
 ## How extraction works
 
@@ -92,18 +96,18 @@ on 503.
 
 | Variable | Default |
 |---|---|
-| `DIAL_MTV_PROVIDER` | `fireworks` (`anthropic` to call Claude directly) |
-| `DIAL_MTV_TEXT_MODEL` | `auto` (`claude-sonnet-5-5` when the provider is `anthropic`) |
-| `DIAL_MTV_VISION_MODEL` | `auto` (`claude-haiku-5-5` when the provider is `anthropic`) |
-| `DIAL_MTV_FIREWORKS_BASE_URL` | `https://api.fireworks.ai/inference/v1` |
-| `DIAL_MTV_NEXUS_CONFIG` | `~/.config/opencode/opencode.json` |
-| `DIAL_MTV_WHISPER_MODEL` | `large-v3` (`small` is much faster on CPU and still hears most rank announcements) |
-| `DIAL_MTV_PROFILE` | `dial-mtv`, a file in `profiles/` (see docs/profiles.md) |
-| `DIAL_MTV_HOME` | current directory |
-| `DIAL_MTV_TOKEN_BUDGET` | `50000` tokens, across all runs |
+| `AIRCHART_PROVIDER` | `fireworks` (`anthropic` to call Claude directly) |
+| `AIRCHART_TEXT_MODEL` | `auto` (`claude-sonnet-5-5` when the provider is `anthropic`) |
+| `AIRCHART_VISION_MODEL` | `auto` (`claude-haiku-5-5` when the provider is `anthropic`) |
+| `AIRCHART_FIREWORKS_BASE_URL` | `https://api.fireworks.ai/inference/v1` |
+| `AIRCHART_NEXUS_CONFIG` | `~/.config/opencode/opencode.json` |
+| `AIRCHART_WHISPER_MODEL` | `large-v3` (`small` is much faster on CPU and still hears most rank announcements) |
+| `AIRCHART_PROFILE` | `dial-mtv`, a file in `profiles/` (see docs/profiles.md) |
+| `AIRCHART_HOME` | current directory |
+| `AIRCHART_TOKEN_BUDGET` | `50000` tokens, across all runs |
 
-Every paid model call is logged to `data/spend.sqlite` (`dial-mtv spend` shows it), and a call is refused before it is
-sent once the total reaches `DIAL_MTV_TOKEN_BUDGET`. The ledger persists, so restarting a batch never resets it. A
+Every paid model call is logged to `data/spend.sqlite` (`airchart spend` shows it), and a call is refused before it is
+sent once the total reaches `AIRCHART_TOKEN_BUDGET`. The ledger persists, so restarting a batch never resets it. A
 refusal stops the whole batch rather than failing each remaining clip. One measured 19-minute clip cost 118,900 tokens
 after the text gate, so size the budget to the number of clips in the batch.
 

@@ -21,7 +21,7 @@ and rate limited to one request every 1.1 seconds.
 The key is read in this order:
 
 1. `FIREWORKS_API_KEY`, exported in the shell.
-2. `FIREWORKS_API_KEY` from a `.env` at the project root, or at `DIAL_MTV_HOME` if that points elsewhere.
+2. `FIREWORKS_API_KEY` from a `.env` at the project root, or at `AIRCHART_HOME` if that points elsewhere.
 3. The key `nexus opencode on` writes into `~/.config/opencode/opencode.json`.
 
 An exported variable always wins over `.env`. `.env` is gitignored.
@@ -30,7 +30,7 @@ Nexus mints keys that expire after about a week. When a run starts failing with 
 a fresh one, or replace the `.env` value. A key from a Fireworks account does not rotate and is the right choice for a
 long unattended batch.
 
-To use Anthropic instead, set `DIAL_MTV_PROVIDER=anthropic` and `ANTHROPIC_API_KEY`.
+To use Anthropic instead, set `AIRCHART_PROVIDER=anthropic` and `ANTHROPIC_API_KEY`.
 
 ## Which model
 
@@ -114,9 +114,9 @@ The meter is coarse and rounds, so treat the point figures as approximate and th
 
 Every paid call is checked against a hard token cap before it is sent.
 
-- `DIAL_MTV_TOKEN_BUDGET` defaults to 50,000 tokens, counted across all runs, not per run.
+- `AIRCHART_TOKEN_BUDGET` defaults to 50,000 tokens, counted across all runs, not per run.
 - Usage is written to `data/spend.sqlite`, which persists across restarts.
-- `dial-mtv spend` prints tokens used, remaining, and a breakdown by call type.
+- `airchart spend` prints tokens used, remaining, and a breakdown by call type.
 - A refusal stops the whole batch instead of logging a failure for every remaining clip.
 - A cut-off reply that is retried is recorded too, because it is billed in full.
 
@@ -126,8 +126,8 @@ the one retry after a truncated reply.
 Set the cap per batch, sized to the clips you intend to run:
 
 ```bash
-DIAL_MTV_TOKEN_BUDGET=470000 uv run dial-mtv extract --ids yt:aaa yt:bbb yt:ccc
-DIAL_MTV_TOKEN_BUDGET=470000 uv run dial-mtv spend
+AIRCHART_TOKEN_BUDGET=470000 uv run airchart extract --ids yt:aaa yt:bbb yt:ccc
+AIRCHART_TOKEN_BUDGET=470000 uv run airchart spend
 ```
 
 Remember that the ledger is cumulative. A cap of 470,000 after 118,900 already spent leaves 351,100 for the batch.
@@ -135,5 +135,5 @@ Remember that the ledger is cumulative. A cap of 470,000 after 118,900 already s
 A budget of `0` refuses every call, which is a useful way to prove a rerun is fully cache-served:
 
 ```bash
-DIAL_MTV_TOKEN_BUDGET=0 uv run dial-mtv run "<url>"
+AIRCHART_TOKEN_BUDGET=0 uv run airchart run "<url>"
 ```

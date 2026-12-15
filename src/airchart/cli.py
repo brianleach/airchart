@@ -1,4 +1,4 @@
-"""Command line entry point: dial-mtv <stage> ..."""
+"""Command line entry point: airchart <stage> ..."""
 
 import argparse
 import json
@@ -7,7 +7,7 @@ import logging
 from . import build, config, discover, forum, pipeline, spend, triage
 from .state import State
 
-log = logging.getLogger("dial_mtv")
+log = logging.getLogger("airchart")
 
 
 def selected_candidates(ids: list[str] | None) -> list[dict]:
@@ -62,7 +62,7 @@ def run_candidates(state: State, ids: list[str] | None, use_llm: bool) -> list[d
 
 
 def main(argv: list[str] | None = None) -> None:
-    p = argparse.ArgumentParser(prog="dial-mtv")
+    p = argparse.ArgumentParser(prog="airchart")
     p.add_argument("-v", "--verbose", action="store_true")
     sub = p.add_subparsers(dest="cmd", required=True)
     d = sub.add_parser("discover", help="search YouTube and the Internet Archive; writes data/candidates.json")
@@ -82,7 +82,7 @@ def main(argv: list[str] | None = None) -> None:
     r = sub.add_parser("run", help="end to end on given URLs: add, extract, export")
     r.add_argument("urls", nargs="+")
     sub.add_parser("status", help="list failed stages")
-    sub.add_parser("spend", help="tokens used against DIAL_MTV_TOKEN_BUDGET, by call type")
+    sub.add_parser("spend", help="tokens used against AIRCHART_TOKEN_BUDGET, by call type")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(message)s")
     for noisy in ("httpx", "httpx2", "urllib3", "requests_cache", "faster_whisper"):

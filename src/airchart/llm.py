@@ -55,7 +55,7 @@ def structured(model: str, system: str, content: list[dict] | str, schema: type[
     if config.PROVIDER == "anthropic":
         return _anthropic(model, system, content, schema, effort)
     if config.PROVIDER != "fireworks":
-        raise ValueError(f"unknown DIAL_MTV_PROVIDER {config.PROVIDER!r}: use 'fireworks' or 'anthropic'")
+        raise ValueError(f"unknown AIRCHART_PROVIDER {config.PROVIDER!r}: use 'fireworks' or 'anthropic'")
     return _fireworks(model, system, content, schema, effort)
 
 

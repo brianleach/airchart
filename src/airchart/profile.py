@@ -73,4 +73,4 @@ def load(slug: str) -> Profile:
 
 @cache
 def active() -> Profile:
-    return load(os.environ.get("DIAL_MTV_PROFILE", DEFAULT))
+    return load(os.environ.get("AIRCHART_PROFILE", DEFAULT))

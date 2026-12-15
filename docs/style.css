@@ -32,6 +32,8 @@ h1 {
 
 .lede { color: var(--muted); max-width: 60ch; margin: 8px 0 0; }
 
+.built-with { color: var(--muted); font-size: 0.85rem; margin: 6px 0 0; }
+
 .links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 0.9rem; }
 
 .about h2 { font-size: 1rem; color: var(--text); margin: 0 0 8px; }

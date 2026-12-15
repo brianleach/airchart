@@ -1,6 +1,6 @@
 import pytest
 
-from dial_mtv import config
+from airchart import config
 
 
 @pytest.fixture(autouse=True)

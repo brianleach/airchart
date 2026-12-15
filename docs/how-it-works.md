@@ -1,6 +1,6 @@
 # How the pipeline works
 
-`dial-mtv` turns surviving Dial MTV uploads into a chart dataset. Each stage writes an artifact to
+`airchart` turns surviving Dial MTV uploads into a chart dataset. Each stage writes an artifact to
 `data/cache/<stage>/` and records it in `data/state.sqlite`, so an interrupted run resumes without re-downloading or
 re-calling the model.
 
@@ -33,16 +33,16 @@ merge     ->  group clips by broadcast, resolve to MusicBrainz, export
 
 | Stage | Command | Runs where | Paid |
 |---|---|---|---|
-| Discover | `dial-mtv discover` | YouTube search via yt-dlp, Internet Archive API | no |
-| Add | `dial-mtv add URL...` | local | no |
-| Triage | `dial-mtv extract` | Fireworks (or Anthropic) | yes, 1 call |
+| Discover | `airchart discover` | YouTube search via yt-dlp, Internet Archive API | no |
+| Add | `airchart add URL...` | local | no |
+| Triage | `airchart extract` | Fireworks (or Anthropic) | yes, 1 call |
 | Download | part of `extract` | yt-dlp, 480p or less, only the countdown window | no |
 | Transcribe | part of `extract` | local faster-whisper | no |
 | Sample frames | part of `extract` | ffmpeg | no |
 | Text gate | part of `extract` | local numpy on frames | no |
 | Frame OCR | part of `extract` | Fireworks vision model | yes, 1 call per 10 frames |
 | Rank extraction | part of `extract` | Fireworks text model | yes, 1 call |
-| Export | `dial-mtv export` | local, MusicBrainz over network | no |
+| Export | `airchart export` | local, MusicBrainz over network | no |
 | Query | `python query.py` | local SQLite | no |
 
 `extract --triage-only` stops after triage and writes `data/triage_summary.json`, one row per candidate with the
@@ -59,7 +59,7 @@ The model reads the title, description, chapters and YouTube auto-captions and r
 region, the VJ, the countdown window in seconds, and any ranks the upload already states. Only the countdown window
 plus 60 seconds each side is downloaded.
 
-Candidates added with `dial-mtv add` are marked `manual` and skip the "is this worth extracting" decision, because a
+Candidates added with `airchart add` are marked `manual` and skip the "is this worth extracting" decision, because a
 human already said it was.
 
 ## Media
@@ -125,7 +125,7 @@ auto-captions emit them whenever a rank was heard but the act was not.
 
 `export` is deterministic: running it twice on the same records produces byte-identical files, so `data/out` only
 changes in git when the records change. Anyone with the repo can rebuild `data/out` from `data/records` with
-`dial-mtv export`, at no token cost.
+`airchart export`, at no token cost.
 
 ## Merge and export
 

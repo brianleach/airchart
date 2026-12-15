@@ -150,7 +150,7 @@ Cause: YouTube auto-captions heard "number nine" but no act, and the triage call
 placeholder artist or song is now dropped for chyrons, Whisper and captions alike. After the fix the chart had 7 clean
 entries and the placeholder disappeared.
 
-The fix was verified without spending anything: re-running with `DIAL_MTV_TOKEN_BUDGET=0` refused any model call,
+The fix was verified without spending anything: re-running with `AIRCHART_TOKEN_BUDGET=0` refused any model call,
 which proves the rebuild came entirely from cache.
 
 ## 6. Whisper is local and cheap in time, not tokens
@@ -261,7 +261,7 @@ the review queue rather than presented as certain.
 ## 11. Things that did not work as expected
 
 - `--skip-llm` writes no record, so it warms the cache but produces no chart rows.
-- `dial-mtv spend` prints the default 50,000 budget unless `DIAL_MTV_TOKEN_BUDGET` is set in the same shell as the
+- `airchart spend` prints the default 50,000 budget unless `AIRCHART_TOKEN_BUDGET` is set in the same shell as the
   command. Pass it again to see the right remaining figure.
 - Test fakes were writing rows into the real `data/spend.sqlite` until `tests/conftest.py` isolated `config.DATA` for
   every test.

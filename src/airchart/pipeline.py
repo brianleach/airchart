@@ -26,9 +26,15 @@ def extract_media(state: State, cand: dict, window: tuple[float, float] | None, 
     video = Path(dl["path"])
 
     transcript: list[dict] = []
-    if importlib.util.find_spec("faster_whisper"):
+    whisper_stage = f"whisper_{config.WHISPER_MODEL}"
+    # A cached transcript needs no library: only a fresh transcription does. Without this, an environment missing the
+    # audio extra silently dropped every spoken rank from records rebuilt out of cache.
+    cached = state.load(whisper_stage, sid)
+    if cached is not None:
+        transcript = cached
+    elif importlib.util.find_spec("faster_whisper"):
         wav = d / "audio.wav"
-        transcript = state.cached(f"whisper_{config.WHISPER_MODEL}", sid,
+        transcript = state.cached(whisper_stage, sid,
                                   lambda: audio.transcribe(str(media.extract_audio(video, wav))))
     else:
         log.warning("faster-whisper not installed (uv sync --extra audio); skipping audio for %s", sid)

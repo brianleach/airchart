@@ -1,0 +1,63 @@
+"""Paths, model choices and thresholds, overridable through environment variables."""
+
+import logging
+import os
+from pathlib import Path
+
+from . import dotenv
+
+# The project was called dial-mtv before it was generalised; old variable names keep working for now.
+LEGACY_PREFIX, PREFIX = "DIAL_MTV_", "AIRCHART_"
+
+
+def adopt_legacy_env() -> list[str]:
+    """Copy each DIAL_MTV_* variable to its AIRCHART_* name unless that is already set, and warn once."""
+    adopted = []
+    for key in [k for k in os.environ if k.startswith(LEGACY_PREFIX)]:
+        new = PREFIX + key[len(LEGACY_PREFIX):]
+        if new not in os.environ:
+            os.environ[new] = os.environ[key]
+            adopted.append(key)
+    if adopted:
+        logging.getLogger(__name__).warning(
+            "%s is deprecated; rename to %s", ", ".join(sorted(adopted)),
+            ", ".join(PREFIX + k[len(LEGACY_PREFIX):] for k in sorted(adopted)))
+    return adopted
+
+
+# A .env at the working directory, then at AIRCHART_HOME if it points elsewhere. Exported variables always win.
+dotenv.load(Path.cwd() / ".env")
+adopt_legacy_env()
+ROOT = Path(os.environ.get("AIRCHART_HOME", Path.cwd()))
+dotenv.load(ROOT / ".env")
+adopt_legacy_env()
+DATA = ROOT / "data"
+CACHE = DATA / "cache"
+MEDIA = DATA / "media"
+OUT = DATA / "out"
+CANDIDATES = DATA / "candidates.json"
+
+PROVIDER = os.environ.get("AIRCHART_PROVIDER", "fireworks")
+FIREWORKS_BASE_URL = os.environ.get("AIRCHART_FIREWORKS_BASE_URL", "https://api.fireworks.ai/inference/v1")
+# `nexus opencode on` keeps a Fireworks key here, so the pipeline runs without a separate key to manage.
+NEXUS_CONFIG = Path(os.environ.get("AIRCHART_NEXUS_CONFIG", Path.home() / ".config" / "opencode" / "opencode.json"))
+
+# Nexus tokens only reach the Nexus router, so a pinned Fireworks model id is rejected; the router picks per call.
+# The PRD names Sonnet for text reasoning and Haiku for high-volume frame OCR.
+_PROVIDER_MODELS = {"fireworks": {"text": "auto", "vision": "auto"},
+                    "anthropic": {"text": "claude-sonnet-5-5", "vision": "claude-haiku-5-5"}}
+_models = _PROVIDER_MODELS.get(PROVIDER, _PROVIDER_MODELS["fireworks"])
+TEXT_MODEL = os.environ.get("AIRCHART_TEXT_MODEL", _models["text"])
+VISION_MODEL = os.environ.get("AIRCHART_VISION_MODEL", _models["vision"])
+WHISPER_MODEL = os.environ.get("AIRCHART_WHISPER_MODEL", "large-v3")
+
+# Hard cap on model tokens across all runs, counted in data/spend.sqlite. Every call is refused once the ledger
+# reaches it, so a batch can never bill more than this plus one call. Raise it deliberately, per batch.
+TOKEN_BUDGET = int(os.environ.get("AIRCHART_TOKEN_BUDGET", "50000"))
+
+FRAME_INTERVAL_S = 2.0  # 0.5 fps
+LOWER_THIRD = 0.35
+SCENE_THRESHOLD = 0.4
+SCENE_MIN_GAP_S = 6.0
+VLM_BATCH = 10
+REVIEW_THRESHOLD = 0.75

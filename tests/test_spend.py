@@ -1,7 +1,7 @@
 import pytest
 from pydantic import BaseModel
 
-from dial_mtv import cli, config, llm, spend
+from airchart import cli, config, llm, spend
 
 
 class Out(BaseModel):
