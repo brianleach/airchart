@@ -33,9 +33,9 @@ The ffmpeg dependent tests skip cleanly when ffmpeg is missing.
 For each new guard, break the guard and confirm a test fails:
 
 ```bash
-sed -i 's/MIN_STATIC_PX = 10/MIN_STATIC_PX = 0/' src/dial_mtv/textgate.py
+sed -i 's/MIN_STATIC_PX = 10/MIN_STATIC_PX = 0/' src/airchart/textgate.py
 uv run pytest -q tests/test_textgate.py     # must fail
-git checkout src/dial_mtv/textgate.py
+git checkout src/airchart/textgate.py
 ```
 
 This was done for the text gate thresholds, the neighbour window, the full-frame pass-through and the placeholder
@@ -44,11 +44,11 @@ filter. A guard whose test still passes when the guard is removed is not tested.
 ## Local smoke test, no model calls
 
 ```bash
-mkdir -p /tmp/dial-mtv-smoke && cd /tmp/dial-mtv-smoke
-export DIAL_MTV_HOME=/tmp/dial-mtv-smoke
-uv --project ~/code/dial-mtv run dial-mtv status     # exits silently, creates the state DB
-uv --project ~/code/dial-mtv run dial-mtv add "https://www.youtube.com/watch?v=..."
-uv --project ~/code/dial-mtv run dial-mtv export     # writes data/out with zero rows
+mkdir -p /tmp/airchart-smoke && cd /tmp/airchart-smoke
+export AIRCHART_HOME=/tmp/airchart-smoke
+uv --project ~/code/airchart run airchart status     # exits silently, creates the state DB
+uv --project ~/code/airchart run airchart add "https://www.youtube.com/watch?v=..."
+uv --project ~/code/airchart run airchart export     # writes data/out with zero rows
 ```
 
 This exercises argument parsing, the state database and the whole export path without spending anything.
@@ -59,8 +59,8 @@ Set the token budget to zero. Any attempt to call the model is refused before it
 so entirely from cache:
 
 ```bash
-DIAL_MTV_TOKEN_BUDGET=0 uv run dial-mtv run "<url>"
-uv run dial-mtv spend        # used must be unchanged
+AIRCHART_TOKEN_BUDGET=0 uv run airchart run "<url>"
+uv run airchart spend        # used must be unchanged
 ```
 
 This is how the placeholder fix was applied to an existing record without paying for a second run.
@@ -68,7 +68,7 @@ This is how the placeholder fix was applied to an existing record without paying
 ## Checking spend
 
 ```bash
-DIAL_MTV_TOKEN_BUDGET=470000 uv run dial-mtv spend
+AIRCHART_TOKEN_BUDGET=470000 uv run airchart spend
 ```
 
 The ledger is cumulative across runs. To measure one batch, note `used` before and after.

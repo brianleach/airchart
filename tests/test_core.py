@@ -5,12 +5,12 @@ from pathlib import Path
 
 import pytest
 
-from dial_mtv import build, config, discover, media
-from dial_mtv.dates import parse_date
-from dial_mtv.fuse import fuse, observations
-from dial_mtv.pipeline import choose_date
-from dial_mtv.resolve import best_match, clean_ocr, fold
-from dial_mtv.state import State
+from airchart import build, config, discover, media
+from airchart.dates import parse_date
+from airchart.fuse import fuse, observations
+from airchart.pipeline import choose_date
+from airchart.resolve import best_match, clean_ocr, fold
+from airchart.state import State
 
 
 @pytest.mark.parametrize("text,expected", [
@@ -165,10 +165,13 @@ def test_same_song_at_two_ranks_goes_to_review(monkeypatch):
 
 
 def test_announcements_are_cached_under_the_prompt_version(monkeypatch, tmp_path):
-    from dial_mtv import audio, pipeline
+    from airchart import audio, pipeline
     stages = []
 
     class RecordingState:
+        def load(self, stage, key):
+            return None
+
         def cached(self, stage, key, fn):
             stages.append(stage)
             return {"announcements": [], "vj_name": None, "spoken_date_clues": []} if "announce" in stage else (
@@ -236,7 +239,7 @@ def test_lower_third_frames_carry_video_time(tmp_path):
     (None, None),
 ])
 def test_triage_air_date_is_reduced_to_a_date(monkeypatch, model_air_date, expected):
-    from dial_mtv import triage
+    from airchart import triage
 
     class CachedState:
         def cached(self, stage, key, fn):
@@ -248,10 +251,31 @@ def test_triage_air_date_is_reduced_to_a_date(monkeypatch, model_air_date, expec
 
 
 def test_uploader_mtv_europe_label_overrides_the_model_region():
-    from dial_mtv.pipeline import infer_region
+    from airchart.pipeline import infer_region
     # Seen on yt:78wrNqLu-Mo: described as "MTV Europe - Dial MTV (July 21, 1992)" but triaged as US,
     # which split one broadcast across two regions.
     text = "Mr. Big - Just Take My Heart (1992) (Dial MTV)\nMTV Europe - Dial MTV (July 21, 1992)"
     assert infer_region({"region": "US"}, "1992-07-21", text) == ("EU", True)
     assert infer_region({"region": "US"}, "1990-06-01", "Dial MTV with Adam Curry") == ("US", False)
     assert infer_region({"region": "EU"}, "1993-04-29", "MTV Europe - Dial MTV") == ("EU", False)
+
+
+def test_cached_transcript_is_used_without_the_whisper_library(monkeypatch, tmp_path):
+    # Seen during the rename: `uv sync` without the audio extra removed faster-whisper, and rebuilding from cache
+    # silently dropped every spoken rank although the transcripts were on disk.
+    from airchart import pipeline
+    from airchart.state import State
+
+    state = State(tmp_path / "s.sqlite", tmp_path / "cache")
+    state.cached("download", "yt:a", lambda: {"path": str(tmp_path / "v.mp4"), "offset": 0.0})
+    transcript = [{"start": 1.0, "end": 2.0, "text": "number one"}]
+    state.cached(f"whisper_{config.WHISPER_MODEL}", "yt:a", lambda: transcript)
+    state.cached("frames", "yt:a", lambda: [])
+    seen = {}
+    monkeypatch.setattr(pipeline.importlib.util, "find_spec", lambda name: None)
+    monkeypatch.setattr(pipeline.audio, "announcements", lambda t: seen.setdefault("t", t) and
+                        {"announcements": [], "vj_name": None, "spoken_date_clues": []})
+    monkeypatch.setattr(pipeline.vision, "read_frames", lambda s, f: [])
+    monkeypatch.setattr(pipeline.textgate, "keep", lambda f: f)
+    result = pipeline.extract_media(state, {"source_id": "yt:a", "url": "u"}, None, use_llm=True)
+    assert result["transcript_segments"] == 1 and seen["t"] == transcript

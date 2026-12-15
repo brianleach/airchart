@@ -1,6 +1,6 @@
 import filecmp
 
-from dial_mtv import config
+from airchart import config
 
 # Pages publishes docs/ from the branch, so the site needs its own copy of the export. This keeps the two identical.
 SITE_DATA = config.ROOT / "docs" / "data" / "dial_mtv_charts.json"
@@ -16,5 +16,5 @@ def test_published_chart_data_matches_the_export():
     )
     assert filecmp.cmp(exported, SITE_DATA, shallow=False), (
         "docs/data/dial_mtv_charts.json is out of date; run "
-        "`dial-mtv export && cp data/out/dial_mtv_charts.json docs/data/`"
+        "`airchart export && cp data/out/dial_mtv_charts.json docs/data/`"
     )

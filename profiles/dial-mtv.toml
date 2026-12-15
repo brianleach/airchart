@@ -10,7 +10,7 @@ years = [1986, 1996]
 hosts = ["Adam Curry", "Kevin Seal", "Ray Cokes", "Rebecca de Ruvo"]
 
 # MusicBrainz and the Internet Archive ask clients to identify themselves.
-user_agent = "DialMTVArchive/0.1 (archival research script)"
+user_agent = "Airchart/0.1 (archival research script)"
 
 [regions]
 names = { US = "MTV US", EU = "MTV Europe" }

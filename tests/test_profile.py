@@ -1,6 +1,6 @@
 import pytest
 
-from dial_mtv import profile
+from airchart import profile
 
 TOP_OF_THE_POPS = """
 name = "Top of the Pops"
@@ -62,9 +62,9 @@ def test_unknown_profile_names_the_ones_that_exist():
 
 
 def test_a_second_show_needs_only_a_profile(second_show, monkeypatch):
-    from dial_mtv import dates, discover, pipeline
+    from airchart import dates, discover, pipeline
 
-    monkeypatch.setenv("DIAL_MTV_PROFILE", "top-of-the-pops")
+    monkeypatch.setenv("AIRCHART_PROFILE", "top-of-the-pops")
     profile.active.cache_clear()
     # Dates outside Dial MTV's range are valid for this show, and its keyword gates discovery.
     assert dates.parse_date("Top of the Pops, 2 January 1964") == "1964-01-02"
@@ -74,5 +74,5 @@ def test_a_second_show_needs_only_a_profile(second_show, monkeypatch):
 
 
 def test_dial_mtv_rejects_dates_outside_its_run():
-    from dial_mtv import dates
+    from airchart import dates
     assert dates.parse_date("Dial MTV, 2 January 1964") is None

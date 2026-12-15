@@ -5,7 +5,7 @@ import types
 import pytest
 from pydantic import BaseModel
 
-from dial_mtv import config, llm
+from airchart import config, llm
 
 
 class Row(BaseModel):
@@ -136,5 +136,5 @@ def test_anthropic_provider_keeps_its_own_wire_format(monkeypatch, tmp_path):
 
 def test_unknown_provider_is_a_clear_error(monkeypatch):
     monkeypatch.setattr(config, "PROVIDER", "openai")
-    with pytest.raises(ValueError, match="DIAL_MTV_PROVIDER"):
+    with pytest.raises(ValueError, match="AIRCHART_PROVIDER"):
         llm.structured("auto", "s", "u", Batch)

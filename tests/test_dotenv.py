@@ -1,6 +1,6 @@
 import os
 
-from dial_mtv import dotenv
+from airchart import dotenv
 
 
 def test_load_reads_quotes_exports_and_comments(tmp_path, monkeypatch):
@@ -29,10 +29,22 @@ def test_missing_file_and_junk_lines_are_ignored(tmp_path):
 
 
 def test_key_in_dotenv_reaches_the_fireworks_client(tmp_path, monkeypatch):
-    from dial_mtv import llm
+    from airchart import llm
 
     monkeypatch.delenv("FIREWORKS_API_KEY", raising=False)
     env = tmp_path / ".env"
     env.write_text("FIREWORKS_API_KEY=fw_from_dotenv\n")
     dotenv.load(env)
     assert llm.fireworks_api_key() == "fw_from_dotenv"
+
+
+def test_legacy_dial_mtv_variables_still_work_and_new_names_win(monkeypatch):
+    from airchart import config
+
+    monkeypatch.setenv("DIAL_MTV_TOKEN_BUDGET", "1234")
+    monkeypatch.delenv("AIRCHART_TOKEN_BUDGET", raising=False)
+    monkeypatch.setenv("DIAL_MTV_PROFILE", "old")
+    monkeypatch.setenv("AIRCHART_PROFILE", "new")
+    assert config.adopt_legacy_env() == ["DIAL_MTV_TOKEN_BUDGET"]
+    assert os.environ["AIRCHART_TOKEN_BUDGET"] == "1234"
+    assert os.environ["AIRCHART_PROFILE"] == "new"

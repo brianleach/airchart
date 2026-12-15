@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from dial_mtv import cli, config, spend
+from airchart import cli, config, spend
 
 
 TRIAGE = {"contains_dial_mtv": True, "segment_kind": "full_countdown", "worth_media_extraction": True,

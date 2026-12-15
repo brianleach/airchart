@@ -37,7 +37,7 @@ def check(purpose: str) -> None:
     if spent >= config.TOKEN_BUDGET:
         raise BudgetExceeded(
             f"token budget reached: {spent:,} of {config.TOKEN_BUDGET:,} used, refusing {purpose}. "
-            "Review `dial-mtv spend`, then raise DIAL_MTV_TOKEN_BUDGET deliberately to continue."
+            "Review `airchart spend`, then raise AIRCHART_TOKEN_BUDGET deliberately to continue."
         )
 
 

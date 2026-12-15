@@ -1,7 +1,7 @@
 # Show profiles
 
 The pipeline is not specific to Dial MTV. Everything that is lives in a profile under `profiles/`, and
-`profiles/dial-mtv.toml` is the reference example. Pick one with `DIAL_MTV_PROFILE` (default `dial-mtv`).
+`profiles/dial-mtv.toml` is the reference example. Pick one with `AIRCHART_PROFILE` (default `dial-mtv`).
 
 ## What a profile sets
 
@@ -36,10 +36,10 @@ the cached answers still came from the old prompt. Either leave the opening alon
 2. Point the run at its own data directory, so the two archives never mix:
 
    ```bash
-   export DIAL_MTV_PROFILE=<slug> DIAL_MTV_HOME=~/archives/<slug>
+   export AIRCHART_PROFILE=<slug> AIRCHART_HOME=~/archives/<slug>
    ```
 
-3. Run `discover`, then `extract --triage-only` with a small `DIAL_MTV_TOKEN_BUDGET`, and read
+3. Run `discover`, then `extract --triage-only` with a small `AIRCHART_TOKEN_BUDGET`, and read
    `data/triage_summary.json` before spending on media.
 4. Check the first chart by hand against the footage before running a batch.
 
