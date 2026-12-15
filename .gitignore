@@ -9,9 +9,6 @@ wheels/
 # Virtual environments
 .venv
 
-# local preview of the Pages site
-_site/
-
 # local secrets: FIREWORKS_API_KEY lives here when not exported
 .env
 

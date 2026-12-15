@@ -112,6 +112,7 @@ auto-captions emit them whenever a rank was heard but the act was not.
 |---|---|---|
 | `data/records/` | yes | one fused record per clip; the paid result, and `export` rebuilds everything from it |
 | `data/out/` | yes | the exported archive: JSON, CSV, SQLite, review queue |
+| `docs/data/dial_mtv_charts.json` | yes | the copy the published site reads, since Pages serves `docs/` from the branch |
 | `data/cache/` | no | per-stage artifacts, some carry absolute local paths |
 | `data/media/` | no | downloaded video, audio and frames, hundreds of MB |
 | `data/state.sqlite`, `data/spend.sqlite` | no | local run state and the token ledger |
