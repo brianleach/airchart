@@ -10,17 +10,21 @@ Everything specific to one show lives in a profile under `profiles/`. The refere
 
 ## Setup
 
+Requires Python 3.12, [uv](https://docs.astral.sh/uv/) and `ffmpeg` on PATH.
+
 ```bash
-uv sync --extra audio            # Python 3.12; the audio extra installs faster-whisper
-nexus opencode on                # or put FIREWORKS_API_KEY=fw_... in .env
+uv sync --extra audio            # the audio extra installs faster-whisper for local transcription
 ```
 
-`ffmpeg` must be on PATH.
+Then give it access to a vision-capable model. Two providers are supported, chosen with `AIRCHART_PROVIDER`:
 
-Most users run this on a Fireworks Nexus plan rather than per-token API billing. On a Nexus plan only the triage,
-frame OCR and rank extraction calls are paid, and they draw on the plan allowance; download, Whisper and frame
-sampling are local and free. See [docs/costs-and-quota.md](docs/costs-and-quota.md) for how the plan meters usage and
-for the hard token budget guard.
+- **Fireworks** (default): set `FIREWORKS_API_KEY`, exported or in a `.env` at the project root. A Fireworks Nexus
+  plan works too; airchart picks up the key `nexus opencode on` writes, so no `.env` is needed.
+- **Anthropic**: set `AIRCHART_PROVIDER=anthropic` and `ANTHROPIC_API_KEY`.
+
+Only three steps call a model: triage, reading on-screen text from frames, and pulling ranks out of the transcript.
+Downloading, transcription and frame sampling run locally. Every model call counts against a hard token budget you
+set; see [docs/costs-and-quota.md](docs/costs-and-quota.md) for what each step costs and how the budget guard works.
 
 ## Documentation
 
@@ -37,8 +41,8 @@ for the hard token budget guard.
 - [docs/profiles.md](docs/profiles.md): how the show-specific settings live in `profiles/`, with Dial MTV as the
   reference profile, and how to add another show.
 - [docs/how-it-works.md](docs/how-it-works.md): the stages, what runs locally, caching, fusion rules, limitations.
-- [docs/costs-and-quota.md](docs/costs-and-quota.md): keys, which calls cost tokens, Nexus plan metering, the token
-  budget guard, measured cost of one clip.
+- [docs/costs-and-quota.md](docs/costs-and-quota.md): providers and keys, which calls cost tokens, the token budget
+  guard, measured cost, and notes on running under a Fireworks Nexus plan.
 - [docs/findings.md](docs/findings.md): what was measured on real footage, including the local model bake off, the
   text gate, and the router behaviour that produced wrong chyrons.
 - [docs/testing.md](docs/testing.md): unit tests, local smoke tests, and how to prove a rerun is cache-served.
@@ -96,11 +100,11 @@ on 503.
 
 | Variable | Default |
 |---|---|
-| `AIRCHART_PROVIDER` | `fireworks` (`anthropic` to call Claude directly) |
-| `AIRCHART_TEXT_MODEL` | `auto` (`claude-sonnet-5-5` when the provider is `anthropic`) |
-| `AIRCHART_VISION_MODEL` | `auto` (`claude-haiku-5-5` when the provider is `anthropic`) |
+| `AIRCHART_PROVIDER` | `fireworks`, or `anthropic` |
+| `AIRCHART_TEXT_MODEL` | `auto` on Fireworks, `claude-sonnet-5-5` on Anthropic |
+| `AIRCHART_VISION_MODEL` | `auto` on Fireworks, `claude-haiku-5-5` on Anthropic |
 | `AIRCHART_FIREWORKS_BASE_URL` | `https://api.fireworks.ai/inference/v1` |
-| `AIRCHART_NEXUS_CONFIG` | `~/.config/opencode/opencode.json` |
+| `AIRCHART_NEXUS_CONFIG` | `~/.config/opencode/opencode.json`, read only when `FIREWORKS_API_KEY` is unset |
 | `AIRCHART_WHISPER_MODEL` | `large-v3` (`small` is much faster on CPU and still hears most rank announcements) |
 | `AIRCHART_PROFILE` | `dial-mtv`, a file in `profiles/` (see docs/profiles.md) |
 | `AIRCHART_HOME` | current directory |
@@ -111,8 +115,8 @@ sent once the total reaches `AIRCHART_TOKEN_BUDGET`. The ledger persists, so res
 refusal stops the whole batch rather than failing each remaining clip. One measured 19-minute clip cost 118,900 tokens
 after the text gate, so size the budget to the number of clips in the batch.
 
-Nexus tokens reach the Nexus router only: a pinned Fireworks model id is rejected with `403 FORBIDDEN`, so `auto` is
-the only workable default. Override the model variables only when calling Fireworks with a full account key.
+`auto` lets Fireworks route each call to a suitable model. Set the model variables to pin a specific model instead.
+Some Fireworks plans, including Nexus, only allow `auto` and reject a pinned model id with `403 FORBIDDEN`.
 
 ## Differences from the PRD
 
