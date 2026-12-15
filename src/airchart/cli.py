@@ -4,7 +4,7 @@ import argparse
 import json
 import logging
 
-from . import build, config, discover, forum, pipeline, spend, triage
+from . import build, config, discover, forum, pipeline, profile, spend, triage
 from .state import State
 
 log = logging.getLogger("airchart")
@@ -77,7 +77,7 @@ def main(argv: list[str] | None = None) -> None:
                    help="classify candidates and write data/triage_summary.json without downloading media")
     f = sub.add_parser("ingest-forum", help="parse a forum thread URL or text file into records")
     f.add_argument("source")
-    f.add_argument("--region", choices=["US", "EU"])
+    f.add_argument("--region", choices=list(profile.active().regions))
     sub.add_parser("export", help="resolve, merge and write JSON/CSV/SQLite/review queue")
     r = sub.add_parser("run", help="end to end on given URLs: add, extract, export")
     r.add_argument("urls", nargs="+")

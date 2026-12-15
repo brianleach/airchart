@@ -1,0 +1,53 @@
+# MTV Top 20 Video Countdown, MTV's weekly video chart. A second profile, written to test that airchart generalises
+# beyond Dial MTV: twice the ranks, a longer run, a different presentation. Values here are from published history
+# and a first look at uploads; none has been checked against footage yet.
+
+name = "MTV Top 20 Video Countdown"
+
+# The show premiered in March 1984 and ran into 1998.
+years = [1984, 1998]
+
+hosts = ["Mark Goodman", "Adam Curry", "Downtown Julie Brown", "Daisy Fuentes", "Idalis", "John Norris"]
+
+user_agent = "Airchart/0.1 (archival research script)"
+
+[regions]
+# The US show only. MTV Japan and MTV Europe aired their own Top 20 versions, which are different charts; the keyword
+# below admits them, and triage is told to report the region so they are not merged with the US chart.
+names = { US = "MTV US", JP = "MTV Japan", EU = "MTV Europe" }
+default = "US"
+hints = { JP = '\bmtv\s+japan\b|日本|年', EU = '\bmtv\s+europe\b' }
+
+[ranks]
+expected = 20   # a full countdown
+max = 20        # observations above this are discarded as misreads
+
+[search]
+youtube = [
+  '"Top 20 Video Countdown"',
+  '"MTV Top 20 Video Countdown"',
+  '"Top 20 Countdown" MTV',
+  '"Top 20 Video Countdown" 1985', '"Top 20 Video Countdown" 1986', '"Top 20 Video Countdown" 1987',
+  '"Top 20 Video Countdown" 1988', '"Top 20 Video Countdown" 1989', '"Top 20 Video Countdown" 1990',
+  '"Top 20 Video Countdown" 1991', '"Top 20 Video Countdown" 1992', '"Top 20 Video Countdown" 1993',
+  '"Top 20 Video Countdown" 1994', '"Top 20 Video Countdown" 1995',
+  '"Top 20 Video Countdown" Adam Curry',
+  '"Top 20 Video Countdown" Daisy Fuentes',
+  '"Top 20 Video Countdown" Downtown Julie Brown',
+]
+internet_archive = '("top 20 video countdown" OR "top 20 countdown") AND mtv AND mediatype:(movies)'
+# A title or description must match this to become a candidate. "Top 20" alone matches too much, so the countdown
+# wording is required.
+keyword = 'top\s*20\s*(video\s+)?countdown'
+
+[musicbrainz]
+max_year = 1998
+
+[prompts]
+triage = "You triage archival video uploads for a dataset of \"MTV Top 20 Video Countdown\", MTV's weekly chart of the twenty most popular music videos (US 1984-1998, hosted by VJs such as Mark Goodman, Adam Curry, Downtown Julie Brown and Daisy Fuentes). MTV Japan and MTV Europe aired separate Top 20 shows; report their region rather than calling them US."
+vision = """You read on-screen text from degraded VHS captures of "MTV Top 20 Video Countdown" (1984-1998).
+Each frame is labelled with an index and timestamp. Lower-third frames are crops of the bottom of the picture,
+where MTV placed the music-video chyron (artist, song title, album, label) and, on this show, the chart position,
+often with last week's position or weeks on the chart. Report only the current position as the rank."""
+announcements = "You read Whisper transcripts of VJ talk from \"MTV Top 20 Video Countdown\", MTV's weekly video chart (1984-1998). The VJ often gives last week's position too (\"up three to number seven\"); report only the current position."
+forum = "You extract MTV Top 20 Video Countdown charts (MTV US 1984-1998) from fan forum posts or"

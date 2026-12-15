@@ -76,3 +76,26 @@ def test_a_second_show_needs_only_a_profile(second_show, monkeypatch):
 def test_dial_mtv_rejects_dates_outside_its_run():
     from airchart import dates
     assert dates.parse_date("Dial MTV, 2 January 1964") is None
+
+
+def test_shipped_top_20_profile_loads_and_reads_its_own_uploads():
+    show = profile.load("top-20-video-countdown")
+    assert (show.first_year, show.last_year, show.expected_ranks, show.max_ranks) == (1984, 1998, 20, 20)
+    assert show.keyword.search("MTV Top 20 Countdown with commercials- June 30, 1990 (partial)")
+    assert not show.keyword.search("Top 20 albums of 1989")
+    assert show.region_from_text("MTV TOP20 VIDEO COUNTDOWN (MTV Japan) 1988") == "JP"
+
+
+def test_triage_region_choices_follow_the_profile(monkeypatch):
+    import importlib
+
+    from airchart import triage
+    monkeypatch.setenv("AIRCHART_PROFILE", "top-20-video-countdown")
+    profile.active.cache_clear()
+    try:
+        reloaded = importlib.reload(triage)
+        assert reloaded.Triage.model_json_schema()["properties"]["region"]["enum"] == ["US", "JP", "EU", "unknown"]
+    finally:
+        monkeypatch.delenv("AIRCHART_PROFILE")
+        profile.active.cache_clear()
+        importlib.reload(triage)
