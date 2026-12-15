@@ -298,3 +298,28 @@ def test_transcribe_passes_the_configured_threads(monkeypatch):
     monkeypatch.setattr(config, "WHISPER_THREADS", 16)
     audio.transcribe("x.wav")
     assert seen["kwargs"]["cpu_threads"] == 16
+
+
+def test_yt_dlp_calls_pass_the_cookies_file_when_present(monkeypatch, tmp_path):
+    from airchart import config, discover, media, triage
+    cookies = tmp_path / "cookies.txt"
+    cookies.write_text("# Netscape HTTP Cookie File\n")
+    monkeypatch.setattr(config, "COOKIES", cookies)
+    seen = {}
+
+    class FakeYDL:
+        def __init__(self, opts): seen["opts"] = opts
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+        def extract_info(self, *a, **k): return {"entries": []}
+        def download(self, urls): seen["urls"] = urls
+
+    for mod in (discover, triage, media):
+        monkeypatch.setattr(mod, "YoutubeDL", FakeYDL)
+    discover.youtube_search("q", 1)
+    assert seen["opts"]["cookiefile"] == str(cookies)
+    triage.fetch_metadata("u")
+    assert seen["opts"]["cookiefile"] == str(cookies)
+    with pytest.raises(RuntimeError, match="produced no file"):  # the fake writes no video; opts were still passed
+        media.download("u", tmp_path / "d", None)
+    assert seen["opts"]["cookiefile"] == str(cookies)

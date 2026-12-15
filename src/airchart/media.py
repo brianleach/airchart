@@ -22,6 +22,7 @@ def download(url: str, dest: Path, window: tuple[float, float] | None) -> dict:
         "format": "bv*[height<=480]+ba/b[height<=480]/bv*+ba/b",
         "merge_output_format": "mp4",
         "outtmpl": str(dest / "video.%(ext)s"),
+        **config.yt_dlp_options(),
     }
     offset = 0.0
     if window:
