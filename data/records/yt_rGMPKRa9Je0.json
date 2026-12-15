@@ -1,0 +1,96 @@
+{
+  "source_id": "yt:rGMPKRa9Je0",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0",
+  "region": "US",
+  "air_date": "1990-05",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Andy Ingkavet",
+  "source_timestamp_start": 55.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Motley Crue",
+      "song_raw": "Without You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 81.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "SLAUGHTER",
+      "song_raw": "UP ALL NIGHT",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 66.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Faster Pussycat",
+      "song_raw": "House of Pain",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.93,
+      "t": 66.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "KISS",
+      "song_raw": "FOREVER",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 66.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Tommy Page",
+      "song_raw": "I'll Be Your Everything",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.92,
+      "t": 66.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "JANET JACKSON",
+      "song_raw": "ALRIGHT",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 66.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Aerosmith",
+      "song_raw": "What It Takes",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.93,
+      "t": 66.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "MADONNA",
+      "song_raw": "VOGUE",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 66.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Danger Danger",
+      "song_raw": "Bang Bang",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.93,
+      "t": 66.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

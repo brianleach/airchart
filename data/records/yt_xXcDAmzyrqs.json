@@ -1,0 +1,33 @@
+{
+  "source_id": "yt:xXcDAmzyrqs",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=xXcDAmzyrqs",
+  "region": "EU",
+  "air_date": "1993",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": 5008.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 3,
+      "artist_raw": "Take That",
+      "song_raw": "Why Can't I Wake Up With You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.7,
+      "t": 5029.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "2 UNLIMITED",
+      "song_raw": "TRIBAL DANCE",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 5025.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

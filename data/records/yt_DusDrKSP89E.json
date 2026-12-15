@@ -1,0 +1,51 @@
+{
+  "source_id": "yt:DusDrKSP89E",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E",
+  "region": "US",
+  "air_date": null,
+  "date_confidence": "unknown",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": 24.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Poison",
+      "song_raw": "Life Goes On",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.96,
+      "t": 352.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Trixter",
+      "song_raw": "Surrender",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": 24.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Petе Loran",
+      "song_raw": "Where's the Party?",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 20.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Petе Loran",
+      "song_raw": "Whеrе's thе Paarty? (AKA Wnere's de Parly)",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 20.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

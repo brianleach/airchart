@@ -1,0 +1,44 @@
+{
+  "source_id": "yt:pG14OCQlSJI",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=pG14OCQlSJI",
+  "region": "EU",
+  "air_date": "1994",
+  "date_confidence": "exact",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Take That",
+      "song_raw": "unidentified Take That video",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "AEROSMITH",
+      "song_raw": "CRAZY",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 273.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "2 Unlimited",
+      "song_raw": "The Real Thing",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 38.6,
+      "alternatives": []
+    }
+  ],
+  "notes": [
+    "region inferred"
+  ]
+}
