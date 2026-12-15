@@ -115,5 +115,8 @@ def triage_one(state: State, cand: dict) -> dict:
         return llm.structured(config.TEXT_MODEL, SYSTEM, prompt, Triage).model_dump()
 
     result = state.cached("triage", sid, classify)
+    # The schema asks for YYYY-MM-DD, YYYY-MM or YYYY, but the model sometimes writes prose around the date
+    # ("1992-07-21, stated in the description"). Reduce it to the date it names, or drop it.
+    result["air_date"] = parse_date(result["air_date"]) if result.get("air_date") else None
     result["regex_date"] = parse_date(f"{meta.get('title') or ''}\n{meta.get('description') or ''}")
     return result

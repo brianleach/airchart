@@ -45,6 +45,11 @@ merge     ->  group clips by broadcast, resolve to MusicBrainz, export
 | Export | `dial-mtv export` | local, MusicBrainz over network | no |
 | Query | `python query.py` | local SQLite | no |
 
+`extract --triage-only` stops after triage and writes `data/triage_summary.json`, one row per candidate with the
+segment kind, window, date and whether extraction is worth it. It is the cheap way to rank a large queue: triage
+reads text only, so it costs about 4,700 tokens per upload against roughly 5,000 tokens per minute of footage for
+the full pipeline.
+
 `extract --skip-llm` runs download, transcription and frame sampling with no model calls at all. It writes no record,
 so it warms the cache rather than producing chart rows.
 
@@ -139,7 +144,8 @@ Clips without a full date key on their own source, so undated clips never collap
 ## Known limitations
 
 - Rank is never inferred from position. A chyron with no number and no matching announcement is left out.
-- The text gate is tuned on one 1990 US broadcast. MTV Europe graphics from 1991 to 1993 are not yet measured.
+- The text gate is tuned on one 1990 US broadcast and spot-checked on one 1993 MTV Europe clip, where it kept
+  all three songs and 6 of 7 chyron frames.
 - A clip that starts mid countdown loses the ranks announced before the clip begins.
 - Forum ingestion needs a model call per 60,000 characters and has no fixture-based test.
 - `discover`, `forum`, `triage`, `vision` and `audio` have no unit tests; only the pure functions and the new guards

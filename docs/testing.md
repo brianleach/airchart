@@ -78,5 +78,5 @@ The ledger is cumulative across runs. To measure one batch, note `used` before a
 - `discover.py`, `forum.py`, `triage.py`, `vision.py` and `audio.py` have no unit tests. They are network or model
   bound, and a fixture for `forum.py` would be the highest value addition.
 - There is no CI configuration.
-- The text gate is measured on one 1990 US broadcast only.
+- The text gate is hand-labelled on one 1990 US broadcast and one 1993 MTV Europe clip, not on the whole queue.
 - The Nexus plan meter is read from a cached file, not from a test.

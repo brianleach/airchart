@@ -4,15 +4,49 @@ import argparse
 import json
 import logging
 
-from . import build, discover, forum, pipeline, spend
+from . import build, config, discover, forum, pipeline, spend, triage
 from .state import State
 
 log = logging.getLogger("dial_mtv")
 
 
-def run_candidates(state: State, ids: list[str] | None, use_llm: bool) -> list[dict]:
+def selected_candidates(ids: list[str] | None) -> list[dict]:
     cands = discover.load_candidates()
-    selected = [cands[i] for i in ids] if ids else [c for c in cands.values() if c.get("keep")]
+    return [cands[i] for i in ids] if ids else [c for c in cands.values() if c.get("keep")]
+
+
+def triage_candidates(state: State, ids: list[str] | None) -> list[dict]:
+    """Run triage only, so the queue can be ranked before any video is downloaded or transcribed."""
+    rows = []
+    for cand in selected_candidates(ids):
+        try:
+            t = triage.triage_one(state, cand)
+        except spend.BudgetExceeded:
+            raise
+        except Exception as exc:  # one unreachable upload must not stop the survey
+            log.error("%s failed: %s", cand["source_id"], exc)
+            rows.append({"source_id": cand["source_id"], "url": cand["url"], "title": cand.get("title"),
+                         "duration": cand.get("duration"), "error": str(exc)})
+            continue
+        rows.append({
+            "source_id": cand["source_id"], "url": cand["url"], "title": cand.get("title"),
+            "duration": cand.get("duration"), "contains_dial_mtv": t["contains_dial_mtv"],
+            "segment_kind": t["segment_kind"], "worth_media_extraction": t["worth_media_extraction"],
+            "air_date": t.get("air_date") or t.get("regex_date"), "date_source": t.get("date_source"),
+            "region": t.get("region"), "vj": t.get("vj"),
+            "countdown_start_seconds": t.get("countdown_start_seconds"),
+            "countdown_end_seconds": t.get("countdown_end_seconds"),
+            "preliminary_entries": len(t.get("preliminary_entries") or []),
+        })
+        log.info("%s: %s, worth extraction: %s", cand["source_id"], t["segment_kind"], t["worth_media_extraction"])
+    path = config.DATA / "triage_summary.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(rows, indent=2, ensure_ascii=False))
+    return rows
+
+
+def run_candidates(state: State, ids: list[str] | None, use_llm: bool) -> list[dict]:
+    selected = selected_candidates(ids)
     results = []
     for cand in selected:
         try:
@@ -39,6 +73,8 @@ def main(argv: list[str] | None = None) -> None:
     x = sub.add_parser("extract", help="triage and extract kept candidates (or --ids)")
     x.add_argument("--ids", nargs="*")
     x.add_argument("--skip-llm", action="store_true", help="only download, transcribe and sample frames")
+    x.add_argument("--triage-only", action="store_true",
+                   help="classify candidates and write data/triage_summary.json without downloading media")
     f = sub.add_parser("ingest-forum", help="parse a forum thread URL or text file into records")
     f.add_argument("source")
     f.add_argument("--region", choices=["US", "EU"])
@@ -60,7 +96,14 @@ def main(argv: list[str] | None = None) -> None:
     elif args.cmd == "add":
         print(json.dumps(discover.add_manual(args.urls)))
     elif args.cmd == "extract":
-        print(json.dumps({"processed": len(run_candidates(state, args.ids, not args.skip_llm))}))
+        if args.triage_only:
+            rows = triage_candidates(state, args.ids)
+            print(json.dumps({"triaged": len(rows),
+                              "contains_dial_mtv": sum(1 for r in rows if r.get("contains_dial_mtv")),
+                              "worth_extraction": sum(1 for r in rows if r.get("worth_media_extraction")),
+                              "summary": str(config.DATA / "triage_summary.json")}))
+        else:
+            print(json.dumps({"processed": len(run_candidates(state, args.ids, not args.skip_llm))}))
     elif args.cmd == "ingest-forum":
         print(json.dumps({"countdowns": len(forum.ingest(state, args.source, args.region))}))
     elif args.cmd == "export":

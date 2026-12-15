@@ -90,7 +90,53 @@ lower-third crop does not contain at all.
 
 Cost effect on the clip: 655 frames down to 269, about 66 vision calls down to 27.
 
-Caveat: tuned on one 1990 US broadcast. MTV Europe 1991 to 1993 graphics are not yet measured.
+Caveat: tuned on one 1990 US broadcast, then checked against one MTV Europe clip (see section 12).
+
+## 12. The text gate also holds on MTV Europe graphics
+
+Hand-labelled the 74 lower-third frames of the 1993-04-29 MTV Europe clip. Its chyrons are drawn differently from the
+US show: a pink and purple MTV bar across the right of the picture rather than left-aligned drop-shadow text.
+
+| | |
+|---|---|
+| Lower-third frames | 74 |
+| Kept by the gate | 18 |
+| Chyron frames | 7, covering 3 songs (Snow "Informer", Guns N' Roses "Deadhorse", Bon Jovi "Bed of Roses") |
+| Chyron frames kept | 6 of 7 |
+| Songs kept | 3 of 3 |
+
+The one missed chyron frame, at 2:18, repeats "Bed of Roses", which the gate kept at 2:00 and 2:22, so no song was
+lost. The false positives are 12 frames of the MTV Europe call-in number overlay ("44 483 461 061"), which costs a
+handful of vision calls and cannot produce a chart entry because it carries no artist or song.
+
+What it means: the gate is safe to run on the MTV Europe half of the queue, which is about a third of it.
+
+## 13. Triage survey of the whole queue
+
+`extract --triage-only` over all 53 kept candidates, text only, no video downloaded.
+
+| | |
+|---|---|
+| Calls | 52 (one candidate was already cached) |
+| Tokens | 231,715, about 4,460 per candidate |
+| Plan meter | monthly 4.07% to 4.77%, about 0.3 points per 100k tokens, matching the earlier estimate |
+| Contains Dial MTV | 32 of 53 |
+| Worth media extraction | 25 of 53, 21 of them not yet in the archive |
+| Known footage to process | about 155 minutes, plus 3 Internet Archive items of unknown length |
+
+21 of 53 candidates were promos, idents, interviews or single music videos, so running the full pipeline on the whole
+queue would have spent roughly 40% of the media budget on clips with no chart. At about 5,000 tokens per minute of
+footage, triage first paid for itself several times over.
+
+Two problems surfaced:
+
+- The model sometimes wrote prose around the air date, for example `1992-07-21, stated in the description (...)`.
+  That string flowed straight into the record's `air_date`, which would have broken broadcast merging and the site's
+  date display. Triage now reduces the value to the date it names with the same parser used for titles, and drops it
+  when there is none. Covered by a test that fails when the reduction is removed.
+- YouTube returned `429 Too Many Requests` for 5 caption downloads, so those uploads were triaged on title and
+  description alone. Four verdicts are consistent with their titles. `yt:__RakRjOx8M`, "Faster Pussycat - Dial MTV
+  October 1989", was judged a single video intro and could flip with captions.
 
 ## 5. A placeholder act reached the chart
 

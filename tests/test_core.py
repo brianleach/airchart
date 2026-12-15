@@ -225,3 +225,23 @@ def test_lower_third_frames_carry_video_time(tmp_path):
     frames = media.lower_third_frames(video, tmp_path / "frames")
     assert [f["t"] for f in frames] == [0.0, 4.0]
     assert all(Path(f["full_path"]).exists() for f in frames)
+
+
+@pytest.mark.parametrize("model_air_date,expected", [
+    # Seen in the triage survey: the model wrapped the date in an explanation.
+    ('1992-07-21 — stated in the description ("MTV Europe - Dial MTV (July 21, 1992)")', "1992-07-21"),
+    ("1987 (from description only; no month or day given)", "1987"),
+    ("1990-06-01", "1990-06-01"),
+    ("no date given", None),
+    (None, None),
+])
+def test_triage_air_date_is_reduced_to_a_date(monkeypatch, model_air_date, expected):
+    from dial_mtv import triage
+
+    class CachedState:
+        def cached(self, stage, key, fn):
+            if stage == "metadata":
+                return {"title": "t", "description": "", "has_captions": False}
+            return {"air_date": model_air_date, "date_source": "description"}
+
+    assert triage.triage_one(CachedState(), {"source_id": "yt:a", "url": "u"})["air_date"] == expected
