@@ -3,6 +3,7 @@
 import importlib.util
 import json
 import logging
+import re
 from pathlib import Path
 
 from . import audio, config, media, textgate, vision
@@ -67,7 +68,14 @@ def choose_date(triage: dict, vlm: list[dict]) -> tuple[str | None, str, list[st
     return value, kind, conflicts
 
 
-def infer_region(triage: dict, air_date: str | None) -> tuple[str, bool]:
+EUROPE = re.compile(r"\bmtv\s+europe\b|\bray\s+cokes\b|\brebecca\s+de\s+ruvo\b", re.I)
+
+
+def infer_region(triage: dict, air_date: str | None, text: str) -> tuple[str, bool]:
+    # The uploader's own "MTV Europe" label outranks the model, which tagged a clip titled and described as
+    # MTV Europe as US and split one broadcast in two.
+    if EUROPE.search(text):
+        return "EU", triage.get("region") != "EU"
     if triage.get("region") in ("US", "EU"):
         return triage["region"], False
     if air_date and int(air_date[:4]) >= 1992:
@@ -100,7 +108,8 @@ def make_record(cand: dict, triage: dict, window: tuple[float, float] | None, ob
                 spoken_vj: str | None) -> dict:
     sid = cand["source_id"]
     air_date, date_conf, conflicts = choose_date(triage, vlm)
-    region, region_inferred = infer_region(triage, air_date)
+    region, region_inferred = infer_region(triage, air_date,
+                                           f"{cand.get('title') or ''}\n{cand.get('description') or ''}")
     notes = []
     if region_inferred:
         notes.append("region inferred")

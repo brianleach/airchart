@@ -245,3 +245,13 @@ def test_triage_air_date_is_reduced_to_a_date(monkeypatch, model_air_date, expec
             return {"air_date": model_air_date, "date_source": "description"}
 
     assert triage.triage_one(CachedState(), {"source_id": "yt:a", "url": "u"})["air_date"] == expected
+
+
+def test_uploader_mtv_europe_label_overrides_the_model_region():
+    from dial_mtv.pipeline import infer_region
+    # Seen on yt:78wrNqLu-Mo: described as "MTV Europe - Dial MTV (July 21, 1992)" but triaged as US,
+    # which split one broadcast across two regions.
+    text = "Mr. Big - Just Take My Heart (1992) (Dial MTV)\nMTV Europe - Dial MTV (July 21, 1992)"
+    assert infer_region({"region": "US"}, "1992-07-21", text) == ("EU", True)
+    assert infer_region({"region": "US"}, "1990-06-01", "Dial MTV with Adam Curry") == ("US", False)
+    assert infer_region({"region": "EU"}, "1993-04-29", "MTV Europe - Dial MTV") == ("EU", False)

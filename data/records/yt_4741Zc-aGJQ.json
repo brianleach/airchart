@@ -1,0 +1,123 @@
+{
+  "source_id": "yt:4741Zc-aGJQ",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=4741Zc-aGJQ",
+  "region": "US",
+  "air_date": "1990-01-23",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Skid Row",
+      "song_raw": "I Remember You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.628,
+      "t": 320.0,
+      "alternatives": [
+        {
+          "artist": "Rod Stewart",
+          "song": "Downtown Train",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "artist_raw": "WARRANT",
+      "song_raw": "SOMETIMES SHE CRIES",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 278.0,
+      "alternatives": [
+        {
+          "artist": "Whitesnake",
+          "song": "The Deeper The Love",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Paula Abdul",
+      "song_raw": "Opposites Attract",
+      "extraction_method": "hybrid",
+      "confidence": 0.95,
+      "t": 310.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Motley Crue",
+      "song_raw": "Kickstart My Heart",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.95,
+      "t": 310.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Janie's Got a Gun",
+      "extraction_method": "hybrid",
+      "confidence": 0.95,
+      "t": 310.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Kiss",
+      "song_raw": "Forever",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 310.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Alice Cooper",
+      "song_raw": "House of Fire",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 204.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Janet Jackson",
+      "song_raw": "Escapade",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 180.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Great White",
+      "song_raw": "House of Broken Love",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.533,
+      "t": 310.0,
+      "alternatives": [
+        {
+          "artist": "Great White",
+          "song": ":null,",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Enuff Z'Nuff",
+      "song_raw": "Fly High Michelle",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 310.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,96 @@
+{
+  "source_id": "yt:dHMjo07pdEg",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=dHMjo07pdEg",
+  "region": "US",
+  "air_date": "1990-07-30",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": 17.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Poison",
+      "song_raw": "Unskinny Bop",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.6,
+      "t": 29.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Jon Bon Jovi",
+      "song_raw": "Blaze of Glory",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.85,
+      "t": 28.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "SLAUGHTER",
+      "song_raw": "FLY TO THE ANGELS",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 20.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "NELSON",
+      "song_raw": "LOVE AND AFFECTION",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.82,
+      "t": 20.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "FAITH NO MORE",
+      "song_raw": "EPIC",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 20.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "VIXEN",
+      "song_raw": "HOW MUCH LOVE",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.82,
+      "t": 20.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "WINGER",
+      "song_raw": "CAN'T GET ENOUGH",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 20.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "THE BLACK CROWES",
+      "song_raw": "TWICE AS HARD",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.84,
+      "t": 20.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "2 LIVE CREW",
+      "song_raw": "BANNED IN THE U.S.A.",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 18.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

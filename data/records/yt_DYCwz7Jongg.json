@@ -1,0 +1,24 @@
+{
+  "source_id": "yt:DYCwz7Jongg",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=DYCwz7Jongg",
+  "region": "US",
+  "air_date": "1987-04-24",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": 2.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Stryper",
+      "song_raw": "Free",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": 450.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}
