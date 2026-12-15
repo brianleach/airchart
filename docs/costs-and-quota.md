@@ -9,7 +9,7 @@ Only three calls per clip are paid:
 
 | Call | Count per 19 minute clip |
 |---|---|
-| Triage | 1 |
+| Triage | 1 (or 1 per candidate with `--triage-only`, about 4,700 tokens) |
 | Frame OCR | 1 per 10 frames sent, about 27 after the text gate |
 | Rank extraction | 1 |
 

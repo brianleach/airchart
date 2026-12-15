@@ -44,6 +44,7 @@ for the hard token budget guard.
 | `dial-mtv discover` | YouTube and Internet Archive search, keyword filter, writes `data/candidates.json` | no |
 | `dial-mtv add URL...` | add known URLs as candidates (always processed) | no |
 | `dial-mtv extract [--ids ...]` | metadata and captions, LLM triage, then download, Whisper, frame sampling and chyron reading | yes |
+| `dial-mtv extract --triage-only` | classify candidates and write `data/triage_summary.json`, no media download | yes |
 | `dial-mtv extract --skip-llm` | only download, Whisper and frame sampling | no |
 | `dial-mtv ingest-forum URL_OR_FILE [--region EU]` | parse a forum thread into countdown records | yes |
 | `dial-mtv export` | MusicBrainz resolution, cross-source merge, JSON/CSV/SQLite and review queue | no |
