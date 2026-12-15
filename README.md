@@ -33,11 +33,12 @@ set; see [docs/costs-and-quota.md](docs/costs-and-quota.md) for what each step c
   preview locally after an export:
 
   ```bash
-  cp data/out/dial_mtv_charts.json docs/data/
+  cp data/out/dial_mtv_charts.json docs/data/dial-mtv/
   python3 -m http.server -d docs
   ```
 
-  `tests/test_site.py` fails when `docs/data/dial_mtv_charts.json` drifts from `data/out/dial_mtv_charts.json`.
+  `tests/test_site.py` fails when `docs/data/dial-mtv/dial_mtv_charts.json` drifts from
+  `data/out/dial_mtv_charts.json`.
 - [docs/profiles.md](docs/profiles.md): how the show-specific settings live in `profiles/`, with Dial MTV as the
   reference profile, and how to add another show.
 - [docs/how-it-works.md](docs/how-it-works.md): the stages, what runs locally, caching, fusion rules, limitations.

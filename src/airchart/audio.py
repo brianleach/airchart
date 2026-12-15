@@ -29,7 +29,7 @@ def load_wav(path: str):
 def transcribe(wav_path: str) -> list[dict]:
     from faster_whisper import WhisperModel  # heavy import; only the audio stage needs it
 
-    model = WhisperModel(config.WHISPER_MODEL, device="auto", compute_type="auto")
+    model = WhisperModel(config.WHISPER_MODEL, device="auto", compute_type="auto", cpu_threads=config.WHISPER_THREADS)
     segments, _ = model.transcribe(load_wav(wav_path), language="en", vad_filter=True, beam_size=5)
     return [{"start": s.start, "end": s.end, "text": s.text.strip()} for s in segments]
 

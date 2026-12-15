@@ -135,3 +135,29 @@ footer { color: var(--muted); font-size: 0.85rem; padding-top: 32px; padding-bot
   .results tr { display: grid; grid-template-columns: auto 1fr; gap: 0 10px; padding: 10px 0; border-top: 1px solid var(--line); }
   .results td { border: 0; padding: 2px 0; }
 }
+
+/* Landing page */
+body.home main { display: grid; gap: 36px; padding-top: 8px; }
+body.home h2 { font-size: 1.15rem; margin: 0 0 12px; }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.card {
+  display: block;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  color: var(--text);
+  text-decoration: none;
+}
+.card:hover, .card:focus-visible { border-color: var(--accent); }
+.card h3 { margin: 0; color: var(--accent); font-size: 1.3rem; }
+.card p { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
+.card .card-sub { color: var(--text); font-size: 0.85rem; }
+.card .card-stats { color: var(--text); font-weight: 600; margin-top: 12px; }
+.steps { margin: 0; padding-left: 20px; max-width: 70ch; }
+.steps li { margin: 8px 0; color: var(--muted); }
+.steps strong { color: var(--text); }
+.muted { color: var(--muted); max-width: 70ch; }
+.links-list { margin: 0; padding-left: 18px; }
+.links-list li { margin: 6px 0; }
+.breadcrumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }

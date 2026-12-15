@@ -279,3 +279,22 @@ def test_cached_transcript_is_used_without_the_whisper_library(monkeypatch, tmp_
     monkeypatch.setattr(pipeline.textgate, "keep", lambda f: f)
     result = pipeline.extract_media(state, {"source_id": "yt:a", "url": "u"}, None, use_llm=True)
     assert result["transcript_segments"] == 1 and seen["t"] == transcript
+
+
+def test_transcribe_passes_the_configured_threads(monkeypatch):
+    from airchart import audio
+    seen = {}
+
+    class FakeWhisper:
+        def __init__(self, name, **kwargs):
+            seen["name"], seen["kwargs"] = name, kwargs
+
+        def transcribe(self, *a, **k):
+            return [], None
+
+    import faster_whisper
+    monkeypatch.setattr(faster_whisper, "WhisperModel", FakeWhisper)
+    monkeypatch.setattr(audio, "load_wav", lambda p: [])
+    monkeypatch.setattr(config, "WHISPER_THREADS", 16)
+    audio.transcribe("x.wav")
+    assert seen["kwargs"]["cpu_threads"] == 16
