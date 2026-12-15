@@ -33,7 +33,8 @@ def classify(title: str, description: str, duration: float | None) -> tuple[bool
 
 
 def youtube_search(query: str, n: int) -> list[dict]:
-    opts = {"quiet": True, "no_warnings": True, "extract_flat": "in_playlist", "skip_download": True}
+    opts = {"quiet": True, "no_warnings": True, "extract_flat": "in_playlist", "skip_download": True,
+            **config.yt_dlp_options()}
     with YoutubeDL(opts) as ydl:
         info = ydl.extract_info(f"ytsearch{n}:{query}", download=False)
     return [

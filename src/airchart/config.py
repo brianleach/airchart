@@ -2,6 +2,7 @@
 
 import logging
 import os
+import shutil
 from pathlib import Path
 
 from . import dotenv
@@ -57,6 +58,24 @@ WHISPER_THREADS = int(os.environ.get("AIRCHART_WHISPER_THREADS", str(min(16, os.
 # Hard cap on model tokens across all runs, counted in data/spend.sqlite. Every call is refused once the ledger
 # reaches it, so a batch can never bill more than this plus one call. Raise it deliberately, per batch.
 TOKEN_BUDGET = int(os.environ.get("AIRCHART_TOKEN_BUDGET", "50000"))
+
+# A Netscape cookies.txt exported from a signed-in browser. yt-dlp uses it to authenticate as you, which is the
+# documented way past YouTube's "confirm you're not a bot" check. Keep the file private.
+COOKIES = Path(os.environ.get("AIRCHART_COOKIES", Path.home() / ".config" / "airchart" / "cookies.txt"))
+
+
+def yt_dlp_options() -> dict:
+    """Shared yt-dlp options: the signed-in cookies file when present, and node as a JS runtime.
+
+    yt-dlp defaults to deno for challenge solving, which is not installed here; its own CLI picks up
+    `--js-runtimes node` from ~/.config/yt-dlp/config, but the Python API does not read that file."""
+    opts = {}
+    if COOKIES.exists():
+        opts["cookiefile"] = str(COOKIES)
+    if shutil.which("node"):
+        opts["js_runtimes"] = {"node": {}}
+    return opts
+
 
 FRAME_INTERVAL_S = 2.0  # 0.5 fps
 LOWER_THIRD = 0.35
