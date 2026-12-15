@@ -1,11 +1,13 @@
 :root {
-  --bg: #0d0d10;
-  --panel: #17171d;
-  --line: #2a2a33;
-  --text: #ececf1;
-  --muted: #9a9aa8;
-  --accent: #ffd400;
-  --warn: #ff9f43;
+  --bg: #2d0130;
+  --panel: #3d0f42;
+  --line: #671e54;
+  --text: #fff0e5;
+  --muted: #c8a7bd;
+  --accent: #f35359;
+  --link: #fc9f68;
+  --warn: #e66c9e;
+  --stripes: linear-gradient(90deg, #f35359 0 33.3%, #fc9f68 33.3% 66.6%, #e66c9e 66.6%);
   --radius: 10px;
   color-scheme: dark;
 }
@@ -21,7 +23,11 @@ body {
 
 body > header, main, footer { max-width: 920px; margin: 0 auto; padding: 0 20px; }
 
-body > header { padding-top: 48px; padding-bottom: 8px; }
+body::before { content: ""; display: block; height: 4px; background: var(--stripes); }
+
+body > header { padding-top: 48px; padding-bottom: 20px; border-bottom: 2px solid var(--accent); margin-bottom: 8px; }
+
+.logo { display: block; width: min(100%, 520px); height: auto; margin: 0 0 16px -8px; }
 
 h1 {
   margin: 0;
@@ -111,7 +117,7 @@ input:focus-visible, select:focus-visible, a:focus-visible {
   white-space: nowrap;
 }
 
-a { color: var(--accent); }
+a { color: var(--link); }
 
 .watch { font-size: 0.85rem; white-space: nowrap; }
 
@@ -138,7 +144,7 @@ footer { color: var(--muted); font-size: 0.85rem; padding-top: 32px; padding-bot
 
 /* Landing page */
 body.home main { display: grid; gap: 36px; padding-top: 8px; }
-body.home h2 { font-size: 1.15rem; margin: 0 0 12px; }
+body.home h2 { font-size: 1.15rem; margin: 0 0 12px; color: var(--accent); }
 .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .card {
   display: block;
