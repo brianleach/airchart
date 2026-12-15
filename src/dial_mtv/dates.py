@@ -3,6 +3,8 @@
 import re
 from datetime import date
 
+from . import profile
+
 MONTHS = {
     m: i + 1
     for i, names in enumerate(
@@ -12,8 +14,6 @@ MONTHS = {
     )
     for m in names
 }
-# MTV Europe kept the Dial MTV name past 1993 (uploads show 1994-1995 editions).
-FIRST_YEAR, LAST_YEAR = 1986, 1996
 _MON = "|".join(sorted(MONTHS, key=len, reverse=True))
 
 
@@ -23,7 +23,8 @@ def _year(y: str) -> int:
 
 
 def _valid(y: int, m: int, d: int | None) -> bool:
-    if not FIRST_YEAR <= y <= LAST_YEAR:
+    show = profile.active()
+    if not show.first_year <= y <= show.last_year:
         return False
     try:
         date(y, m, d or 1)
@@ -55,7 +56,7 @@ def parse_date(text: str) -> str | None:
         if _valid(y, m, None):
             return f"{y:04d}-{m:02d}"
     for match in re.finditer(r"\b(19\d\d)\b", t):
-        if FIRST_YEAR <= int(match.group(1)) <= LAST_YEAR:
+        if profile.active().first_year <= int(match.group(1)) <= profile.active().last_year:
             return match.group(1)
     return None
 

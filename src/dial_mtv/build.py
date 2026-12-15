@@ -8,12 +8,11 @@ from pathlib import Path
 
 from rapidfuzz import fuzz
 
-from . import config
+from . import config, profile
 from .dates import is_full_date
 from .resolve import resolve
 from .state import State
 
-EXPECTED_RANKS = 10
 
 
 def broadcast_id(region: str, air_date: str | None, source_id: str) -> str:
@@ -104,7 +103,7 @@ def merge(records: list[dict], state: State) -> tuple[list[dict], list[dict], di
     out = []
     for b in broadcasts.values():
         entries = [b["entries"][r] for r in sorted(b["entries"])]
-        expected = max([EXPECTED_RANKS, *(e["rank"] for e in entries)])
+        expected = max([profile.active().expected_ranks, *(e["rank"] for e in entries)])
         missing = [r for r in range(1, expected + 1) if r not in b["entries"]]
         notes = list(b["notes"])
         if missing:

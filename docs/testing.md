@@ -6,7 +6,7 @@
 uv run pytest -q
 ```
 
-48 tests, about two seconds. No network and no model calls, so they are safe to run on a metered key.
+64 tests, about two seconds. No network and no model calls, so they are safe to run on a metered key.
 
 Covered:
 

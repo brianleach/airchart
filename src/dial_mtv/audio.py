@@ -4,7 +4,7 @@ import re
 
 from pydantic import BaseModel
 
-from . import config, llm
+from . import config, llm, profile
 from .triage import fmt_ts
 
 RANK_WORDS = r"(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d{1,2})"
@@ -57,7 +57,7 @@ class Announcements(BaseModel):
 # Part of the announcements cache key: bump it whenever SYSTEM changes, so an answer from an older prompt is not reused.
 PROMPT_VERSION = "v2"
 
-SYSTEM = """You read Whisper transcripts of VJ talk from MTV's "Dial MTV" viewer-request countdown (1986-1993).
+SYSTEM = profile.active().prompts["announcements"] + """
 Extract each countdown position the VJ announces (for example "at number four, it's Def Leppard with Pour Some Sugar
 On Me"), with the transcript time of the announcement. Speech recognition garbles band names: give your best
 reading of the artist and song as spoken and lower the confidence when you are reconstructing. Skip positions that are

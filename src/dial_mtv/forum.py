@@ -9,7 +9,7 @@ from typing import Literal
 import requests
 from pydantic import BaseModel
 
-from . import config, llm
+from . import config, llm, profile
 from .dates import parse_date
 from .state import State
 
@@ -35,7 +35,7 @@ class ForumParse(BaseModel):
     countdowns: list[ForumCountdown]
 
 
-SYSTEM = """You extract Dial MTV countdown charts (MTV US 1986-1991, MTV Europe 1991-1993) from fan forum posts or
+SYSTEM = profile.active().prompts["forum"] + """
 transcripts. Return one countdown per dated chart the text lists, with every rank it gives. Copy the artist and song
 as written. air_date is YYYY-MM-DD when the post gives a full date, otherwise YYYY-MM or YYYY, and date_text quotes the
 date as written. Ignore discussion that does not list a chart."""
@@ -45,7 +45,7 @@ def fetch_text(source: str) -> str:
     if Path(source).exists():
         raw = Path(source).read_text()
     else:
-        resp = requests.get(source, headers={"User-Agent": config.USER_AGENT}, timeout=60)
+        resp = requests.get(source, headers={"User-Agent": profile.active().user_agent}, timeout=60)
         resp.raise_for_status()
         raw = resp.text
     if "<html" in raw[:2000].lower():
@@ -88,7 +88,7 @@ def ingest(state: State, source: str, region: str | None) -> list[dict]:
                 "entries": [
                     {"rank": e["rank"], "artist_raw": e["artist"], "song_raw": e["song"], "extraction_method": "forum_text",
                      "confidence": 0.9, "t": None, "alternatives": []}
-                    for e in cd["entries"] if 1 <= e["rank"] <= config.MAX_RANK
+                    for e in cd["entries"] if 1 <= e["rank"] <= profile.active().max_ranks
                 ],
                 "notes": [cd["notes"]] if cd["notes"] else [],
             })

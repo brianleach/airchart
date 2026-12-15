@@ -30,6 +30,8 @@ for the hard token budget guard.
   ```
 
   `tests/test_site.py` fails when `docs/data/dial_mtv_charts.json` drifts from `data/out/dial_mtv_charts.json`.
+- [docs/profiles.md](docs/profiles.md): how the show-specific settings live in `profiles/`, with Dial MTV as the
+  reference profile, and how to add another show.
 - [docs/how-it-works.md](docs/how-it-works.md): the stages, what runs locally, caching, fusion rules, limitations.
 - [docs/costs-and-quota.md](docs/costs-and-quota.md): keys, which calls cost tokens, Nexus plan metering, the token
   budget guard, measured cost of one clip.
@@ -96,6 +98,7 @@ on 503.
 | `DIAL_MTV_FIREWORKS_BASE_URL` | `https://api.fireworks.ai/inference/v1` |
 | `DIAL_MTV_NEXUS_CONFIG` | `~/.config/opencode/opencode.json` |
 | `DIAL_MTV_WHISPER_MODEL` | `large-v3` (`small` is much faster on CPU and still hears most rank announcements) |
+| `DIAL_MTV_PROFILE` | `dial-mtv`, a file in `profiles/` (see docs/profiles.md) |
 | `DIAL_MTV_HOME` | current directory |
 | `DIAL_MTV_TOKEN_BUDGET` | `50000` tokens, across all runs |
 
@@ -122,7 +125,7 @@ the only workable default. Override the model variables only when calling Firewo
 uv run pytest
 ```
 
-48 tests, no network and no model calls. See [docs/testing.md](docs/testing.md) for what is covered, the local smoke
+64 tests, no network and no model calls. See [docs/testing.md](docs/testing.md) for what is covered, the local smoke
 test, and how to prove a rerun is cache-served.
 
 ## License

@@ -5,7 +5,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-from . import config, llm
+from . import config, llm, profile
 from .state import State
 
 # Bumped whenever the prompt or the reasoning setting changes: the batch cache key is this plus the frame bytes,
@@ -36,9 +36,7 @@ class FrameBatch(BaseModel):
     recap_frame_index: int | None
 
 
-SYSTEM = """You read on-screen text from degraded VHS captures of MTV's "Dial MTV" countdown show (1986-1993).
-Each frame is labelled with an index and timestamp. Lower-third frames are crops of the bottom of the picture,
-where MTV placed the music-video chyron (artist, song title, album, label) and, on Dial MTV, the countdown position.
+SYSTEM = profile.active().prompts["vision"] + """
 For each frame report what is legibly written. Always report artist and song from a music-video chyron, with or
 without a number. Report a rank only when a countdown number is visibly on screen; never infer one. Correct obvious VHS OCR
 artifacts only where the letters are unambiguous; otherwise transcribe what you see. Never guess unreadable text:
