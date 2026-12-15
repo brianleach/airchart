@@ -1,4 +1,4 @@
-# airchart
+<img src="docs/assets/airchart-logo.png" alt="airchart" width="640">
 
 Rebuilds TV countdown charts from surviving broadcast footage. It finds uploads of a show on YouTube and the Internet
 Archive, reads each countdown from the on-screen titles and the host's own words, cross-checks the two, resolves
