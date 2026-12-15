@@ -1,4 +1,4 @@
-"""Phase 1: find Dial MTV candidates on YouTube and the Internet Archive."""
+"""Phase 1: find candidate uploads for the active show profile on YouTube and the Internet Archive."""
 
 import json
 import logging
@@ -7,22 +7,12 @@ import re
 import requests
 from yt_dlp import YoutubeDL
 
-from . import config
+from . import config, profile
 from .state import State
 
 log = logging.getLogger(__name__)
 
-YOUTUBE_QUERIES = [
-    '"Dial MTV"',
-    *[f'"Dial MTV" {y}' for y in range(1986, 1994)],
-    '"Dial MTV" Adam Curry',
-    '"Dial MTV" Kevin Seal',
-    '"Dial MTV" Ray Cokes',
-    '"Dial MTV" countdown',
-]
-IA_QUERY = '("dial mtv" OR "dial-mtv") AND mediatype:(movies OR texts)'
 
-POSITIVE = re.compile(r"dial[\s-]*mtv", re.I)
 NEGATIVE = re.compile(
     r"\b(reacts?|reaction|remix(ed)?|cover|karaoke|lyrics?|nightcore|tiktok|shorts?|fortnite|roblox|ai[- ]generated)\b",
     re.I,
@@ -35,9 +25,9 @@ def classify(title: str, description: str, duration: float | None) -> tuple[bool
         return False, "negative keyword in title"
     if duration is not None and duration < MIN_DURATION_S:
         return False, "too short"
-    if POSITIVE.search(title or ""):
+    if profile.active().keyword.search(title or ""):
         return True, "title match"
-    if POSITIVE.search(description or ""):
+    if profile.active().keyword.search(description or ""):
         return True, "description match"
     return False, "no Dial MTV mention"
 
@@ -63,12 +53,12 @@ def internet_archive_search(rows: int = 500) -> list[dict]:
     resp = requests.get(
         "https://archive.org/advancedsearch.php",
         params={
-            "q": IA_QUERY,
+            "q": profile.active().internet_archive_query,
             "fl[]": ["identifier", "title", "description", "date", "mediatype"],
             "rows": rows,
             "output": "json",
         },
-        headers={"User-Agent": config.USER_AGENT},
+        headers={"User-Agent": profile.active().user_agent},
         timeout=60,
     )
     resp.raise_for_status()
@@ -110,7 +100,7 @@ def ia_candidate(d: dict) -> dict:
         "description": d["description"],
         "duration": None,
         "mediatype": d.get("mediatype"),
-        "queries": [IA_QUERY],
+        "queries": [profile.active().internet_archive_query],
     }
 
 
@@ -140,7 +130,7 @@ def add(cands: dict[str, dict], cand: dict) -> None:
 
 def discover(state: State, per_query: int = 50, include_ia: bool = True) -> dict[str, dict]:
     cands = load_candidates()
-    for q in YOUTUBE_QUERIES:
+    for q in profile.active().youtube_queries:
         try:
             results = state.cached("search_youtube", f"{q}|{per_query}", lambda q=q: youtube_search(q, per_query))
         except Exception as exc:
@@ -151,7 +141,7 @@ def discover(state: State, per_query: int = 50, include_ia: bool = True) -> dict
         log.info("%s: %d results", q, len(results))
     if include_ia:
         try:
-            for d in state.cached("search_ia", IA_QUERY, internet_archive_search):
+            for d in state.cached("search_ia", profile.active().internet_archive_query, internet_archive_search):
                 add(cands, ia_candidate(d))
         except Exception as exc:
             log.warning("Internet Archive search failed: %s", exc)

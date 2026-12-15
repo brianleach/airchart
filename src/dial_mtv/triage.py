@@ -8,7 +8,7 @@ from typing import Literal
 from pydantic import BaseModel, Field
 from yt_dlp import YoutubeDL
 
-from . import config, llm
+from . import config, llm, profile
 from .dates import parse_date
 from .state import State
 
@@ -85,9 +85,8 @@ class Triage(BaseModel):
     reasoning: str
 
 
-SYSTEM = """You triage archival video uploads for a dataset of MTV's "Dial MTV" viewer-request countdown \
-(US 1986-1991, hosted by VJs such as Adam Curry and Kevin Seal; MTV Europe 1991-1993, hosted by Ray Cokes and others).
-Decide whether the upload contains actual Dial MTV countdown footage, as opposed to a passing mention, a single music
+SYSTEM = profile.active().prompts["triage"] + f"""
+Decide whether the upload contains actual {profile.active().name} countdown footage, as opposed to a passing mention, a single music
 video that happened to air on the show, or something unrelated. Report the countdown window if the transcript shows it.
 List only countdown positions that the title, description or transcript actually state, with the transcript time.
 Auto-captions of VHS audio are noisy: keep artist and song text as heard; do not invent missing ranks.

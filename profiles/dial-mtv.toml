@@ -1,0 +1,53 @@
+# Dial MTV, MTV's viewer-request video countdown. The reference profile: every number here was measured or
+# checked against real footage, see docs/findings.md.
+
+name = "Dial MTV"
+
+# Dates outside this range are rejected. MTV Europe kept the Dial MTV name past 1993 (uploads show 1994 to 1995
+# editions), so the range runs to 1996.
+years = [1986, 1996]
+
+hosts = ["Adam Curry", "Kevin Seal", "Ray Cokes", "Rebecca de Ruvo"]
+
+# MusicBrainz and the Internet Archive ask clients to identify themselves.
+user_agent = "DialMTVArchive/0.1 (archival research script)"
+
+[regions]
+names = { US = "MTV US", EU = "MTV Europe" }
+default = "US"
+# An uploader's own wording outranks the model's region: one upload described as MTV Europe was triaged as US.
+hints = { EU = '\bmtv\s+europe\b|\bray\s+cokes\b|\brebecca\s+de\s+ruvo\b' }
+# With no other evidence, a date from this year on is assumed to be this region.
+from_year = { year = 1992, region = "EU" }
+
+[ranks]
+expected = 10   # a full countdown; fewer ranks found means a partial broadcast
+max = 12        # observations above this are discarded as misreads
+
+[search]
+youtube = [
+  '"Dial MTV"',
+  '"Dial MTV" 1986', '"Dial MTV" 1987', '"Dial MTV" 1988', '"Dial MTV" 1989',
+  '"Dial MTV" 1990', '"Dial MTV" 1991', '"Dial MTV" 1992', '"Dial MTV" 1993',
+  '"Dial MTV" Adam Curry',
+  '"Dial MTV" Kevin Seal',
+  '"Dial MTV" Ray Cokes',
+  '"Dial MTV" countdown',
+]
+internet_archive = '("dial mtv" OR "dial-mtv") AND mediatype:(movies OR texts)'
+# A title or description must match this to become a candidate.
+keyword = 'dial[\s-]*mtv'
+
+[musicbrainz]
+# Prefer recordings released by this year; a later reissue is used only when nothing earlier matches.
+max_year = 1996
+
+# The show-specific opening of each model prompt. The code supplies the generic instructions that follow, so a new
+# show only rewrites these. Each must stay byte-identical once a batch has run: they are part of every cached answer.
+[prompts]
+triage = "You triage archival video uploads for a dataset of MTV's \"Dial MTV\" viewer-request countdown (US 1986-1991, hosted by VJs such as Adam Curry and Kevin Seal; MTV Europe 1991-1993, hosted by Ray Cokes and others)."
+vision = """You read on-screen text from degraded VHS captures of MTV's "Dial MTV" countdown show (1986-1993).
+Each frame is labelled with an index and timestamp. Lower-third frames are crops of the bottom of the picture,
+where MTV placed the music-video chyron (artist, song title, album, label) and, on Dial MTV, the countdown position."""
+announcements = "You read Whisper transcripts of VJ talk from MTV's \"Dial MTV\" viewer-request countdown (1986-1993)."
+forum = "You extract Dial MTV countdown charts (MTV US 1986-1991, MTV Europe 1991-1993) from fan forum posts or"

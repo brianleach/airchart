@@ -39,8 +39,3 @@ SCENE_THRESHOLD = 0.4
 SCENE_MIN_GAP_S = 6.0
 VLM_BATCH = 10
 REVIEW_THRESHOLD = 0.75
-MAX_RANK = 12
-
-# MusicBrainz asks clients to identify themselves; this names the tool without personal contact details.
-USER_AGENT = "DialMTVArchive/0.1 (archival research script)"
-MB_MAX_YEAR = 1996

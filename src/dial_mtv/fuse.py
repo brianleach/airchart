@@ -2,7 +2,7 @@
 
 from rapidfuzz import fuzz
 
-from . import config
+from . import profile
 
 AGREE = 80
 # A ranked video's chyron appears just after the VJ names it and again near its end.
@@ -64,7 +64,7 @@ def observations(vlm: list[dict], announcements: list[dict], prelim: list[dict],
         spoken.append({"rank": p["rank"], "artist": p["artist"], "song": p["song"], "t": p.get("evidence_seconds"),
                        "conf": 0.5, "origin": "captions"})
     obs += spoken + attach_chyrons(unranked, spoken)
-    return [o for o in obs if 1 <= o["rank"] <= config.MAX_RANK]
+    return [o for o in obs if 1 <= o["rank"] <= profile.active().max_ranks]
 
 
 def fuse(obs: list[dict]) -> list[dict]:

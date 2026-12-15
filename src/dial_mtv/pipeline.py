@@ -3,10 +3,9 @@
 import importlib.util
 import json
 import logging
-import re
 from pathlib import Path
 
-from . import audio, config, media, textgate, vision
+from . import audio, config, media, profile, textgate, vision
 from .dates import is_full_date, parse_date
 from .fuse import fuse, observations
 from .state import State
@@ -68,19 +67,17 @@ def choose_date(triage: dict, vlm: list[dict]) -> tuple[str | None, str, list[st
     return value, kind, conflicts
 
 
-EUROPE = re.compile(r"\bmtv\s+europe\b|\bray\s+cokes\b|\brebecca\s+de\s+ruvo\b", re.I)
-
-
 def infer_region(triage: dict, air_date: str | None, text: str) -> tuple[str, bool]:
-    # The uploader's own "MTV Europe" label outranks the model, which tagged a clip titled and described as
-    # MTV Europe as US and split one broadcast in two.
-    if EUROPE.search(text):
-        return "EU", triage.get("region") != "EU"
-    if triage.get("region") in ("US", "EU"):
+    show = profile.active()
+    # The uploader's own wording outranks the model, which tagged a clip titled and described as MTV Europe as US
+    # and split one broadcast in two.
+    if named := show.region_from_text(text):
+        return named, triage.get("region") != named
+    if triage.get("region") in show.regions:
         return triage["region"], False
-    if air_date and int(air_date[:4]) >= 1992:
-        return "EU", True
-    return "US", True
+    if show.late_region and air_date and int(air_date[:4]) >= show.late_region[0]:
+        return show.late_region[1], True
+    return show.default_region, True
 
 
 def process(state: State, cand: dict, use_llm: bool = True) -> dict | None:

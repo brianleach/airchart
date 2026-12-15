@@ -8,7 +8,7 @@ import requests
 import requests_cache
 from rapidfuzz import fuzz
 
-from . import config
+from . import config, profile
 from .state import State
 
 MB_URL = "https://musicbrainz.org/ws/2/recording"
@@ -25,7 +25,7 @@ def session() -> requests_cache.CachedSession:
     if _session is None:
         config.CACHE.mkdir(parents=True, exist_ok=True)
         _session = requests_cache.CachedSession(str(config.CACHE / "musicbrainz"), backend="sqlite", expire_after=-1)
-        _session.headers["User-Agent"] = config.USER_AGENT
+        _session.headers["User-Agent"] = profile.active().user_agent
     return _session
 
 
@@ -88,7 +88,7 @@ def _year(rec: dict) -> int | None:
 def best_match(artist: str, song: str, recordings: list[dict]) -> dict | None:
     good = [r for r in recordings if score(artist, song, r) >= MIN_SCORE]
     # MusicBrainz often dates a song's only listed recording to a later reissue, so the year cap is a preference.
-    period = [r for r in good if (_year(r) or 0) <= config.MB_MAX_YEAR]
+    period = [r for r in good if (_year(r) or 0) <= profile.active().musicbrainz_max_year]
     ranked = sorted(period or good, key=lambda r: (-score(artist, song, r), _year(r) or 9999))
     if not ranked or score(artist, song, ranked[0]) < MIN_SCORE:
         return None
