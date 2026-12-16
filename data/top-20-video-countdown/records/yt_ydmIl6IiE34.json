@@ -1,0 +1,190 @@
+{
+  "source_id": "yt:ydmIl6IiE34",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=ydmIl6IiE34",
+  "region": "US",
+  "air_date": "1993",
+  "date_confidence": "exact",
+  "date_conflicts": [
+    "1995"
+  ],
+  "vj": "Daisy Fuentes",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "Strong Enough",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 1212.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Live",
+      "song_raw": "Lightning Crashes",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.8,
+      "t": 1125.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "All-4-One",
+      "song_raw": "I Love You (Club Mix)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.35,
+      "t": 1118.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "TLC",
+      "song_raw": "Red Light Special",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.8,
+      "t": 762.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "The Cranberries",
+      "song_raw": "Ode To My Family",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 757.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "The Notorious B.I.G.",
+      "song_raw": "Big Poppa",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 645.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "Thank You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.65,
+      "t": 622.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Brandy",
+      "song_raw": "Baby",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 610.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Dave Matthews Band",
+      "song_raw": "What Would You Say",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 541.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Dionne Farris",
+      "song_raw": "I Know",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.85,
+      "t": 532.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "The Offspring",
+      "song_raw": "Gotta Get Away",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 515.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Madonna",
+      "song_raw": "Bedtime Story",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 442.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Oasis",
+      "song_raw": "Live Forever",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 409.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Melissa Etheridge",
+      "song_raw": "If I Wanted To",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 385.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Van Halen",
+      "song_raw": "Can't Stop Lovin' You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.8,
+      "t": 313.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Bruce Springsteen",
+      "song_raw": "Murder Incorporated",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 227.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Green Day",
+      "song_raw": "When I Come Around",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 188.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Tom Petty",
+      "song_raw": "It's Good to Be King",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.75,
+      "t": 139.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "nine inch nails",
+      "song_raw": "hurt (Live)",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 29.0,
+      "alternatives": []
+    }
+  ],
+  "notes": [
+    "conflicting date evidence: 1995"
+  ]
+}

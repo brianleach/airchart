@@ -1,0 +1,24 @@
+{
+  "source_id": "yt:Rjj6E9IYOeA",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=Rjj6E9IYOeA",
+  "region": "US",
+  "air_date": "1992",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Steve",
+  "source_timestamp_start": 3.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 20,
+      "artist_raw": "Poison",
+      "song_raw": "Stand",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.88,
+      "t": 18.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

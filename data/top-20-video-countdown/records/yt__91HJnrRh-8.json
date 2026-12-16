@@ -1,0 +1,24 @@
+{
+  "source_id": "yt:_91HJnrRh-8",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=_91HJnrRh-8",
+  "region": "US",
+  "air_date": "1993",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 20,
+      "artist_raw": "Rod Stewart",
+      "song_raw": "Have I Told You Lately",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.78,
+      "t": 27.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

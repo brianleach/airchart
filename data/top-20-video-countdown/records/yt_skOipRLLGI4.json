@@ -1,0 +1,24 @@
+{
+  "source_id": "yt:skOipRLLGI4",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=skOipRLLGI4",
+  "region": "EU",
+  "air_date": "1992-05-15",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Steve Isaacs",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 20,
+      "artist_raw": "The Cure",
+      "song_raw": "Friday I'm in Love",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 20.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

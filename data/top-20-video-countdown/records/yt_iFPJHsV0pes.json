@@ -1,0 +1,195 @@
+{
+  "source_id": "yt:iFPJHsV0pes",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=iFPJHsV0pes",
+  "region": "US",
+  "air_date": "1996-12-07",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Simon Rex",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Dr. Dre",
+      "song_raw": "Been There Done That",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 130.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Bush",
+      "song_raw": "Swallowed",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "No Doubt",
+      "song_raw": "Don't Speak",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "If It Makes You Happy",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "311",
+      "song_raw": "All Mixed Up",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Celine Dion",
+      "song_raw": "It's All Coming Back to Me Now",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Marilyn Manson",
+      "song_raw": "The Beautiful People",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Toni Braxton",
+      "song_raw": "Un-Break My Heart",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "R.E.M.",
+      "song_raw": "Bittersweet Me",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Soundgarden",
+      "song_raw": "Blow Up the Outside World",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Sublime",
+      "song_raw": "What I Got",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Red Hot Chili Peppers",
+      "song_raw": "Love Rollercoaster",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "New Edition",
+      "song_raw": "I'm Still in Love with You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Cake",
+      "song_raw": "The Distance",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Babyface feat. LL Cool J, Howard Hewett, Jody Watley and Jeffrey Daniels",
+      "song_raw": "This Is for the Lover in You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Snoop Doggy Dogg feat. Charlie Wilson",
+      "song_raw": "Snoop's Upside Ya Head",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Keith Sweat feat. Athena Cage",
+      "song_raw": "Nobody",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Blackstreet feat. Dr. Dre & Queen Pen",
+      "song_raw": "No Diggity",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "The Smashing Pumpkins",
+      "song_raw": "Thirty-Three",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "En Vogue",
+      "song_raw": "Don't Let Go (Love)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

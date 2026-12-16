@@ -1,0 +1,219 @@
+{
+  "source_id": "yt:NNd9OwkNLCI",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=NNd9OwkNLCI",
+  "region": "US",
+  "air_date": "1991-09",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Marky Mark and the Funky Bunch",
+      "song_raw": "Good Vibrations",
+      "extraction_method": "audio_transcript",
+      "confidence": 5.0,
+      "t": 713.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Color Me Badd (spoken 'CMB' / 'Color Me Bad')",
+      "song_raw": "I Adore Mi Amor",
+      "extraction_method": "audio_transcript",
+      "confidence": 4.0,
+      "t": 631.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Van Halen",
+      "song_raw": "Runaround",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 567.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Paula Abdul",
+      "song_raw": "The Promise of a New Day",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 505.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Firehouse",
+      "song_raw": "Love of a Lifetime",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 676.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Mariah Carey",
+      "song_raw": "(song title not spoken in transcript — likely 'Emotions')",
+      "extraction_method": "audio_transcript",
+      "confidence": 1.429,
+      "t": 671.0,
+      "alternatives": [
+        {
+          "artist": "Mariah Carey",
+          "song": "Emotions",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Extreme",
+      "song_raw": "Hole Hearted (spoken 'wholehearted')",
+      "extraction_method": "audio_transcript",
+      "confidence": 4.0,
+      "t": 449.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Guns N' Roses",
+      "song_raw": "You Could Be Mine",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 664.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Jesus Jones",
+      "song_raw": "Real Real Real",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 661.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Metallica",
+      "song_raw": "Enter Sandman",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 421.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "Motownphilly",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 390.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Mötley Crüe",
+      "song_raw": "Primal Scream",
+      "extraction_method": "audio_transcript",
+      "confidence": 4.31,
+      "t": 304.0,
+      "alternatives": [
+        {
+          "artist": "Color Me Badd",
+          "song": "I Adore Mi Amor",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "artist_raw": "RICKY BELL",
+      "song_raw": "BELL BIV DEVOE",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 240.0,
+      "alternatives": [
+        {
+          "artist": "Bell Biv DeVoe featuring Bobby Brown, Johnny Gill, Ralph Tresvant",
+          "song": "Word to the Mutha",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Bryan Adams",
+      "song_raw": "Can't Stop This Thing We Started",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 378.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "(artist not named in transcript — likely C+C Music Factory, garbled/unspoken)",
+      "song_raw": "Things That Make You Go Hmmmm",
+      "extraction_method": "audio_transcript",
+      "confidence": 1.429,
+      "t": 375.0,
+      "alternatives": [
+        {
+          "artist": "C & C Music Factory",
+          "song": "Things That Make You Go Hmmm...",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "artist_raw": "EMF",
+      "song_raw": "Lies",
+      "extraction_method": "audio_transcript",
+      "confidence": 4.0,
+      "t": 372.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "MC Skat Kat (with the Stray Mob)",
+      "song_raw": "Scat Strut",
+      "extraction_method": "audio_transcript",
+      "confidence": 4.0,
+      "t": 177.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Tom Petty & the Heartbreakers",
+      "song_raw": "Into the Great Wide Open",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 164.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Karyn White",
+      "song_raw": "Romantic",
+      "extraction_method": "audio_transcript",
+      "confidence": 5.0,
+      "t": 135.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Siouxsie & the Banshees",
+      "song_raw": "Kiss Them for Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 98.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

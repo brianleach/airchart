@@ -1,0 +1,42 @@
+{
+  "source_id": "yt:QrZqE8l6Nf8",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=QrZqE8l6Nf8",
+  "region": "US",
+  "air_date": null,
+  "date_confidence": "unknown",
+  "date_conflicts": [],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 18,
+      "artist_raw": "John Lennon",
+      "song_raw": "Nobody Told Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 84.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "April Wine",
+      "song_raw": "This Could Be the Right One",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 52.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Daryl Hall and John Oates",
+      "song_raw": "Adult Education",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 47.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

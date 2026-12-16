@@ -1,0 +1,230 @@
+{
+  "source_id": "yt:tXhAK9VUsc0",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=tXhAK9VUsc0",
+  "region": "US",
+  "air_date": "1990-02-24",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Janet Jackson",
+      "song_raw": "Escapade",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 287.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "The B-52's",
+      "song_raw": "Roam",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 254.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Roxette",
+      "song_raw": "Dangerous",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.94,
+      "t": 249.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Paula Abdul",
+      "song_raw": "Opposites Attract",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 246.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Bad English",
+      "song_raw": "Price of Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.82,
+      "t": 242.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Billy Joel",
+      "song_raw": "I Go to Extremes",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 239.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Warrant",
+      "song_raw": "Sometimes She Cries",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 237.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Joan Jett",
+      "song_raw": "Dirty Deeds",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 160.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Richard Marx",
+      "song_raw": "Too Late to Say Goodbye",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 228.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Alannah Myles",
+      "song_raw": "Black Velvet",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.75,
+      "t": 223.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Michael Penn",
+      "song_raw": "No Myth",
+      "extraction_method": "hybrid",
+      "confidence": 0.9,
+      "t": 61.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Phil Collins",
+      "song_raw": "I Wish It Would Rain Down",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "t": 145.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Rod Stewart",
+      "song_raw": "Downtown Train",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.649,
+      "t": 140.0,
+      "alternatives": [
+        {
+          "artist": "FINE YOUNG CANNIBALS",
+          "song": "THE DEEPER I LOVE",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Whitesnake",
+      "song_raw": "The Deeper the Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.539,
+      "t": 136.0,
+      "alternatives": [
+        {
+          "artist": "PAULA ABDUL",
+          "song": "OPPOSITES ATTRACT",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "artist_raw": "D MOB",
+      "song_raw": "C'MON GET MY LOVE",
+      "extraction_method": "hybrid",
+      "confidence": 0.731,
+      "t": 132.367,
+      "alternatives": [
+        {
+          "artist": "BAD ENGLISH",
+          "song": "PRICE OF LOVE",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Janie's Got a Gun",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.99,
+      "t": 129.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "THE ROLLING STONES",
+      "song_raw": "ALMOST HEAR YOU SIGH",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 126.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Kiss",
+      "song_raw": "Forever",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.357,
+      "t": 122.0,
+      "alternatives": [
+        {
+          "artist": "Joan Jett",
+          "song": "Dirty Deeds",
+          "support": 1
+        },
+        {
+          "artist": "WARRANT",
+          "song": "SOMETIMES SHE CRIES",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "artist_raw": "ERIC CLAPTON",
+      "song_raw": "BAD LOVE",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 119.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Technotronic",
+      "song_raw": "Get Up (Before The Night Is Over)",
+      "extraction_method": "hybrid",
+      "confidence": 0.976,
+      "t": 58.0,
+      "alternatives": [
+        {
+          "artist": "ALANNAH MYLES",
+          "song": "BLACK VELVET",
+          "support": 1
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

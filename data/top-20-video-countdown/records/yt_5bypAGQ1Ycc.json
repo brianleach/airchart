@@ -1,0 +1,42 @@
+{
+  "source_id": "yt:5bypAGQ1Ycc",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=5bypAGQ1Ycc",
+  "region": "US",
+  "air_date": "1988-12-09",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": 0.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Bangles",
+      "song_raw": "In Your Room",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.35,
+      "t": 0.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Bangles",
+      "song_raw": "In Your Room",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.8,
+      "t": 166.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Bangles",
+      "song_raw": "In Your Room",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.55,
+      "t": 122.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

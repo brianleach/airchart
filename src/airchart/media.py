@@ -105,8 +105,9 @@ def scene_frames(video: Path, out_dir: Path) -> list[dict]:
                 str(out_dir / "sc_%06d.jpg")])
     times = [float(m.group(1)) for line in proc.stderr.splitlines() if "showinfo" in line and (m := SHOWINFO_T.search(line))]
     files = sorted(out_dir.glob("sc_*.jpg"))
+    # ffmpeg has been seen to write one more frame than showinfo lines; pair from the start and ignore the tail.
     frames, last = [], float("-inf")
-    for p, t in zip(files, times, strict=True):
+    for p, t in zip(files, times):
         # VHS tracking noise reads as a cut; one full frame per SCENE_MIN_GAP_S is enough to catch a slate.
         if t - last >= config.SCENE_MIN_GAP_S:
             frames.append({"path": str(p), "t": t, "kind": "full_frame"})

@@ -103,6 +103,8 @@ def merge(records: list[dict], state: State) -> tuple[list[dict], list[dict], di
     out = []
     for b in broadcasts.values():
         entries = [b["entries"][r] for r in sorted(b["entries"])]
+        if not entries:
+            continue  # a clip that yielded nothing adds no chart data; keep its record, not an empty broadcast
         expected = max([profile.active().expected_ranks, *(e["rank"] for e in entries)])
         missing = [r for r in range(1, expected + 1) if r not in b["entries"]]
         notes = list(b["notes"])
