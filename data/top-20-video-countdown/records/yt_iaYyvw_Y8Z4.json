@@ -1,0 +1,24 @@
+{
+  "source_id": "yt:iaYyvw_Y8Z4",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=iaYyvw_Y8Z4",
+  "region": "US",
+  "air_date": "1984",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": 0.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 10,
+      "artist_raw": "Huey Lewis and the News",
+      "song_raw": "Heart of Rock and Roll",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 22.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

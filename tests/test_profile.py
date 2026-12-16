@@ -114,3 +114,13 @@ def test_export_file_names_follow_the_profile(second_show, monkeypatch, tmp_path
     finally:
         monkeypatch.delenv("AIRCHART_PROFILE")
         profile.active.cache_clear()
+
+
+def test_top_20_region_hint_reads_only_the_title():
+    from airchart.pipeline import infer_region
+    show = profile.load("top-20-video-countdown")
+    assert show.hints_in_title_only is True
+    title = "MTV Top 20 Video Countdown (US)_October 19, 1996"
+    desc = "Original Air Date: October 19, 1996\nMTV Europe\nOctober 28, 1996"
+    hint_text = title if show.hints_in_title_only else f"{title}\n{desc}"
+    assert infer_region({"region": "US"}, "1996-10-19", hint_text) == ("US", False)

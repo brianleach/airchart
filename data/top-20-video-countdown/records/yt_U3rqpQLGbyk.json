@@ -1,0 +1,195 @@
+{
+  "source_id": "yt:U3rqpQLGbyk",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+  "region": "US",
+  "air_date": "1997-11-22",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Mike Kasem",
+  "source_timestamp_start": 15.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Chumbawamba",
+      "song_raw": "Tubthumping",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Usher",
+      "song_raw": "You Make Me Wanna...",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Mariah Carey",
+      "song_raw": "Butterfly",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Oasis",
+      "song_raw": "Don't Go Away",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "LL Cool J",
+      "song_raw": "Phenomenon",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Mase",
+      "song_raw": "Feels So Good",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.88,
+      "t": 55.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Days of the New",
+      "song_raw": "Touch, Peel and Stand",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.94,
+      "t": 15.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "The Verve",
+      "song_raw": "Bitter Sweet Symphony",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Robyn",
+      "song_raw": "Show Me Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Salt N' Pepa",
+      "song_raw": "R U Ready",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Radiohead",
+      "song_raw": "Karma Police",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Spice Girls",
+      "song_raw": "Spice Up Your Life",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "4 Seasons Of Loneliness",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "The Wallflowers",
+      "song_raw": "Three Marlenas",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Allure Feat. 112",
+      "song_raw": "All Cried Out",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Everclear",
+      "song_raw": "Everything To Everyone",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Pink",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Smash Mouth",
+      "song_raw": "Walkin' On The Sun",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "A Song For Mama",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Bush",
+      "song_raw": "Mouth",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

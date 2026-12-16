@@ -1,0 +1,69 @@
+{
+  "source_id": "yt:jEnrdiqynd0",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=jEnrdiqynd0",
+  "region": "US",
+  "air_date": "1990-04-21",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Robert Rusler (guest host)",
+  "source_timestamp_start": 148.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Sinead O'Connor",
+      "song_raw": "Nothing Compares 2 U",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": 1008.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Motley Crue",
+      "song_raw": "Without You",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 728.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Aerosmith",
+      "song_raw": "What It Takes",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 486.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Jane Child",
+      "song_raw": "Don't Want To Fall In Love",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 426.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Michael Bolton",
+      "song_raw": "How Can We Be Lovers",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 184.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Madonna",
+      "song_raw": "Vogue",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": 148.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

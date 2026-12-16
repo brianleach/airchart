@@ -1,0 +1,33 @@
+{
+  "source_id": "yt:Og_1g8QnjLY",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=Og_1g8QnjLY",
+  "region": "US",
+  "air_date": "1990-06-30",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Downtown Julie Brown",
+  "source_timestamp_start": 104.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "New Kids on the Block",
+      "song_raw": "unknown (VJ says 'Guess who it is' but never names the song on air)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 526.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Depeche Mode",
+      "song_raw": "Enjoy The Silence",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 106.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

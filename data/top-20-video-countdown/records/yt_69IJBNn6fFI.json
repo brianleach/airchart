@@ -1,0 +1,195 @@
+{
+  "source_id": "yt:69IJBNn6fFI",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+  "region": "US",
+  "air_date": "1997-04-19",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Bill Bellamy",
+  "source_timestamp_start": 60.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Puff Daddy",
+      "song_raw": "Can't Nobody Hold Me Down",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.55,
+      "t": 81.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Falling in Love (Is Hard on the Kness)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "BLACKSTREET",
+      "song_raw": "don't leave me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 47.04,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Babyface",
+      "song_raw": "Everytime I Close My Eyes",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Monica",
+      "song_raw": "For You I Will [Space Jam Soundtrack]",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Collective Soul",
+      "song_raw": "Precious Declaration",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "The Verve Pipe",
+      "song_raw": "The Freshmen",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "THE WALLFLOWERS",
+      "song_raw": "one headlight",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 17.04,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "U2",
+      "song_raw": "Staring at the Sun",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Sublime",
+      "song_raw": "Santeria",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "The Notorious B.I.G.",
+      "song_raw": "Hypnotize (feat. Puff Daddy)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "The Offspring",
+      "song_raw": "Gone Away",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Jewel",
+      "song_raw": "You Were Meant for Me",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Jamiroquai",
+      "song_raw": "Virtual Insanity",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Beck",
+      "song_raw": "The New Pollution",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Hanson",
+      "song_raw": "MMMBop",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Squirrel Nut Zippers",
+      "song_raw": "Hell",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Fiona Apple",
+      "song_raw": "Sleep to Dream",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "Everyday Is a Winding Road",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Live",
+      "song_raw": "Freaks",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

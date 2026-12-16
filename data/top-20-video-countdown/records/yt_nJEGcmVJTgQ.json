@@ -1,0 +1,39 @@
+{
+  "source_id": "yt:nJEGcmVJTgQ",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=nJEGcmVJTgQ",
+  "region": "US",
+  "air_date": "1984",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": 26.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 6,
+      "artist_raw": "Cyndi Lauper",
+      "song_raw": "Time After Time",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.527,
+      "t": 283.0,
+      "alternatives": [
+        {
+          "artist": "Cindy",
+          "song": "Time After Time",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Slade",
+      "song_raw": "Run Runaway",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 25.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

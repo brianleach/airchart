@@ -359,3 +359,20 @@ Two findings:
   little else.
 - The duplicate-song guard added after the Dial MTV 1988 caller bug fired on its own: Dionne Farris "I Know" appeared
   at both 16 and 17 in the 1995 chart and went to the review queue.
+
+## 18. Top 20 batch 2 and dual-airing uploads
+
+Thirteen dated Top 20 clips, 91 minutes of footage, 517,232 tokens. One was skipped by triage as a partial countdown,
+leaving 12. The archive now holds 14 broadcasts and 196 entries.
+
+Five more complete twenty-entry charts (1994, 1996-09-14, 1996-10-19, 1997-04-19, 1997-11-22). The two 1990-04-21
+uploads merged into one 13-entry broadcast, and the 1987-01-10 vidcheck gave 10 entries.
+
+Two findings:
+
+- Late-90s Top 20 charts are mostly unconfirmed. With no song-title chyron, 18 or 19 of each 20 entries rest on voice
+  alone at confidence 0.5 and land in the review queue. That is the show, not the pipeline: it has no on-screen
+  titles to corroborate.
+- Some uploads list a US air date in the title and an MTV Europe repeat in the description. The uploader region hint
+  matched the description and tagged two US broadcasts as EU. The Top 20 profile now applies region hints to the
+  title only (`hints_scope = "title"`), where "(US)" appears. Rebuilding from cache at zero budget fixed both.

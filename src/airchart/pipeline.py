@@ -110,8 +110,13 @@ def make_record(cand: dict, triage: dict, window: tuple[float, float] | None, ob
                 spoken_vj: str | None) -> dict:
     sid = cand["source_id"]
     air_date, date_conf, conflicts = choose_date(triage, vlm)
-    region, region_inferred = infer_region(triage, air_date,
-                                           f"{cand.get('title') or ''}\n{cand.get('description') or ''}")
+    show = profile.active()
+    # Some uploads list a US air date in the title and an MTV Europe repeat date in the description. When a profile
+    # says so, only the title is trusted for the uploader's region label.
+    hint_text = cand.get("title") or ""
+    if not show.hints_in_title_only:
+        hint_text += f"\n{cand.get('description') or ''}"
+    region, region_inferred = infer_region(triage, air_date, hint_text)
     notes = []
     if region_inferred:
         notes.append("region inferred")

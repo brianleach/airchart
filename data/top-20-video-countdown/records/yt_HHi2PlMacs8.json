@@ -1,0 +1,195 @@
+{
+  "source_id": "yt:HHi2PlMacs8",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+  "region": "US",
+  "air_date": "1996-10-19",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Daisy Fuentes",
+  "source_timestamp_start": 0.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "The Fugees",
+      "song_raw": "Ready or Not",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": 168.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Metallica",
+      "song_raw": "Hero of the Day",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Blackstreet feat. Dr. Dre & Queen Pen",
+      "song_raw": "No Diggity",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Keith Sweat feat. Kut Klose",
+      "song_raw": "Twisted",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Rage Against the Machine",
+      "song_raw": "People of the Sun",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Donna Lewis",
+      "song_raw": "I Love You Always Forever",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Sublime",
+      "song_raw": "What I Got",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "No Doubt",
+      "song_raw": "Don't Speak",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Bone Thugs-n-Harmony",
+      "song_raw": "Days of Our Livez (Set It Off Soundtrack)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Alanis Morissette",
+      "song_raw": "head over feet",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 82.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "311",
+      "song_raw": "Down",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "If It Makes You Happy",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Counting Crows",
+      "song_raw": "Angels of the Silences",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Ghost Town DJ's",
+      "song_raw": "My Boo",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "The Wallflowers",
+      "song_raw": "6th Avenue Heartache",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Dr. Dre",
+      "song_raw": "Been There, Done That",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "R.E.M.",
+      "song_raw": "Bittersweet Me",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Salt N' Pepa",
+      "song_raw": "Champagne (Bulletproof Soundtrack)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Hootie & the Blowfish",
+      "song_raw": "Sad Caper",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Madonna",
+      "song_raw": "You Must Love Me (Evita Soundtrack)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}
