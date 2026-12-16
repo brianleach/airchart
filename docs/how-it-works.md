@@ -70,6 +70,12 @@ human already said it was.
 - One lower-third crop every 2 seconds, plus one full frame per 6 seconds at hard cuts. `mpdecimate` drops frames with
   no visible change, which removes held slates and freeze frames but keeps nearly every crop on moving VHS footage.
 
+## Cleanup
+
+When a clip finishes and its record is written, its media directory (video, audio and sampled frames) is deleted,
+along with the cache entries that pointed at it. Records, transcripts and vision readings stay. Set
+`AIRCHART_KEEP_MEDIA=1` to keep the media for re-fusion.
+
 ## Long recordings without a window
 
 When triage cannot find a countdown window (common on multi-hour broadcasts and Internet Archive items) and

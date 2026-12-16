@@ -54,6 +54,7 @@ def run_candidates(state: State, ids: list[str] | None, use_llm: bool) -> list[d
             if rec:
                 results.append(rec)
                 log.info("%s: %d entries", cand["source_id"], len(rec.get("entries", [])))
+                pipeline.cleanup_source(state, cand["source_id"])
         except spend.BudgetExceeded:
             raise  # every later candidate would hit the same wall; stop the batch instead of logging each one
         except Exception as exc:  # one bad upload must not stop the batch; the state DB records the failure

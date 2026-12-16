@@ -72,6 +72,9 @@ COOKIES = Path(os.environ.get("AIRCHART_COOKIES", Path.home() / ".config" / "air
 # for the countdown window, then download just that part of the video. Saves most of the video download and vision cost.
 AUDIO_FIRST = os.environ.get("AIRCHART_AUDIO_FIRST", "").lower() in ("1", "true", "yes")
 
+# Delete a clip's downloaded video, audio and frames once its record is written. Set to 1 to keep them for re-fusion.
+KEEP_MEDIA = os.environ.get("AIRCHART_KEEP_MEDIA", "").lower() in ("1", "true", "yes")
+
 
 def yt_dlp_options() -> dict:
     """Shared yt-dlp options: the signed-in cookies file when present, and node as a JS runtime.
