@@ -1,0 +1,111 @@
+{
+  "source_id": "ia:vts-01-1_20201109_2102",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/vts-01-1_20201109_2102",
+  "region": "US",
+  "air_date": "1986-04-18",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Martha Quinn",
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Heart",
+      "song_raw": "These Dreams",
+      "extraction_method": "hybrid",
+      "confidence": 0.628,
+      "t": 36.0,
+      "alternatives": [
+        {
+          "artist": "Mötley Crüe",
+          "song": "Home Sweet Home",
+          "support": 4
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Ozzy Osbourne",
+      "song_raw": "Shot in the Dark",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Falco",
+      "song_raw": "Rock Me Amadeus",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Whitney Houston",
+      "song_raw": "Greatest Love of All",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Prince",
+      "song_raw": "Kiss",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Ratt",
+      "song_raw": "You're In Love",
+      "extraction_method": "hybrid",
+      "confidence": 0.95,
+      "t": 1388.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Kiss",
+      "song_raw": "Tears Are Falling",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Dokken",
+      "song_raw": "In My Dreams",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Heart",
+      "song_raw": "These Dreams",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Sly Fox",
+      "song_raw": "Let's Go All the Way",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 266.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

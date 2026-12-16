@@ -1954,6 +1954,127 @@
   },
   {
     "reason": "low_confidence",
+    "broadcast_id": "5bc64bd7f1bd67cc",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "TALKING HEADS",
+      "song_raw": "Wild Wild Life",
+      "artist_normalized": "Talking Heads",
+      "song_normalized": "Wild Wild Life",
+      "musicbrainz_id": "d9a6be8b-e2aa-4620-9e0b-553f1b5a4829",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.649,
+      "source_url": "https://archive.org/details/vts-01-1_20201111_2159?start=2441",
+      "source_timestamp": "00:40:41"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "5bc64bd7f1bd67cc",
+    "entry": {
+      "rank": 14,
+      "artist_raw": "Human League",
+      "song_raw": "Human",
+      "artist_normalized": "The Human League",
+      "song_normalized": "Human",
+      "musicbrainz_id": "23a6f8a0-14c6-4e9d-8c4e-179d64e7ccb8",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.705,
+      "source_url": "https://archive.org/details/vts-01-1_20201111_2159?start=1014",
+      "source_timestamp": "00:16:54"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "5bc64bd7f1bd67cc",
+    "entry": {
+      "rank": 18,
+      "artist_raw": "THE BANGLES",
+      "song_raw": "Walk Like An Egyptian",
+      "artist_normalized": "The Bangles",
+      "song_normalized": "Walk Like an Egyptian",
+      "musicbrainz_id": "6a4fc110-ae48-4abb-a1f4-0c295a791f78",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.626,
+      "source_url": "https://archive.org/details/vts-01-1_20201111_2159?start=2598",
+      "source_timestamp": "00:43:18"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "5bc64bd7f1bd67cc",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "STEVE MILLER BAND",
+      "song_raw": "I Want To Make The World Turn Around",
+      "artist_normalized": "Steve Miller Band",
+      "song_normalized": "I Want to Make the World Turn Around",
+      "musicbrainz_id": "978f67b9-1fa2-4d6a-b9e5-8a0dab9372b8",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.657,
+      "source_url": "https://archive.org/details/vts-01-1_20201111_2159?start=1979",
+      "source_timestamp": "00:32:59"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "5bc64bd7f1bd67cc",
+    "entry": {
+      "rank": 20,
+      "artist_raw": "GLASS TIGER",
+      "song_raw": "Someday",
+      "artist_normalized": "Glass Tiger",
+      "song_normalized": "Someday",
+      "musicbrainz_id": "1bebd947-65f3-478c-aa04-e7412dddebcd",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.636,
+      "source_url": "https://archive.org/details/vts-01-1_20201111_2159?start=2591",
+      "source_timestamp": "00:43:11"
+    }
+  },
+  {
+    "reason": "duplicate_song",
+    "broadcast_id": "5bc64bd7f1bd67cc",
+    "ranks": [
+      10,
+      12
+    ],
+    "candidates": [
+      {
+        "rank": 10,
+        "artist_raw": "David Lee Roth",
+        "song_raw": "That's Life",
+        "artist_normalized": "David Lee Roth",
+        "song_normalized": "That's Life",
+        "musicbrainz_id": "72e03feb-3326-452a-892a-4653c314f6d5",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.768,
+        "source_url": "https://archive.org/details/vts-01-1_20201111_2159?start=2414",
+        "source_timestamp": "00:40:14"
+      },
+      {
+        "rank": 12,
+        "artist_raw": "David Lee Roth",
+        "song_raw": "That's Life",
+        "artist_normalized": "David Lee Roth",
+        "song_normalized": "That's Life",
+        "musicbrainz_id": "72e03feb-3326-452a-892a-4653c314f6d5",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.821,
+        "source_url": "https://archive.org/details/vts-01-1_20201111_2159?start=1260",
+        "source_timestamp": "00:21:00"
+      }
+    ]
+  },
+  {
+    "reason": "low_confidence",
     "broadcast_id": "c26f8fb4558ae934",
     "entry": {
       "rank": 1,

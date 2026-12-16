@@ -409,3 +409,19 @@ Two Internet Archive items could not be processed: `ia:vts-01-1_20201109_2102` (
 `ia:vts-01-1_20201111_2159` (Top 20) are DVD-folder uploads of many `VTS_01_*.mp4` files; yt-dlp picks the 1-second
 `VIDEO_TS.mp4` intro, which has no audio stream. They need part-level handling. One IA download also timed out once and
 succeeded on retry.
+
+## 21. Queues finished
+
+Both queues are done: every clip worth extracting has a record, or was skipped by triage as not holding a countdown.
+
+| Show | Broadcasts | Entries |
+|---|---|---|
+| Dial MTV | 22 | 116 |
+| MTV Top 20 Video Countdown | 45 | 526 |
+
+The two DVD-folder Internet Archive items were processed by concatenating their `VTS_01_N.mp4` parts first:
+`ia:vts-01-1_20201111_2159` (Top 20, 12-19-1986, 52 min) gave a full 20-entry chart, and
+`ia:vts-01-1_20201109_2102` (Dial MTV, 1986-04-18, 2.5 h) gave 10 entries. The Top 20 1996-10-19 item that had
+timed out downloaded on retry.
+
+Total ledger for both archives: 10,910,306 tokens across 2,188 calls.
