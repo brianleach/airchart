@@ -21,22 +21,42 @@ def media_dir(sid: str) -> Path:
 def extract_media(state: State, cand: dict, window: tuple[float, float] | None, use_llm: bool) -> dict:
     sid, url = cand["source_id"], cand["url"]
     d = media_dir(sid)
+    full_transcript: list[dict] | None = None
+    if config.AUDIO_FIRST and window is None and use_llm:
+        audio_file = state.cached("audio_download", sid, lambda: media.download_audio(url, d / "audio_dl"))
+        wav = d / "audio.wav"
+        full_transcript = state.cached(f"whisper_full_{config.WHISPER_MODEL}", sid,
+                                       lambda: audio.transcribe(str(media.extract_audio(Path(audio_file["path"]), wav))))
+        found = state.cached("window", sid, lambda: audio.find_window(full_transcript))
+        if found:
+            window = (found["start_seconds"], found["end_seconds"])
+            log.info("%s: audio-first found a countdown window at %.0f-%.0fs", sid, window[0], window[1])
+        else:
+            log.info("%s: audio-first found no countdown window, keeping the whole recording", sid)
     dl = state.cached("download", sid, lambda: media.download(url, d / "video", window))
     video = Path(dl["path"])
 
     transcript: list[dict] = []
     whisper_stage = f"whisper_{config.WHISPER_MODEL}"
-    # A cached transcript needs no library: only a fresh transcription does. Without this, an environment missing the
-    # audio extra silently dropped every spoken rank from records rebuilt out of cache.
-    cached = state.load(whisper_stage, sid)
-    if cached is not None:
-        transcript = cached
-    elif importlib.util.find_spec("faster_whisper"):
-        wav = d / "audio.wav"
-        transcript = state.cached(whisper_stage, sid,
-                                  lambda: audio.transcribe(str(media.extract_audio(video, wav))))
+    if full_transcript is not None:
+        # The full transcript is in recording time; slice it to the downloaded video and shift to its timebase, which
+        # is what announcements and fusion expect.
+        offset = dl["offset"]
+        end = window[1] + media.WINDOW_PAD_S if window else float("inf")
+        transcript = [{**s, "start": s["start"] - offset, "end": s["end"] - offset}
+                      for s in full_transcript if offset <= s["start"] <= end]
     else:
-        log.warning("faster-whisper not installed (uv sync --extra audio); skipping audio for %s", sid)
+        # A cached transcript needs no library: only a fresh transcription does. Without this, an environment missing
+        # the audio extra silently dropped every spoken rank from records rebuilt out of cache.
+        cached = state.load(whisper_stage, sid)
+        if cached is not None:
+            transcript = cached
+        elif importlib.util.find_spec("faster_whisper"):
+            wav = d / "audio.wav"
+            transcript = state.cached(whisper_stage, sid,
+                                      lambda: audio.transcribe(str(media.extract_audio(video, wav))))
+        else:
+            log.warning("faster-whisper not installed (uv sync --extra audio); skipping audio for %s", sid)
 
     frames = state.cached("frames", sid, lambda: media.lower_third_frames(video, d / "frames")
                           + media.scene_frames(video, d / "frames"))

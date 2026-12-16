@@ -70,6 +70,29 @@ Also report the VJ's name if they say it, and any spoken clues to the air date (
 upcoming concerts or film releases)."""
 
 
+class Window(BaseModel):
+    start_seconds: float | None
+    end_seconds: float | None
+    reason: str = ""
+
+
+WINDOW_SYSTEM = f"""You read Whisper transcripts of archival broadcasts of {profile.active().name}. Locate the countdown
+segment and report its start and end in seconds from the start of the recording: from just before the first countdown
+position to just after the last one, or the end of the recording if it cuts off. Ignore commercials, interviews and
+standalone music videos outside the countdown. If there is no countdown, return null for both."""
+
+
+def find_window(segments: list[dict]) -> dict | None:
+    """Ask the text model where the countdown sits in a full-length transcript."""
+    if not segments:
+        return None
+    text = "\n".join(f"[{fmt_ts(s['start'])} = {s['start']:.0f}s] {s['text']}" for s in segments)
+    found = llm.structured(config.TEXT_MODEL, WINDOW_SYSTEM, text, Window).model_dump()
+    if found["start_seconds"] is None or found["end_seconds"] is None or found["end_seconds"] <= found["start_seconds"]:
+        return None
+    return found
+
+
 def announcements(segments: list[dict]) -> dict:
     window = cue_windows(segments)
     if not window:
