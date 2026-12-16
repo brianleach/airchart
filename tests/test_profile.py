@@ -99,3 +99,18 @@ def test_triage_region_choices_follow_the_profile(monkeypatch):
         monkeypatch.delenv("AIRCHART_PROFILE")
         profile.active.cache_clear()
         importlib.reload(triage)
+
+
+def test_export_file_names_follow_the_profile(second_show, monkeypatch, tmp_path):
+    from airchart import build
+    monkeypatch.setenv("AIRCHART_PROFILE", "top-of-the-pops")
+    profile.active.cache_clear()
+    try:
+        out = tmp_path / "out"
+        build.export(None, out)
+        assert (out / "top_of_the_pops_charts.json").exists()
+        assert (out / "top_of_the_pops_charts.csv").exists()
+        assert (out / "top_of_the_pops.sqlite").exists()
+    finally:
+        monkeypatch.delenv("AIRCHART_PROFILE")
+        profile.active.cache_clear()

@@ -36,11 +36,13 @@ the cached answers still came from the old prompt. Either leave the opening alon
 2. Point the run at its own data directory, so the two archives never mix:
 
    ```bash
-   export AIRCHART_PROFILE=<slug> AIRCHART_HOME=~/archives/<slug>
+   export AIRCHART_PROFILE=<slug>
    ```
 
+   Each profile works in `data/<slug>/`, so its caches, candidates, records and export never mix with another show's.
+
 3. Run `discover`, then `extract --triage-only` with a small `AIRCHART_TOKEN_BUDGET`, and read
-   `data/triage_summary.json` before spending on media.
+   `data/<slug>/triage_summary.json` before spending on media.
 4. Check the first chart by hand against the footage before running a batch.
 
 ## Assumptions that are not in the profile yet

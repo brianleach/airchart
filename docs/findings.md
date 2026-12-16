@@ -341,3 +341,21 @@ Two API-versus-CLI traps cost time:
   yt-dlp's own decryptor avoided both; airchart then just reads a `cookies.txt` file.
 
 With cookies and the node runtime, one previously blocked upload triaged cleanly (1984-03-09, full countdown).
+
+## 17. Top 20 batch 1: the profile generalises
+
+Three dated Top 20 clips, 54 minutes of footage, 295,919 tokens. Each came back with a full twenty-entry chart.
+
+| Broadcast | Entries | Confirmed by voice and title |
+|---|---|---|
+| 1984-03-09, Mark Goodman | 20 | 14 |
+| 1986, Mark Goodman | 20 | 16 |
+| 1995-03-18, Daisy Fuentes | 20 | 0 |
+
+Two findings:
+
+- The 1995 show has no song-title lower-third. The only on-screen text on the kept frames was host and guest name
+  cards. Late Top 20 charts will be voice-only, so the text gate spends a few vision calls on name cards and finds
+  little else.
+- The duplicate-song guard added after the Dial MTV 1988 caller bug fired on its own: Dionne Farris "I Know" appeared
+  at both 16 and 17 in the 1995 chart and went to the review queue.

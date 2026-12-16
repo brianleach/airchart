@@ -33,12 +33,12 @@ set; see [docs/costs-and-quota.md](docs/costs-and-quota.md) for what each step c
   preview locally after an export:
 
   ```bash
-  cp data/out/dial_mtv_charts.json docs/data/dial-mtv/
+  cp data/dial-mtv/out/dial_mtv_charts.json docs/data/dial-mtv/
   python3 -m http.server -d docs
   ```
 
-  `tests/test_site.py` fails when `docs/data/dial-mtv/dial_mtv_charts.json` drifts from
-  `data/out/dial_mtv_charts.json`.
+  `tests/test_site.py` fails when a published copy under `docs/data/` drifts from the export in
+  `data/<profile>/out/`.
 - [docs/profiles.md](docs/profiles.md): how the show-specific settings live in `profiles/`, with Dial MTV as the
   reference profile, and how to add another show.
 - [docs/how-it-works.md](docs/how-it-works.md): the stages, what runs locally, caching, fusion rules, limitations.
@@ -52,10 +52,10 @@ set; see [docs/costs-and-quota.md](docs/costs-and-quota.md) for what each step c
 
 | Command | Stage | Needs a model |
 |---|---|---|
-| `airchart discover` | YouTube and Internet Archive search, keyword filter, writes `data/candidates.json` | no |
+| `airchart discover` | YouTube and Internet Archive search, keyword filter, writes `data/<profile>/candidates.json` | no |
 | `airchart add URL...` | add known URLs as candidates (always processed) | no |
 | `airchart extract [--ids ...]` | metadata and captions, LLM triage, then download, Whisper, frame sampling and chyron reading | yes |
-| `airchart extract --triage-only` | classify candidates and write `data/triage_summary.json`, no media download | yes |
+| `airchart extract --triage-only` | classify candidates and write `data/<profile>/triage_summary.json`, no media download | yes |
 | `airchart extract --skip-llm` | only download, Whisper and frame sampling | no |
 | `airchart ingest-forum URL_OR_FILE [--region EU]` | parse a forum thread into countdown records | yes |
 | `airchart export` | MusicBrainz resolution, cross-source merge, JSON/CSV/SQLite and review queue | no |
@@ -63,11 +63,12 @@ set; see [docs/costs-and-quota.md](docs/costs-and-quota.md) for what each step c
 | `airchart status` | list failed stages | no |
 | `python query.py --artist "Metallica"` | query the exported SQLite (also `--song`, `--date 1989-06`, `--rank`, `--region`) | no |
 
-Outputs land in `data/out/`: `dial_mtv_charts.json`, `dial_mtv_charts.csv`, `dial_mtv.sqlite`,
+Each show keeps its own directory under `data/<profile>/`, so two shows never share caches or records. Outputs
+land in `data/<profile>/out/` (for Dial MTV, `data/dial-mtv/out/`): `dial_mtv_charts.json`, `dial_mtv_charts.csv`, `dial_mtv.sqlite`,
 `review_queue.json` (confidence below 0.75, conflicting dates, rank conflicts, a song at two ranks, unresolved
 MusicBrainz) and `validation.json` (agreement between video-derived entries and forum entries for the same
-broadcast). `data/out/` and the per-clip records in `data/records/` are tracked in git, so the archive is in the repo
-and `airchart export` rebuilds `data/out/` from the records at no token cost.
+broadcast). `data/<profile>/out/` and the per-clip records in `data/<profile>/records/` are tracked in git, so each
+archive is in the repo and `airchart export` rebuilds the export from the records at no token cost.
 
 ## How extraction works
 
@@ -91,10 +92,10 @@ Short version, with the details in [docs/how-it-works.md](docs/how-it-works.md):
 
 ## Caching and resume
 
-Every stage writes its artifact to `data/cache/<stage>/` and records it in `data/state.sqlite`. Reruns skip
+Every stage writes its artifact to `data/<profile>/cache/<stage>/` and records it in `data/<profile>/state.sqlite`. Reruns skip
 finished stages, so an interrupted run resumes without re-downloading or re-calling the model. Vision batches are keyed
 by `PROMPT_VERSION` plus a hash of the frame bytes, so bump the version when the prompt or reasoning setting changes.
-MusicBrainz responses are cached in `data/cache/musicbrainz.sqlite` and requests are spaced 1.1 s apart with backoff
+MusicBrainz responses are cached in `data/<profile>/cache/musicbrainz.sqlite` and requests are spaced 1.1 s apart with backoff
 on 503.
 
 ## Configuration
@@ -112,7 +113,7 @@ on 503.
 | `AIRCHART_HOME` | current directory |
 | `AIRCHART_TOKEN_BUDGET` | `50000` tokens, across all runs |
 
-Every paid model call is logged to `data/spend.sqlite` (`airchart spend` shows it), and a call is refused before it is
+Every paid model call, from any profile, is logged to `data/spend.sqlite` (`airchart spend` shows it), and a call is refused before it is
 sent once the total reaches `AIRCHART_TOKEN_BUDGET`. The ledger persists, so restarting a batch never resets it. A
 refusal stops the whole batch rather than failing each remaining clip. One measured 19-minute clip cost 118,900 tokens
 after the text gate, so size the budget to the number of clips in the batch.

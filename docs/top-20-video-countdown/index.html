@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTV Top 20 Video Countdown archive</title>
+<meta name="description" content="MTV Top 20 Video Countdown charts reconstructed from surviving broadcast footage, 1984 to 1998.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../">airchart</a> / Top 20</nav>
+  <h1>MTV Top 20 Video Countdown archive</h1>
+  <p class="lede">Weekly chart countdowns from MTV's <em>Top 20 Video Countdown</em>, reconstructed from surviving
+    broadcast footage. Every entry links to the moment it airs.</p>
+  <p class="built-with">Built with <a href="../">airchart</a>, which rebuilds TV countdown charts from archival
+    footage.</p>
+  <nav class="links" aria-label="Project">
+    <a href="https://github.com/brianleach/airchart">Source on GitHub</a>
+    <a href="https://github.com/brianleach/airchart/blob/main/docs/how-it-works.md">How it works</a>
+    <a href="https://github.com/brianleach/airchart/tree/main/data/top-20-video-countdown/out">Download the data</a>
+  </nav>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter">
+    <label class="search">
+      <span>Search artist or song</span>
+      <input id="q" type="search" placeholder="Aerosmith, Epic, Bon Jovi..." autocomplete="off">
+    </label>
+    <label>
+      <span>Region</span>
+      <select id="region">
+        <option value="">All</option>
+        <option value="US">MTV US</option>
+        <option value="EU">MTV Europe</option>
+      </select>
+    </label>
+    <label>
+      <span>Year</span>
+      <select id="year"><option value="">All</option></select>
+    </label>
+  </section>
+
+  <p id="status" class="status" role="status" aria-live="polite">Loading charts...</p>
+
+  <section id="results" class="results" hidden aria-label="Matching entries">
+    <table>
+      <thead><tr><th>Date</th><th>Region</th><th>Rank</th><th>Artist</th><th>Song</th><th></th></tr></thead>
+      <tbody id="results-body"></tbody>
+    </table>
+  </section>
+
+  <section id="broadcasts" class="broadcasts" aria-label="Broadcasts"></section>
+</main>
+
+<footer>
+  <section class="about" aria-labelledby="about-h">
+    <h2 id="about-h">About this archive</h2>
+    <p>Ranks come from on-screen titles and the VJ's own words. A rank is never guessed from position, so a missing
+      rank means it was not seen or heard in the surviving footage. Lower-confidence entries are marked
+      unconfirmed.</p>
+    <p>The charts are built by an open source pipeline that finds surviving uploads, transcribes the VJ, reads the
+      on-screen titles and cross-checks the two.</p>
+    <ul>
+      <li><a href="https://github.com/brianleach/airchart">Source code and README</a></li>
+      <li><a href="https://github.com/brianleach/airchart/blob/main/docs/how-it-works.md">How the charts are
+        reconstructed</a></li>
+      <li><a href="https://github.com/brianleach/airchart/blob/main/docs/findings.md">What was measured on real
+        footage</a></li>
+      <li><a href="https://github.com/brianleach/airchart/tree/main/data/top-20-video-countdown/out">Full data as JSON, CSV and SQLite</a></li>
+      <li><a href="https://github.com/brianleach/airchart/issues">Report a wrong rank or add a broadcast</a></li>
+    </ul>
+    <p class="disclaimer">An unofficial fan archive, not affiliated with or endorsed by MTV or Paramount. No footage is
+      hosted here; entries link to uploads on YouTube. Code is
+      <a href="https://github.com/brianleach/airchart/blob/main/LICENSE">MIT</a>, chart data is
+      <a href="https://github.com/brianleach/airchart/blob/main/LICENSE-DATA.md">CC BY 4.0</a>.</p>
+  </section>
+  <p id="meta"></p>
+</footer>
+
+<template id="broadcast-tpl">
+  <article class="broadcast">
+    <header class="broadcast-head">
+      <h2></h2>
+      <p class="sub"></p>
+    </header>
+    <ol class="chart"></ol>
+    <p class="notes"></p>
+  </article>
+</template>
+
+<script>
+  window.ARCHIVE = { data: "../data/top-20-video-countdown/top_20_video_countdown_charts.json", regions: { US: "MTV US", JP: "MTV Japan", EU: "MTV Europe" } };
+</script>
+<script src="../app.js" type="module"></script>
+</body>
+</html>

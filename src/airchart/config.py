@@ -5,7 +5,7 @@ import os
 import shutil
 from pathlib import Path
 
-from . import dotenv
+from . import dotenv, profile
 
 # The project was called dial-mtv before it was generalised; old variable names keep working for now.
 LEGACY_PREFIX, PREFIX = "DIAL_MTV_", "AIRCHART_"
@@ -32,11 +32,16 @@ adopt_legacy_env()
 ROOT = Path(os.environ.get("AIRCHART_HOME", Path.cwd()))
 dotenv.load(ROOT / ".env")
 adopt_legacy_env()
-DATA = ROOT / "data"
+# Each show profile keeps its own working directory under data/<profile>/, so two shows never share caches,
+# media, candidates or records. The spend ledger is the exception: one ledger and budget across all profiles.
+SLUG = profile.active().slug
+DATA = ROOT / "data" / SLUG
 CACHE = DATA / "cache"
 MEDIA = DATA / "media"
 OUT = DATA / "out"
+RECORDS = DATA / "records"
 CANDIDATES = DATA / "candidates.json"
+SPEND = ROOT / "data" / "spend.sqlite"
 
 PROVIDER = os.environ.get("AIRCHART_PROVIDER", "fireworks")
 FIREWORKS_BASE_URL = os.environ.get("AIRCHART_FIREWORKS_BASE_URL", "https://api.fireworks.ai/inference/v1")
@@ -55,7 +60,7 @@ WHISPER_MODEL = os.environ.get("AIRCHART_WHISPER_MODEL", "large-v3")
 # measured 3x faster. Cap at the core count so small machines are not oversubscribed.
 WHISPER_THREADS = int(os.environ.get("AIRCHART_WHISPER_THREADS", str(min(16, os.cpu_count() or 4))))
 
-# Hard cap on model tokens across all runs, counted in data/spend.sqlite. Every call is refused once the ledger
+# Hard cap on model tokens across all runs and profiles, counted in data/spend.sqlite. Every call is refused once the ledger
 # reaches it, so a batch can never bill more than this plus one call. Raise it deliberately, per batch.
 TOKEN_BUDGET = int(os.environ.get("AIRCHART_TOKEN_BUDGET", "50000"))
 

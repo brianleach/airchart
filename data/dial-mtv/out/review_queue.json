@@ -157,23 +157,6 @@
     }
   },
   {
-    "reason": "unresolved_musicbrainz",
-    "broadcast_id": "7ec0f95d76f67df5",
-    "entry": {
-      "rank": 1,
-      "artist_raw": "Poison",
-      "song_raw": "Life Goes On",
-      "artist_normalized": "Poison",
-      "song_normalized": "Life Goes On",
-      "musicbrainz_id": null,
-      "match_score": null,
-      "extraction_method": "audio_transcript",
-      "confidence": 0.96,
-      "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=352s",
-      "source_timestamp": "00:05:52"
-    }
-  },
-  {
     "reason": "low_confidence",
     "broadcast_id": "7ec0f95d76f67df5",
     "entry": {
@@ -233,8 +216,8 @@
       "song_raw": "Cream",
       "artist_normalized": "Prince",
       "song_normalized": "Cream",
-      "musicbrainz_id": null,
-      "match_score": null,
+      "musicbrainz_id": "15f4ac66-030b-4d7f-a23f-d84e85f599a3",
+      "match_score": 100.0,
       "extraction_method": "audio_transcript",
       "confidence": 0.72,
       "source_url": "https://www.youtube.com/watch?v=FHmear8AlgA&t=72s",

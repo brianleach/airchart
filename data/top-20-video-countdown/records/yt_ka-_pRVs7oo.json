@@ -1,0 +1,255 @@
+{
+  "source_id": "yt:ka-_pRVs7oo",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=ka-_pRVs7oo",
+  "region": "US",
+  "air_date": "1986",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": 70.0,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Madonna",
+      "song_raw": "Open Your Heart",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 789.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Cinderella",
+      "song_raw": "Nobody's Fool",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 698.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Genesis",
+      "song_raw": "Land Of Confusion",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 758.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Huey Lewis & The News",
+      "song_raw": "Hip To Be Square",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 754.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Billy Idol",
+      "song_raw": "To Be A Lover",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 656.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Bruce Hornsby & The Range",
+      "song_raw": "The Way It Is",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 747.425,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Bruce Springsteen & The E Street Band",
+      "song_raw": "War",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 744.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "The Pretenders",
+      "song_raw": "Don't Get Me Wrong",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 742.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Talking Heads",
+      "song_raw": "Wild Wild Life",
+      "extraction_method": "hybrid",
+      "confidence": 0.89,
+      "t": 653.0,
+      "alternatives": [
+        {
+          "artist": "BON JOVI",
+          "song": "Livin' On A Prayer",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "artist_raw": "A-HA",
+      "song_raw": "Cry Wolf",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.581,
+      "t": 472.0,
+      "alternatives": [
+        {
+          "artist": "David Lee Roth",
+          "song": "That's Life",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Duran Duran",
+      "song_raw": "Notorious",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 443.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Survivor",
+      "song_raw": "Is This Love",
+      "extraction_method": "hybrid",
+      "confidence": 0.772,
+      "t": 732.0,
+      "alternatives": [
+        {
+          "artist": "David Lee Roth",
+          "song": "That's Life",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Wang Chung",
+      "song_raw": "Everybody Have Fun Tonight",
+      "extraction_method": "hybrid",
+      "confidence": 0.887,
+      "t": 728.0,
+      "alternatives": [
+        {
+          "artist": "Bangles",
+          "song": "Walk Like an Egyptian",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "artist_raw": "ROBBIE NEVIL",
+      "song_raw": "C'est La Vie",
+      "extraction_method": "hybrid",
+      "confidence": 0.801,
+      "t": 726.0,
+      "alternatives": [
+        {
+          "artist": "Human League",
+          "song": "Human",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "artist_raw": "ERIC CLAPTON",
+      "song_raw": "It's In The Way That You Use It",
+      "extraction_method": "hybrid",
+      "confidence": 0.735,
+      "t": 722.0,
+      "alternatives": [
+        {
+          "artist": "Survivor",
+          "song": "Is It Love",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "artist_raw": "CYNDI LAUPER",
+      "song_raw": "Change Of Heart",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 258.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Van Halen",
+      "song_raw": "Best of Both Worlds",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.483,
+      "t": 602.0,
+      "alternatives": [
+        {
+          "artist": "Robbie Neville",
+          "song": "C'est La Vie",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "artist_raw": "The Bangles",
+      "song_raw": "Walk Like An Egyptian",
+      "extraction_method": "hybrid",
+      "confidence": 0.853,
+      "t": 713.325,
+      "alternatives": [
+        {
+          "artist": "Eric Clapton",
+          "song": "It's In the Way That You Use It",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "artist_raw": "STEVE MILLER BAND",
+      "song_raw": "I Want To Make The World Turn Around",
+      "extraction_method": "hybrid",
+      "confidence": 0.801,
+      "t": 536.0,
+      "alternatives": [
+        {
+          "artist": "Bon Jovi",
+          "song": "You Give Love a Bad Name",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "artist_raw": "GLASS TIGER",
+      "song_raw": "Someday",
+      "extraction_method": "hybrid",
+      "confidence": 0.769,
+      "t": 480.0,
+      "alternatives": [
+        {
+          "artist": "Rod Stewart",
+          "song": "Every Beat of My Heart",
+          "support": 2
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

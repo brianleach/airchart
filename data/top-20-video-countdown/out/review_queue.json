@@ -1,0 +1,174 @@
+[
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "252a2eeb2e7477e1",
+    "entry": {
+      "rank": 7,
+      "artist_raw": "Hootie & The Blowfish",
+      "song_raw": "Hold My Hand",
+      "artist_normalized": "Hootie & the Blowfish",
+      "song_normalized": "Hold My Hand",
+      "musicbrainz_id": "7bb52dc7-f69c-4c8d-984c-7e8a682fb37d",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=Y0DbBeWjSTk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "252a2eeb2e7477e1",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "Tom Petty",
+      "song_raw": "You Wreck Me",
+      "artist_normalized": "Tom Petty",
+      "song_normalized": "You Wreck Me",
+      "musicbrainz_id": "4e11412f-4d9c-4e83-8e14-091b6f95425a",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=Y0DbBeWjSTk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "252a2eeb2e7477e1",
+    "entry": {
+      "rank": 16,
+      "artist_raw": "Dionne Farris",
+      "song_raw": "I Know",
+      "artist_normalized": "Dionne Farris",
+      "song_normalized": "I Know",
+      "musicbrainz_id": "f34f7fc7-afdf-4eec-a477-a97e561a2641",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.425,
+      "source_url": "https://www.youtube.com/watch?v=Y0DbBeWjSTk&t=121s",
+      "source_timestamp": "00:02:01"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "252a2eeb2e7477e1",
+    "entry": {
+      "rank": 17,
+      "artist_raw": "Dionne Farris",
+      "song_raw": "I Know",
+      "artist_normalized": "Dionne Farris",
+      "song_normalized": "I Know",
+      "musicbrainz_id": "f34f7fc7-afdf-4eec-a477-a97e561a2641",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=Y0DbBeWjSTk&t=117s",
+      "source_timestamp": "00:01:57"
+    }
+  },
+  {
+    "reason": "duplicate_song",
+    "broadcast_id": "252a2eeb2e7477e1",
+    "ranks": [
+      16,
+      17
+    ],
+    "candidates": [
+      {
+        "rank": 16,
+        "artist_raw": "Dionne Farris",
+        "song_raw": "I Know",
+        "artist_normalized": "Dionne Farris",
+        "song_normalized": "I Know",
+        "musicbrainz_id": "f34f7fc7-afdf-4eec-a477-a97e561a2641",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.425,
+        "source_url": "https://www.youtube.com/watch?v=Y0DbBeWjSTk&t=121s",
+        "source_timestamp": "00:02:01"
+      },
+      {
+        "rank": 17,
+        "artist_raw": "Dionne Farris",
+        "song_raw": "I Know",
+        "artist_normalized": "Dionne Farris",
+        "song_normalized": "I Know",
+        "musicbrainz_id": "f34f7fc7-afdf-4eec-a477-a97e561a2641",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=Y0DbBeWjSTk&t=117s",
+        "source_timestamp": "00:01:57"
+      }
+    ]
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "00cc33dd2afc73aa",
+    "entry": {
+      "rank": 10,
+      "artist_raw": "A-HA",
+      "song_raw": "Cry Wolf",
+      "artist_normalized": "a‐ha",
+      "song_normalized": "Cry Wolf",
+      "musicbrainz_id": "4724b050-d5da-416f-9f09-2c18977e4f8d",
+      "match_score": 100.0,
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.581,
+      "source_url": "https://www.youtube.com/watch?v=ka-_pRVs7oo&t=472s",
+      "source_timestamp": "00:07:52"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "00cc33dd2afc73aa",
+    "entry": {
+      "rank": 15,
+      "artist_raw": "ERIC CLAPTON",
+      "song_raw": "It's In The Way That You Use It",
+      "artist_normalized": "Eric Clapton",
+      "song_normalized": "It’s in the Way That You Use It",
+      "musicbrainz_id": "c5f29588-5d11-490c-8238-6b50591e265c",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.735,
+      "source_url": "https://www.youtube.com/watch?v=ka-_pRVs7oo&t=722s",
+      "source_timestamp": "00:12:02"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "00cc33dd2afc73aa",
+    "entry": {
+      "rank": 17,
+      "artist_raw": "Van Halen",
+      "song_raw": "Best of Both Worlds",
+      "artist_normalized": "Van Halen",
+      "song_normalized": "Best of Both Worlds",
+      "musicbrainz_id": "ad995619-393d-4e30-9bbb-f8395d98f810",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.483,
+      "source_url": "https://www.youtube.com/watch?v=ka-_pRVs7oo&t=602s",
+      "source_timestamp": "00:10:02"
+    }
+  },
+  {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "e2e82a936ff81559",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "April Wine",
+      "song_raw": "This Could Be the Right One",
+      "artist_normalized": "April Wine",
+      "song_normalized": "This Could Be the Right One",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "source_url": "https://www.youtube.com/watch?v=q6LWeVkzTTA&t=78s",
+      "source_timestamp": "00:01:18"
+    }
+  }
+]
