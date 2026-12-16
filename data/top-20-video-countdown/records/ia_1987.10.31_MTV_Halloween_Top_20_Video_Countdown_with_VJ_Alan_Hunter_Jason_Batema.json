@@ -1,0 +1,33 @@
+{
+  "source_id": "ia:1987.10.31_MTV_Halloween_Top_20_Video_Countdown_with_VJ_Alan_Hunter_Jason_Batema",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/1987.10.31_MTV_Halloween_Top_20_Video_Countdown_with_VJ_Alan_Hunter_Jason_Batema",
+  "region": "US",
+  "air_date": null,
+  "date_confidence": "unknown",
+  "date_conflicts": [],
+  "vj": "Alan Hunter (with guest Jason Bateman)",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 16,
+      "artist_raw": "Pink Floyd",
+      "song_raw": "Learning to Fly",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 1192.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Mr. Mister",
+      "song_raw": "Something Real (Inside Me/Inside You)",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 656.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

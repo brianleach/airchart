@@ -1,0 +1,33 @@
+{
+  "source_id": "ia:MTV-top-20-mid-1985-partial",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/MTV-top-20-mid-1985-partial",
+  "region": "US",
+  "air_date": "1985",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 4,
+      "artist_raw": "David Bowie & Mick Jagger",
+      "song_raw": "Dancing In The Street",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1505.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Tina Turner",
+      "song_raw": "We Don't Need Another Hero",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 815.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

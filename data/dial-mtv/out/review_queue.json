@@ -9,6 +9,23 @@
     ]
   },
   {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "67a144e011376ee9",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "New Kids on the Block",
+      "song_raw": "Games",
+      "artist_normalized": "New Kids on the Block",
+      "song_normalized": "Games",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "source_url": "https://archive.org/details/mtv-1991?start=1552",
+      "source_timestamp": "00:25:52"
+    }
+  },
+  {
     "reason": "low_confidence",
     "broadcast_id": "6bb1cb3bb8d17c1b",
     "entry": {

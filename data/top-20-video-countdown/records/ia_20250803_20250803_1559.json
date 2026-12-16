@@ -1,0 +1,169 @@
+{
+  "source_id": "ia:20250803_20250803_1559",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/20250803_20250803_1559",
+  "region": "US",
+  "air_date": "1985-11-23",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [
+    "1986"
+  ],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Cliff Richard & The Young Ones",
+      "song_raw": "Living Doll",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.95,
+      "t": 13994.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "George Michael",
+      "song_raw": "A Different Corner",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 13994.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Sam Cooke",
+      "song_raw": "Wonderful World",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 13958.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Samantha Fox",
+      "song_raw": "Touch Me (I Want Your Body)",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 13944.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Falco",
+      "song_raw": "Rock Me Amadeus",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.92,
+      "t": 13938.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "A-HA",
+      "song_raw": "Train Of Thought",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 13918.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Elton John",
+      "song_raw": "Nikita",
+      "extraction_method": "hybrid",
+      "confidence": 0.758,
+      "t": 14755.0,
+      "alternatives": [
+        {
+          "artist": "Atlantic Starr",
+          "song": "Secret Lovers",
+          "support": 6
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Jackson Browne",
+      "song_raw": "For America",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 14108.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "John Taylor",
+      "song_raw": "I Do What I Do (Theme For 9 1/2 Weeks)",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 14100.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Electric Light Orchestra",
+      "song_raw": "Calling America",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "t": 13740.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "The Outfield",
+      "song_raw": "Your Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 13725.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Thompson Twins",
+      "song_raw": "Revolution",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 13499.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Mike + The Mechanics",
+      "song_raw": "All I Need Is a Miracle",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 13356.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Ozzy Osbourne",
+      "song_raw": "Shot in the Dark",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 13337.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Robert Tepper",
+      "song_raw": "No Easy Way Out",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 13149.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Sly Fox",
+      "song_raw": "Let's Go All The Way",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 13070.0,
+      "alternatives": []
+    }
+  ],
+  "notes": [
+    "conflicting date evidence: 1986"
+  ]
+}

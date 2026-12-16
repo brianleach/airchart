@@ -1,0 +1,207 @@
+{
+  "source_id": "ia:1984.03.09_MTV_Top_20_Video_Countdown_with_VJ_Mark_Goodman_March_9th_1984",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/1984.03.09_MTV_Top_20_Video_Countdown_with_VJ_Mark_Goodman_March_9th_1984",
+  "region": "US",
+  "air_date": "1984",
+  "date_confidence": "exact",
+  "date_conflicts": [],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": 0.0,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Kenny Loggins",
+      "song_raw": "Footloose",
+      "extraction_method": "hybrid",
+      "confidence": 0.94,
+      "t": 1114.0,
+      "alternatives": [
+        {
+          "artist": "Albano & Romina Power",
+          "song": "Ci Sara'",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Van Halen",
+      "song_raw": "Jump",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1024.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Dan Fogelberg",
+      "song_raw": "The Language Of Love",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 918.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Christine McVie",
+      "song_raw": "Got A Hold On Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 897.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Manfred Mann's Earth Band",
+      "song_raw": "Runner",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 846.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Rockwell",
+      "song_raw": "Somebody's Watching Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 790.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Cyndi Lauper",
+      "song_raw": "Girls Just Want To Have Fun",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 735.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Dwight Twilley",
+      "song_raw": "Girls",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 661.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "The Cars",
+      "song_raw": "You Might Think",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 610.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Nena",
+      "song_raw": "99 Luft Balloons",
+      "extraction_method": "hybrid",
+      "confidence": 0.897,
+      "t": 537.0,
+      "alternatives": [
+        {
+          "artist": "Nena",
+          "song": "99 Luftballons",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "artist_raw": "The Eurythmics",
+      "song_raw": "Here Comes The Rain Again",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 430.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Huey Lewis & The News",
+      "song_raw": "I Want A New Drug",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 400.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Scorpions",
+      "song_raw": "Rock You Like a Hurricane",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.78,
+      "t": 374.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Michael Jackson",
+      "song_raw": "Thriller",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.99,
+      "t": 343.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Phil Collins",
+      "song_raw": "Against All Odds",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 259.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "38 Special",
+      "song_raw": "Back Where You Belong",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.93,
+      "t": 231.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Duran Duran",
+      "song_raw": "New Moon On Monday",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 157.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "John Lennon",
+      "song_raw": "Nobody Told Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 85.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "April Wine",
+      "song_raw": "This Could Be the Right One",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.88,
+      "t": 76.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Daryl Hall and John Oates",
+      "song_raw": "Adult Education",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "t": 47.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}
