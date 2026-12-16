@@ -107,6 +107,7 @@ on 503.
 | `AIRCHART_FIREWORKS_BASE_URL` | `https://api.fireworks.ai/inference/v1` |
 | `AIRCHART_NEXUS_CONFIG` | `~/.config/opencode/opencode.json`, read only when `FIREWORKS_API_KEY` is unset |
 | `AIRCHART_WHISPER_MODEL` | `large-v3` (`small` is much faster on CPU and still hears most rank announcements) |
+| `AIRCHART_COOKIES` | `~/.config/airchart/cookies.txt`, used when present (see below) |
 | `AIRCHART_PROFILE` | `dial-mtv`, a file in `profiles/` (see docs/profiles.md) |
 | `AIRCHART_HOME` | current directory |
 | `AIRCHART_TOKEN_BUDGET` | `50000` tokens, across all runs |
@@ -127,6 +128,16 @@ Some Fireworks plans, including Nexus, only allow `auto` and reject a pinned mod
 - The MusicBrainz year cap (1996) is a preference: when MusicBrainz lists a song only under a later reissue, that
   recording is used rather than leaving the entry unresolved.
 - ffmpeg is called through `subprocess` rather than `ffmpeg-python`.
+
+## YouTube bot checks
+
+When YouTube answers "Sign in to confirm you're not a bot", pass cookies from a browser signed in to YouTube. Export
+them once as a Netscape `cookies.txt` and save them to `~/.config/airchart/cookies.txt` (or point
+`AIRCHART_COOKIES` at the file). Every yt-dlp call uses it. Keep the file private; it is not in the repo.
+
+Two things yt-dlp's command line does for you that its Python API does not: it reads `~/.config/yt-dlp/config` for
+`--js-runtimes node`, and it picks a keyring from the desktop environment. airchart passes `js_runtimes: node` when
+node is installed, so only the cookies file is needed.
 
 ## Tests
 

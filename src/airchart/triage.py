@@ -18,7 +18,7 @@ META_FIELDS = ["id", "title", "description", "upload_date", "duration", "chapter
 
 
 def fetch_metadata(url: str) -> dict:
-    with YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True}) as ydl:
+    with YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True, **config.yt_dlp_options()}) as ydl:
         info = ydl.extract_info(url, download=False)
     meta = {k: info.get(k) for k in META_FIELDS}
     meta["has_captions"] = bool(info.get("subtitles") or info.get("automatic_captions"))
@@ -47,6 +47,7 @@ def fetch_captions(url: str, workdir: Path) -> list[dict]:
         "subtitleslangs": ["en", "en-US", "en-GB", "en-orig"],
         "subtitlesformat": "json3",
         "outtmpl": str(workdir / "captions.%(ext)s"),
+        **config.yt_dlp_options(),
     }
     with YoutubeDL(opts) as ydl:
         ydl.download([url])

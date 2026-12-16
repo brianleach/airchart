@@ -322,3 +322,22 @@ and the undated clips mostly yield partial charts. Two things to look at later:
 
 Whisper ran on `large-v3-turbo` with 16 threads for this batch. It kept up with the 11 clips in under 15 minutes of
 transcription, against roughly 45 minutes per 26 minutes of audio for the default `large-v3` with 4 threads.
+## 16. YouTube's bot check on the Top 20 triage
+
+Triage of 121 Top 20 candidates classified 75 and failed 46: 45 YouTube uploads returned "Sign in to confirm you're
+not a bot" and one Internet Archive item timed out. A paced retry without cookies recovered only the Internet Archive
+item; the YouTube block was on the IP, not the request rate.
+
+The legitimate fix is cookies from a signed-in browser, which is what yt-dlp's own error message recommends. No
+client spoofing, and no retry loops: a block should stop the run, not be hammered.
+
+Two API-versus-CLI traps cost time:
+
+- yt-dlp's Python API defaults to the `deno` JavaScript runtime. The CLI read `--js-runtimes node` from
+  `~/.config/yt-dlp/config`, so it worked while the API got only storyboard formats. airchart now passes
+  `js_runtimes: node` when node is installed.
+- yt-dlp chooses a keyring from the desktop environment, which on this Hyprland box fell back to the basic keyring,
+  and the explicit path crashed on a stale deleted keyring item. Exporting cookies once with `secret-tool` plus
+  yt-dlp's own decryptor avoided both; airchart then just reads a `cookies.txt` file.
+
+With cookies and the node runtime, one previously blocked upload triaged cleanly (1984-03-09, full countdown).
