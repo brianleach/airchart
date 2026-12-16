@@ -72,6 +72,22 @@ def extract_media(state: State, cand: dict, window: tuple[float, float] | None, 
     return result
 
 
+def cleanup_source(state: State, sid: str) -> None:
+    """Delete a finished clip's video, audio and frames and the cache entries that pointed at them.
+
+    Records, transcripts and vision readings stay, so the archive is unaffected; a rerun would fetch the media again.
+    """
+    if config.KEEP_MEDIA:
+        return
+    import shutil
+
+    shutil.rmtree(media_dir(sid), ignore_errors=True)
+    for stage in ("download", "audio_download", "frames"):
+        state.artifact_path(stage, sid).unlink(missing_ok=True)
+        state.db.execute("DELETE FROM artifacts WHERE stage=? AND key=?", (stage, sid))
+    state.db.commit()
+
+
 def choose_date(triage: dict, vlm: list[dict]) -> tuple[str | None, str, list[str]]:
     onscreen = [p for r in vlm if r.get("onscreen_date") and (p := parse_date(r["onscreen_date"]))]
     candidates = []

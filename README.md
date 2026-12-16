@@ -108,6 +108,7 @@ on 503.
 | `AIRCHART_FIREWORKS_BASE_URL` | `https://api.fireworks.ai/inference/v1` |
 | `AIRCHART_NEXUS_CONFIG` | `~/.config/opencode/opencode.json`, read only when `FIREWORKS_API_KEY` is unset |
 | `AIRCHART_WHISPER_MODEL` | `large-v3` (`small` is much faster on CPU and still hears most rank announcements) |
+| `AIRCHART_KEEP_MEDIA` | off; set `1` to keep downloaded media after a clip is recorded |
 | `AIRCHART_AUDIO_FIRST` | off; `1` to find the countdown window from an audio-only pass on long windowless clips |
 | `AIRCHART_COOKIES` | `~/.config/airchart/cookies.txt`, used when present (see below) |
 | `AIRCHART_PROFILE` | `dial-mtv`, a file in `profiles/` (see docs/profiles.md) |

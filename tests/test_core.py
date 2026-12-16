@@ -355,3 +355,25 @@ def test_audio_first_finds_the_window_and_slices_the_transcript(monkeypatch, tmp
     assert windows == [(90.0, 250.0)]
     assert result["offset"] == 30.0
     assert [s["start"] for s in seen["t"]] == [70.0, 270.0]
+
+
+def test_cleanup_deletes_media_and_media_cache_but_keeps_records(tmp_path, monkeypatch):
+    from airchart import pipeline
+    from airchart.state import State
+
+    state = State(tmp_path / "s.sqlite", tmp_path / "cache")
+    media = tmp_path / "media" / "yt_a"
+    (media / "video").mkdir(parents=True)
+    (media / "video" / "video.mp4").write_bytes(b"x")
+    monkeypatch.setattr(pipeline.config, "MEDIA", tmp_path / "media")
+    state.cached("download", "yt:a", lambda: {"path": "p", "offset": 0.0})
+    state.cached("whisper_large-v3", "yt:a", lambda: [{"start": 0, "end": 1, "text": "hi"}])
+    pipeline.cleanup_source(state, "yt:a")
+    assert not media.exists()
+    assert state.load("download", "yt:a") is None
+    assert state.load("whisper_large-v3", "yt:a") == [{"start": 0, "end": 1, "text": "hi"}]
+
+    monkeypatch.setattr(pipeline.config, "KEEP_MEDIA", True)
+    media.mkdir(parents=True)
+    pipeline.cleanup_source(state, "yt:a")
+    assert media.exists()
