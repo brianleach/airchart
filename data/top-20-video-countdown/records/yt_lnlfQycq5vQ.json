@@ -1,0 +1,111 @@
+{
+  "source_id": "yt:lnlfQycq5vQ",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=lnlfQycq5vQ",
+  "region": "US",
+  "air_date": "1995",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Daisy Fuentes",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 4,
+      "artist_raw": "The Cranberries",
+      "song_raw": "Ode to My Family",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 514.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Soul for Real",
+      "song_raw": "Candy Rain",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.65,
+      "t": 479.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Brandy",
+      "song_raw": "Baby",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 455.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Dionne Farris",
+      "song_raw": "I Know",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 392.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "Strong Enough",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 386.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "boys to men",
+      "song_raw": "unclear (caption: \"kids\")",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.294,
+      "t": 304.0,
+      "alternatives": [
+        {
+          "artist": "Plays",
+          "song": "Falling",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Tom Petty",
+      "song_raw": "It's Good to Be King",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.78,
+      "t": 153.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Melissa Etheridge",
+      "song_raw": "If I Wanted To",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 90.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "unknown (not stated)",
+      "song_raw": "this is how we do it",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": 39.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Hootie and the Blowfish",
+      "song_raw": "Let Her Cry",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.8,
+      "t": 29.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

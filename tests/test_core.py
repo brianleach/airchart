@@ -377,3 +377,12 @@ def test_cleanup_deletes_media_and_media_cache_but_keeps_records(tmp_path, monke
     media.mkdir(parents=True)
     pipeline.cleanup_source(state, "yt:a")
     assert media.exists()
+
+
+def test_empty_broadcasts_are_not_exported(monkeypatch):
+    monkeypatch.setattr(build, "resolve", lambda state, a, s: {"artist_normalized": a, "song_normalized": s,
+                                                              "musicbrainz_id": "mb", "match_score": 99})
+    rec = record("yt:a", "https://www.youtube.com/watch?v=a", "chyron_vlm", "Poison", "Unskinny Bop", 0.9)
+    rec["entries"] = []
+    out, review, _ = build.merge([rec], None)
+    assert out == [] and review == []

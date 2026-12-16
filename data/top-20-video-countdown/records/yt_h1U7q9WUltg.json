@@ -1,0 +1,138 @@
+{
+  "source_id": "yt:h1U7q9WUltg",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg",
+  "region": "US",
+  "air_date": "1990-06-30",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Kurt Loder, Downtown Julie Brown, Ray Cokes",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "New Kids On The Block",
+      "song_raw": "Step By Step",
+      "extraction_method": "hybrid",
+      "confidence": 0.95,
+      "t": 2682.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Depeche Mode",
+      "song_raw": "Enjoy The Silence",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2265.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Glenn Medeiros Featuring Bobby Brown",
+      "song_raw": "She Ain't Worth It",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1927.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Billy Idol",
+      "song_raw": "Cradle of Love",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1879.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Roxette",
+      "song_raw": "It Must Have Been Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 1582.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "MC Hammer",
+      "song_raw": "U Can't Touch This",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 1493.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Mötley Crüe",
+      "song_raw": "Don't Go Away Mad",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.579,
+      "t": 1230.0,
+      "alternatives": [
+        {
+          "artist": "Motley Crue",
+          "song": "Don't Go Away Mad... (Just Go Away)",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Wilson Phillips",
+      "song_raw": "Hold On",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1183.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Johnny Gill",
+      "song_raw": "Rub You The Right Way",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 908.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Janet Jackson",
+      "song_raw": "Come Back To Me",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Aerosmith",
+      "song_raw": "The Other Side",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 618.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Bell Biv DeVoe",
+      "song_raw": "Poison",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 267.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Bruce Hornsby & The Range",
+      "song_raw": "Across The River",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 199.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

@@ -1099,26 +1099,6 @@
     "notes": "partial broadcast, missing ranks 10"
   },
   {
-    "broadcast_id": "27997e766d38cc90",
-    "region": "EU",
-    "air_date": "1991",
-    "date_confidence": "inferred_from_title",
-    "vj": null,
-    "source_type": "youtube",
-    "source_url": "https://www.youtube.com/watch?v=uIviUblVi0Q",
-    "source_timestamp_start": "00:03:39",
-    "sources": [
-      {
-        "source_type": "youtube",
-        "source_url": "https://www.youtube.com/watch?v=uIviUblVi0Q",
-        "source_timestamp_start": "00:03:39",
-        "source_id": "yt:uIviUblVi0Q"
-      }
-    ],
-    "entries": [],
-    "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
-  },
-  {
     "broadcast_id": "74eae896e084ca67",
     "region": "EU",
     "air_date": "1991",

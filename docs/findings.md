@@ -376,3 +376,19 @@ Two findings:
 - Some uploads list a US air date in the title and an MTV Europe repeat in the description. The uploader region hint
   matched the description and tagged two US broadcasts as EU. The Top 20 profile now applies region hints to the
   title only (`hints_scope = "title"`), where "(US)" appears. Rebuilding from cache at zero budget fixed both.
+
+## 19. Top 20 batch 3, audio-first test, cleanup
+
+The remaining short Top 20 YouTube clips (22 selected) added twelve broadcasts: four more complete twenty-entry charts
+(1990-02-24, 1991-09, 1996-09-07, 1996-12-07) plus 1996-10-19 and others. One clip failed in scene sampling because
+ffmpeg wrote one more frame than showinfo timestamps; `zip(strict=True)` raised. It now pairs from the start and
+ignores the tail, and the retried clip gave 19 entries.
+
+- **Empty broadcasts** (clips that yield no entries, such as "Channel Surfing on December 31st, 1990") are no longer
+  exported. Dial MTV goes from 20 to 19 broadcasts and Top 20 from 28 to 27; the records stay.
+- **Audio-first test** on `yt:h1U7q9WUltg` (46 minutes, no window): audio-only download 43 MB, local transcript,
+  one window call (27,841 tokens) found 192-2787 s, then only that video window was fetched. 349 of 1389 frames went
+  to vision and the chart had 13 entries. The window covered most of the clip because it is a partial countdown with
+  commercials, so the savings on multi-hour recordings should be much larger.
+- **Cleanup:** a finished clip's media directory and its download/frames cache entries are deleted after its record is
+  written (`AIRCHART_KEEP_MEDIA=1` keeps them). Cleaning existing clips freed 3.2 GB.
