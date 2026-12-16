@@ -1,0 +1,135 @@
+{
+  "source_id": "yt:SAlBViz20gw",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw",
+  "region": "JP",
+  "air_date": "1988",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Michael Tomioka",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Bangles",
+      "song_raw": "Hazy Shade Of Winter",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2114.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "John Cougar Mellencamp",
+      "song_raw": "Cherry Bomb",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2063.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Whitney Houston",
+      "song_raw": "So Emotional",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2029.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Bruce Springsteen",
+      "song_raw": "Tunnel of Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 2019.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Elton John",
+      "song_raw": "Candle In The Wind",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1924.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Paul Carrack",
+      "song_raw": "Don't Shed A Tear",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.867,
+      "t": 1926.0,
+      "alternatives": [
+        {
+          "artist": "Wet Wet Wet",
+          "song": "Angel Eyes (Home & Away)",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Steve Winwood",
+      "song_raw": "Valerie",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.6,
+      "t": 1896.0,
+      "alternatives": [
+        {
+          "artist": "Climie Fisher",
+          "song": "Rise To The Occasion",
+          "support": 4
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Sting",
+      "song_raw": "Be Still My Beating Heart",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.87,
+      "t": 296.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Pink Floyd",
+      "song_raw": "On The Turning Away",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.92,
+      "t": 258.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Michael Jackson",
+      "song_raw": "The Way You Make Me Feel",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 236.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Europe",
+      "song_raw": "Cherokee",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.95,
+      "t": 144.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Taylor Dayne",
+      "song_raw": "Tell It To My Heart",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 122.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

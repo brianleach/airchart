@@ -1,0 +1,24 @@
+{
+  "source_id": "ia:lv_0_20231011201404",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/lv_0_20231011201404",
+  "region": "EU",
+  "air_date": null,
+  "date_confidence": "unknown",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 3,
+      "artist_raw": "Jung Kook Ft. Jack Harlow",
+      "song_raw": "3D",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.95,
+      "t": 3367.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

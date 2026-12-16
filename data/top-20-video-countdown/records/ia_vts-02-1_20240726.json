@@ -1,0 +1,42 @@
+{
+  "source_id": "ia:vts-02-1_20240726",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/vts-02-1_20240726",
+  "region": "US",
+  "air_date": "1985-05-03",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 18,
+      "artist_raw": "Dino",
+      "song_raw": "Talk To Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 806.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Eurythmics",
+      "song_raw": "Would I Lie To You?",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 372.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Bruce Springsteen",
+      "song_raw": "I'm On Fire",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 99.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,51 @@
+{
+  "source_id": "ia:mtv-countdown",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/mtv-countdown",
+  "region": "US",
+  "air_date": "1989",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 3,
+      "artist_raw": "Jane Child",
+      "song_raw": "Don't Want To Fall In Love",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 860.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Billy Joel",
+      "song_raw": "I Go to Extremes",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.75,
+      "t": 803.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "The B-52's",
+      "song_raw": "Roam",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.7,
+      "t": 101.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Kiss",
+      "song_raw": "Forever",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 85.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

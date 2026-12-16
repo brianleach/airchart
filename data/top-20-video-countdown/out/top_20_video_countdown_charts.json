@@ -696,6 +696,66 @@
     "notes": "partial broadcast, missing ranks 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20"
   },
   {
+    "broadcast_id": "20c2e862fb68953c",
+    "region": "US",
+    "air_date": "1985-05-03",
+    "date_confidence": "inferred_from_title",
+    "vj": "Mark Goodman",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/vts-02-1_20240726",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/vts-02-1_20240726",
+        "source_timestamp_start": null,
+        "source_id": "ia:vts-02-1_20240726"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 18,
+        "artist_raw": "Dino",
+        "song_raw": "Talk To Me",
+        "artist_normalized": "Dino LennyDino Lenny & Damon Jee mix",
+        "song_normalized": "Talk to Me",
+        "musicbrainz_id": "44cbe768-49dc-436f-8449-d810db5de277",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/vts-02-1_20240726?start=806",
+        "source_timestamp": "00:13:26"
+      },
+      {
+        "rank": 19,
+        "artist_raw": "Eurythmics",
+        "song_raw": "Would I Lie To You?",
+        "artist_normalized": "Eurythmics",
+        "song_normalized": "Would I Lie to You?",
+        "musicbrainz_id": "5295bbfc-828b-4a50-b71e-30618995a684",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/vts-02-1_20240726?start=372",
+        "source_timestamp": "00:06:12"
+      },
+      {
+        "rank": 20,
+        "artist_raw": "Bruce Springsteen",
+        "song_raw": "I'm On Fire",
+        "artist_normalized": "Bruce Springsteen",
+        "song_normalized": "I’m on Fire",
+        "musicbrainz_id": "0f10378d-2a16-4aae-af0e-6a126f5e6cf3",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/vts-02-1_20240726?start=99",
+        "source_timestamp": "00:01:39"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17"
+  },
+  {
     "broadcast_id": "0528d9b9673ae926",
     "region": "US",
     "air_date": "1985-11-23",
@@ -901,8 +961,8 @@
         "song_raw": "No Easy Way Out",
         "artist_normalized": "Robert Tepper",
         "song_normalized": "No Easy Way Out",
-        "musicbrainz_id": null,
-        "match_score": null,
+        "musicbrainz_id": "a50e6382-f212-4237-b546-ce372215f442",
+        "match_score": 100.0,
         "extraction_method": "audio_transcript",
         "confidence": 0.98,
         "source_url": "https://archive.org/details/20250803_20250803_1559?start=13149",
@@ -913,9 +973,9 @@
         "artist_raw": "Sly Fox",
         "song_raw": "Let's Go All The Way",
         "artist_normalized": "Sly Fox",
-        "song_normalized": "Let's Go All The Way",
-        "musicbrainz_id": null,
-        "match_score": null,
+        "song_normalized": "Let’s Go All the Way",
+        "musicbrainz_id": "7d6a0b2d-0c0f-4635-a1e9-ce1ce2e93b7e",
+        "match_score": 100.0,
         "extraction_method": "hybrid",
         "confidence": 1.0,
         "source_url": "https://archive.org/details/20250803_20250803_1559?start=13070",
@@ -923,6 +983,287 @@
       }
     ],
     "notes": "conflicting date evidence: 1986; partial broadcast, missing ranks 6, 7, 8, 11"
+  },
+  {
+    "broadcast_id": "c51b8fab08984389",
+    "region": "US",
+    "air_date": "1985-12-13",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/Mtvdecember1985",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/Mtvdecember1985",
+        "source_timestamp_start": null,
+        "source_id": "ia:Mtvdecember1985"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Simple Minds",
+        "song_raw": "Alive And Kicking",
+        "artist_normalized": "Simple Minds",
+        "song_normalized": "Alive and Kicking",
+        "musicbrainz_id": "989e01a1-ee01-463f-b339-6fec22af6784",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.631,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=4635",
+        "source_timestamp": "01:17:15"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "The Cars",
+        "song_raw": "Tonight She Comes",
+        "artist_normalized": "The Cars",
+        "song_normalized": "Tonight She Comes",
+        "musicbrainz_id": "cf39c38e-6970-47d8-81b0-2a6161d02f99",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=4304",
+        "source_timestamp": "01:11:44"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "John Cougar Mellencamp",
+        "song_raw": "Small Town",
+        "artist_normalized": "John Cougar Mellencamp",
+        "song_normalized": "Small Town",
+        "musicbrainz_id": "07ddcd8a-6e3c-4c98-b7fc-2874a5d3c967",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=3657",
+        "source_timestamp": "01:00:57"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "ZZ TOP",
+        "song_raw": "Sleeping Bag",
+        "artist_normalized": "ZZ Top",
+        "song_normalized": "Sleeping Bag",
+        "musicbrainz_id": "cf3a0626-3564-4553-bf12-0d8229eb2257",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=3647",
+        "source_timestamp": "01:00:47"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "MR. MISTER",
+        "song_raw": "Broken Wings",
+        "artist_normalized": "Mr. Mister",
+        "song_normalized": "Broken Wings",
+        "musicbrainz_id": "8d43a8ee-0488-401b-ad30-53958cf68926",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.855,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=3137",
+        "source_timestamp": "00:52:17"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "BAND-AID",
+        "song_raw": "Do They Know It's Christmas?",
+        "artist_normalized": "Band Aid",
+        "song_normalized": "Do They Know It's Christmas",
+        "musicbrainz_id": "792babf5-f36b-416e-b47a-7291937c7f8b",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.816,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=2601",
+        "source_timestamp": "00:43:21"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Phil Collins & Marilyn Martin",
+        "song_raw": "Separate Lives",
+        "artist_normalized": "Phil Collins & Marilyn Martin",
+        "song_normalized": "Separate Lives",
+        "musicbrainz_id": "20e4141e-9dfd-4a42-a963-50a7262e0e1d",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=2128",
+        "source_timestamp": "00:35:28"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Lionel Richie",
+        "song_raw": "Say You Say Me",
+        "artist_normalized": "Lionel Richie",
+        "song_normalized": "Say You, Say Me",
+        "musicbrainz_id": "0ec38eb7-3868-4b53-a50e-2e6d7976bcb1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=4607",
+        "source_timestamp": "01:16:47"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Eddie Murphy",
+        "song_raw": "Party All The Time",
+        "artist_normalized": "Eddie Murphy",
+        "song_normalized": "Party All the Time",
+        "musicbrainz_id": "c9337029-c075-40e7-b0a1-9c0055048063",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=1280",
+        "source_timestamp": "00:21:20"
+      },
+      {
+        "rank": 10,
+        "artist_raw": "Mike & The Mechanics",
+        "song_raw": "Silent Running",
+        "artist_normalized": "Mike & the Mechanics",
+        "song_normalized": "Silent Running",
+        "musicbrainz_id": "7fca41c3-50ff-481d-89ba-a8ccc9a4c8fa",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.793,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=4599",
+        "source_timestamp": "01:16:39"
+      },
+      {
+        "rank": 11,
+        "artist_raw": "ARCADIA",
+        "song_raw": "Election Day",
+        "artist_normalized": "Arcadia",
+        "song_normalized": "Election Day",
+        "musicbrainz_id": "8c327dd2-690e-45d0-b825-bfd78c8eb7f9",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=814",
+        "source_timestamp": "00:13:34"
+      },
+      {
+        "rank": 12,
+        "artist_raw": "PAT BENATAR",
+        "song_raw": "Sex As A Weapon",
+        "artist_normalized": "Pat Benatar",
+        "song_normalized": "Sex as a Weapon",
+        "musicbrainz_id": "a173b982-3b07-4eed-aa69-59ad0daf5aab",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=813",
+        "source_timestamp": "00:13:33"
+      },
+      {
+        "rank": 13,
+        "artist_raw": "HEART",
+        "song_raw": "Never",
+        "artist_normalized": "Heart",
+        "song_normalized": "Never",
+        "musicbrainz_id": "449f19ee-d4ad-4cc8-a393-44e463044704",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=806",
+        "source_timestamp": "00:13:26"
+      },
+      {
+        "rank": 14,
+        "artist_raw": "ASIA",
+        "song_raw": "Go",
+        "artist_normalized": "Asia",
+        "song_normalized": "Go",
+        "musicbrainz_id": "af2e68f9-7d53-453b-94c5-ac66e724a24d",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=806",
+        "source_timestamp": "00:13:26"
+      },
+      {
+        "rank": 15,
+        "artist_raw": "WANG CHUNG",
+        "song_raw": "To Live & Die In L.A.",
+        "artist_normalized": "Wang Chung",
+        "song_normalized": "To Live and Die in L.A.",
+        "musicbrainz_id": "fa1b049d-e2d6-4ddd-a6f2-60add14c6ce9",
+        "match_score": 97.7,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=799",
+        "source_timestamp": "00:13:19"
+      },
+      {
+        "rank": 16,
+        "artist_raw": "SURVIVOR",
+        "song_raw": "Burning Heart",
+        "artist_normalized": "Survivor",
+        "song_normalized": "Burning Heart",
+        "musicbrainz_id": "104e2247-04d4-40e0-b2cc-5baf8d3dd167",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=793",
+        "source_timestamp": "00:13:13"
+      },
+      {
+        "rank": 17,
+        "artist_raw": "SCRITTI POLITTI",
+        "song_raw": "Perfect Way",
+        "artist_normalized": "Scritti Politti",
+        "song_normalized": "Perfect Way",
+        "musicbrainz_id": "d26f3137-7b28-4ae2-a690-8e79c9ec1513",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=793",
+        "source_timestamp": "00:13:13"
+      },
+      {
+        "rank": 18,
+        "artist_raw": "STARSHIP",
+        "song_raw": "We Built This City",
+        "artist_normalized": "Starship",
+        "song_normalized": "We Built This City",
+        "musicbrainz_id": "ced38c48-5736-4e1c-a498-9de49e90b546",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=786",
+        "source_timestamp": "00:13:06"
+      },
+      {
+        "rank": 19,
+        "artist_raw": "THE ALARM",
+        "song_raw": "Strength",
+        "artist_normalized": "The Alarm",
+        "song_normalized": "Strength",
+        "musicbrainz_id": "c2f3de8b-8f56-4122-b25b-df8b9964b483",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=786",
+        "source_timestamp": "00:13:06"
+      },
+      {
+        "rank": 20,
+        "artist_raw": "DIONNE & FRIENDS",
+        "song_raw": "That's What Friends Are For",
+        "artist_normalized": "Dionne Warwick & Friends",
+        "song_normalized": "That’s What Friends Are For",
+        "musicbrainz_id": "30b9c0b6-e00a-4525-8d76-c45e1782d3bf",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/Mtvdecember1985?start=781",
+        "source_timestamp": "00:13:01"
+      }
+    ],
+    "notes": ""
   },
   {
     "broadcast_id": "00cc33dd2afc73aa",
@@ -1391,6 +1732,493 @@
     "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
   },
   {
+    "broadcast_id": "ededb1ccf7f5b111",
+    "region": "JP",
+    "air_date": "1987-10",
+    "date_confidence": "inferred_from_title",
+    "vj": "Michael Tomioka",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987",
+        "source_timestamp_start": null,
+        "source_id": "ia:mtv-japan-top-20-video-countdown-joex-tv-october-1987"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "John Cougar Mellencamp",
+        "song_raw": "Paper In Fire",
+        "artist_normalized": "John Cougar Mellencamp",
+        "song_normalized": "Paper in Fire",
+        "musicbrainz_id": "a70cd572-4980-4ff7-9c3d-ee0c89db7686",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=2820",
+        "source_timestamp": "00:47:00"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Whitesnake",
+        "song_raw": "Here I Go Again",
+        "artist_normalized": "Whitesnake",
+        "song_normalized": "Here I Go Again",
+        "musicbrainz_id": "2ada9e0d-808d-4f5f-b1c1-0f59bab9da4e",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=2734",
+        "source_timestamp": "00:45:34"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "U2",
+        "song_raw": "Where The Streets Have No Name",
+        "artist_normalized": "U2",
+        "song_normalized": "Where the Streets Have No Name",
+        "musicbrainz_id": "2795dbfd-fc05-48f9-921f-db8dbea2a837",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=2699",
+        "source_timestamp": "00:44:59"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Prince",
+        "song_raw": "U Got The Look",
+        "artist_normalized": "Prince",
+        "song_normalized": "U Got the Look",
+        "musicbrainz_id": "c5a2b23b-a8d4-4838-ac82-4de9e0910f84",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.95,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=2371",
+        "source_timestamp": "00:39:31"
+      },
+      {
+        "rank": 10,
+        "artist_raw": "The Cars",
+        "song_raw": "You Are The Girl",
+        "artist_normalized": "The Cars",
+        "song_normalized": "You Are the Girl",
+        "musicbrainz_id": "b63de04d-e84e-4683-b041-a0e46b5d86ef",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.96,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=2341",
+        "source_timestamp": "00:39:01"
+      },
+      {
+        "rank": 13,
+        "artist_raw": "Aerosmith",
+        "song_raw": "Dude (Looks Like A Lady)",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "Dude (Looks Like a Lady)",
+        "musicbrainz_id": "bec86a3d-928a-4eb9-8c63-03e47de506c3",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.95,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=745",
+        "source_timestamp": "00:12:25"
+      },
+      {
+        "rank": 14,
+        "artist_raw": "Grateful Dead",
+        "song_raw": "Touch Of Grey",
+        "artist_normalized": "Grateful Dead",
+        "song_normalized": "Touch of Grey",
+        "musicbrainz_id": "f4613de4-f4e8-4d8b-b682-26d50676755d",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.94,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=723",
+        "source_timestamp": "00:12:03"
+      },
+      {
+        "rank": 15,
+        "artist_raw": "Fleetwood Mac",
+        "song_raw": "Little Lies",
+        "artist_normalized": "Fleetwood Mac",
+        "song_normalized": "Little Lies",
+        "musicbrainz_id": "56c09577-1c38-4dc5-b9c4-23f62045a5c8",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.96,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=693",
+        "source_timestamp": "00:11:33"
+      },
+      {
+        "rank": 16,
+        "artist_raw": "Los Lobos",
+        "song_raw": "La Bamba",
+        "artist_normalized": "Los Lobos",
+        "song_normalized": "La bamba",
+        "musicbrainz_id": "97d7df0b-d10b-4b69-a0bc-4725829ab272",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.92,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=677",
+        "source_timestamp": "00:11:17"
+      },
+      {
+        "rank": 17,
+        "artist_raw": "Bryan Adams",
+        "song_raw": "Victim of Love",
+        "artist_normalized": "Bryan Adams",
+        "song_normalized": "Victim of Love",
+        "musicbrainz_id": "c930e348-bc38-43f9-ae14-b4992a3e5948",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.95,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=794",
+        "source_timestamp": "00:13:14"
+      },
+      {
+        "rank": 18,
+        "artist_raw": "REO Speedwagon",
+        "song_raw": "In My Dreams",
+        "artist_normalized": "REO Speedwagon",
+        "song_normalized": "In My Dreams",
+        "musicbrainz_id": "47165e15-520c-4825-8d46-3dec90ee8168",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.96,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=433",
+        "source_timestamp": "00:07:13"
+      },
+      {
+        "rank": 19,
+        "artist_raw": "Europe",
+        "song_raw": "Carrie",
+        "artist_normalized": "Europe",
+        "song_normalized": "Carrie",
+        "musicbrainz_id": "8b8957f9-88e1-423e-8e07-47cbc4bc4192",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.95,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=401",
+        "source_timestamp": "00:06:41"
+      },
+      {
+        "rank": 20,
+        "artist_raw": "Mr. Mister",
+        "song_raw": "Something Real",
+        "artist_normalized": "Mr. Mister",
+        "song_normalized": "Something Real",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987?start=141",
+        "source_timestamp": "00:02:21"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 2, 4, 6, 7, 8, 11, 12"
+  },
+  {
+    "broadcast_id": "0339fd70c58f32cb",
+    "region": "US",
+    "air_date": "1987-12-31",
+    "date_confidence": "exact",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=hTriOc8cfq4",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=hTriOc8cfq4",
+        "source_timestamp_start": null,
+        "source_id": "yt:hTriOc8cfq4"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": ">",
+        "song_raw": ">",
+        "artist_normalized": ">",
+        "song_normalized": ">",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=hTriOc8cfq4&t=5226s",
+        "source_timestamp": "01:27:06"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Bob Weir",
+        "song_raw": "???",
+        "artist_normalized": "Bob Weir",
+        "song_normalized": "???",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=hTriOc8cfq4&t=9696s",
+        "source_timestamp": "02:41:36"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "???",
+        "song_raw": "???",
+        "artist_normalized": "???",
+        "song_normalized": "???",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=hTriOc8cfq4&t=9696s",
+        "source_timestamp": "02:41:36"
+      }
+    ],
+    "notes": "conflicting date evidence: 1988-10-09; partial broadcast, missing ranks 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20"
+  },
+  {
+    "broadcast_id": "2f58a2cc7a1ca196",
+    "region": "JP",
+    "air_date": "1988",
+    "date_confidence": "inferred_from_title",
+    "vj": "Michael Tomioka",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw",
+        "source_timestamp_start": null,
+        "source_id": "yt:SAlBViz20gw"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Bangles",
+        "song_raw": "Hazy Shade Of Winter",
+        "artist_normalized": "The Bangles",
+        "song_normalized": "Hazy Shade of Winter",
+        "musicbrainz_id": "40e1e083-d058-417f-90c5-9bafcce70211",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=2114s",
+        "source_timestamp": "00:35:14"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "John Cougar Mellencamp",
+        "song_raw": "Cherry Bomb",
+        "artist_normalized": "John Cougar Mellencamp",
+        "song_normalized": "Cherry Bomb",
+        "musicbrainz_id": "51c84cb8-4bb8-4ea8-abfb-9ffbef6b976e",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=2063s",
+        "source_timestamp": "00:34:23"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Whitney Houston",
+        "song_raw": "So Emotional",
+        "artist_normalized": "Whitney Houston",
+        "song_normalized": "So Emotional",
+        "musicbrainz_id": "c8ef59bc-89f6-4759-aabb-c9134d08459b",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=2029s",
+        "source_timestamp": "00:33:49"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Bruce Springsteen",
+        "song_raw": "Tunnel of Love",
+        "artist_normalized": "Bruce Springsteen",
+        "song_normalized": "Tunnel of Love",
+        "musicbrainz_id": "124dfc3a-af96-4cc4-b68d-0ba441570bf2",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=2019s",
+        "source_timestamp": "00:33:39"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Elton John",
+        "song_raw": "Candle In The Wind",
+        "artist_normalized": "Elton John",
+        "song_normalized": "Candle in the Wind",
+        "musicbrainz_id": "f2026a0d-c3ef-461b-b2bc-6a70b4543d83",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=1924s",
+        "source_timestamp": "00:32:04"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Paul Carrack",
+        "song_raw": "Don't Shed A Tear",
+        "artist_normalized": "Paul Carrack",
+        "song_normalized": "Don't Shed a Tear",
+        "musicbrainz_id": "4874ed36-307a-441b-841c-f7bf382a3ceb",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.867,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=1926s",
+        "source_timestamp": "00:32:06"
+      },
+      {
+        "rank": 10,
+        "artist_raw": "Steve Winwood",
+        "song_raw": "Valerie",
+        "artist_normalized": "Steve Winwood",
+        "song_normalized": "Valerie",
+        "musicbrainz_id": "9f24fa66-8744-4ba7-9aef-d32fc1bb66fe",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.6,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=1896s",
+        "source_timestamp": "00:31:36"
+      },
+      {
+        "rank": 11,
+        "artist_raw": "Sting",
+        "song_raw": "Be Still My Beating Heart",
+        "artist_normalized": "Sting",
+        "song_normalized": "Be Still My Beating Heart",
+        "musicbrainz_id": "b8366a39-32f0-44fa-8881-81d6cfacf9e0",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.87,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=296s",
+        "source_timestamp": "00:04:56"
+      },
+      {
+        "rank": 13,
+        "artist_raw": "Pink Floyd",
+        "song_raw": "On The Turning Away",
+        "artist_normalized": "Pink Floyd",
+        "song_normalized": "On the Turning Away",
+        "musicbrainz_id": "27b1867a-5e3d-4984-9335-767e068d803d",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.92,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=258s",
+        "source_timestamp": "00:04:18"
+      },
+      {
+        "rank": 14,
+        "artist_raw": "Michael Jackson",
+        "song_raw": "The Way You Make Me Feel",
+        "artist_normalized": "Michael Jackson",
+        "song_normalized": "The Way You Make Me Feel",
+        "musicbrainz_id": "257fdb56-fa8d-43ca-aa2c-dcd405484790",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=236s",
+        "source_timestamp": "00:03:56"
+      },
+      {
+        "rank": 15,
+        "artist_raw": "Europe",
+        "song_raw": "Cherokee",
+        "artist_normalized": "Europe",
+        "song_normalized": "Cherokee",
+        "musicbrainz_id": "a5af073c-b275-4915-bc2d-b1e449fb3adb",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=144s",
+        "source_timestamp": "00:02:24"
+      },
+      {
+        "rank": 16,
+        "artist_raw": "Taylor Dayne",
+        "song_raw": "Tell It To My Heart",
+        "artist_normalized": "Taylor Dayne",
+        "song_normalized": "Tell It to My Heart",
+        "musicbrainz_id": "58781807-35d9-4082-abb0-ab03e6ff7c92",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.9,
+        "source_url": "https://www.youtube.com/watch?v=SAlBViz20gw&t=122s",
+        "source_timestamp": "00:02:02"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 5, 6, 7, 12, 17, 18, 19, 20"
+  },
+  {
+    "broadcast_id": "220a346f552a3416",
+    "region": "US",
+    "air_date": "1988-10-09",
+    "date_confidence": "inferred_from_title",
+    "vj": "Adam Curry",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=l4WZ1G1Knwg",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=l4WZ1G1Knwg",
+        "source_timestamp_start": null,
+        "source_id": "yt:l4WZ1G1Knwg"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Bangles",
+        "song_raw": "Walk Like An Egyptian",
+        "artist_normalized": "Bangles",
+        "song_normalized": "Walk Like an Egyptian",
+        "musicbrainz_id": "9cd494b0-ea1f-4c59-bc22-b336acf26485",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=l4WZ1G1Knwg&t=6244s",
+        "source_timestamp": "01:44:04"
+      },
+      {
+        "rank": 14,
+        "artist_raw": "R.E.M.",
+        "song_raw": "The One I Love",
+        "artist_normalized": "R.E.M.",
+        "song_normalized": "The One I Love",
+        "musicbrainz_id": "cf0d7e46-72e2-4327-93e0-3ecb7e742658",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=l4WZ1G1Knwg&t=2016s",
+        "source_timestamp": "00:33:36"
+      },
+      {
+        "rank": 15,
+        "artist_raw": "Def Leppard",
+        "song_raw": "Pour Some Sugar On Me",
+        "artist_normalized": "Def Leppard",
+        "song_normalized": "Pour Some Sugar on Me",
+        "musicbrainz_id": "ba16f3ca-95c3-4293-8975-e3735f5f3f68",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=l4WZ1G1Knwg&t=2016s",
+        "source_timestamp": "00:33:36"
+      }
+    ],
+    "notes": "conflicting date evidence: 1987; partial broadcast, missing ranks 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20"
+  },
+  {
     "broadcast_id": "c3bc663903bc775d",
     "region": "US",
     "air_date": "1988-12-09",
@@ -1449,6 +2277,79 @@
       }
     ],
     "notes": "partial broadcast, missing ranks 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 19, 20"
+  },
+  {
+    "broadcast_id": "07425cf47451ba0a",
+    "region": "US",
+    "air_date": "1989",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/mtv-countdown",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/mtv-countdown",
+        "source_timestamp_start": null,
+        "source_id": "ia:mtv-countdown"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 3,
+        "artist_raw": "Jane Child",
+        "song_raw": "Don't Want To Fall In Love",
+        "artist_normalized": "Jane Child",
+        "song_normalized": "Do Not Want to Fall in Love",
+        "musicbrainz_id": "58a9e244-8919-40fa-b699-7604f7ef1808",
+        "match_score": 98.1,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-countdown?start=860",
+        "source_timestamp": "00:14:20"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Billy Joel",
+        "song_raw": "I Go to Extremes",
+        "artist_normalized": "Billy Joel",
+        "song_normalized": "I Go to Extremes",
+        "musicbrainz_id": "aa1cc6d1-1d62-44c1-b323-f6ef69453b95",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.75,
+        "source_url": "https://archive.org/details/mtv-countdown?start=803",
+        "source_timestamp": "00:13:23"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "The B-52's",
+        "song_raw": "Roam",
+        "artist_normalized": "The B‐52’s",
+        "song_normalized": "Roam",
+        "musicbrainz_id": "681240f6-d1e1-4f7a-b583-ef79bcf7d231",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.7,
+        "source_url": "https://archive.org/details/mtv-countdown?start=101",
+        "source_timestamp": "00:01:41"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Kiss",
+        "song_raw": "Forever",
+        "artist_normalized": "KISS",
+        "song_normalized": "Forever",
+        "musicbrainz_id": "1038e604-4d5d-4761-b16f-5247d1a3e5a1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-countdown?start=85",
+        "source_timestamp": "00:01:25"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20"
   },
   {
     "broadcast_id": "8c28a7bf3bfce6a3",
@@ -2096,11 +2997,23 @@
     "region": "US",
     "air_date": "1990-06-30",
     "date_confidence": "inferred_from_title",
-    "vj": "Downtown Julie Brown",
+    "vj": "Kurt Loder, Downtown Julie Brown, Ray, Adam Curry",
     "source_type": "youtube",
-    "source_url": "https://www.youtube.com/watch?v=Og_1g8QnjLY",
-    "source_timestamp_start": "00:01:44",
+    "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY",
+    "source_timestamp_start": null,
     "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY",
+        "source_timestamp_start": null,
+        "source_id": "yt:Lq3xc14N9fY"
+      },
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=N5FCUS7H84s",
+        "source_timestamp_start": null,
+        "source_id": "yt:N5FCUS7H84s"
+      },
       {
         "source_type": "youtube",
         "source_url": "https://www.youtube.com/watch?v=Og_1g8QnjLY",
@@ -2117,45 +3030,45 @@
     "entries": [
       {
         "rank": 1,
-        "artist_raw": "New Kids On The Block",
-        "song_raw": "Step By Step",
-        "artist_normalized": "New Kids on the Block",
-        "song_normalized": "Step by Step",
-        "musicbrainz_id": "0d2cc024-7ad0-4d27-a27a-15e66a283a09",
+        "artist_raw": "Janet Jackson",
+        "song_raw": "Escapade",
+        "artist_normalized": "Janet Jackson",
+        "song_normalized": "Escapade",
+        "musicbrainz_id": "16db3b75-c58b-42cf-b5b8-0f5e7e332fe8",
         "match_score": 100.0,
         "extraction_method": "hybrid",
-        "confidence": 0.95,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=2682s",
-        "source_timestamp": "00:44:42"
+        "confidence": 0.993,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=2558s",
+        "source_timestamp": "00:42:38"
       },
       {
         "rank": 2,
-        "artist_raw": "Depeche Mode",
-        "song_raw": "Enjoy The Silence",
-        "artist_normalized": "Depeche Mode",
-        "song_normalized": "Enjoy the Silence",
-        "musicbrainz_id": "6cc3201c-6050-48aa-b11b-7c6031110565",
+        "artist_raw": "The B-52's",
+        "song_raw": "Roam",
+        "artist_normalized": "The B‐52’s",
+        "song_normalized": "Roam",
+        "musicbrainz_id": "681240f6-d1e1-4f7a-b583-ef79bcf7d231",
         "match_score": 100.0,
         "extraction_method": "hybrid",
         "confidence": 1.0,
-        "source_url": "https://www.youtube.com/watch?v=Og_1g8QnjLY&t=106s",
-        "source_timestamp": "00:01:46",
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=2251s",
+        "source_timestamp": "00:37:31",
         "corroborating_urls": [
-          "https://www.youtube.com/watch?v=h1U7q9WUltg&t=2265s"
+          "https://www.youtube.com/watch?v=N5FCUS7H84s&t=2514s"
         ]
       },
       {
         "rank": 3,
-        "artist_raw": "Glenn Medeiros Featuring Bobby Brown",
-        "song_raw": "She Ain't Worth It",
-        "artist_normalized": "Glenn Medeiros featuring Bobby Brown",
-        "song_normalized": "She Ain't Worth It",
-        "musicbrainz_id": "1b6a1b61-4754-4a4f-a0fc-89b9dbfb3b85",
+        "artist_raw": "Roxette",
+        "song_raw": "Dangerous",
+        "artist_normalized": "Roxette",
+        "song_normalized": "Dangerous",
+        "musicbrainz_id": "def6488a-7206-498e-9134-ea1cdb681415",
         "match_score": 100.0,
         "extraction_method": "hybrid",
         "confidence": 1.0,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=1927s",
-        "source_timestamp": "00:32:07"
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=2221s",
+        "source_timestamp": "00:37:01"
       },
       {
         "rank": 4,
@@ -2172,42 +3085,42 @@
       },
       {
         "rank": 5,
-        "artist_raw": "Roxette",
-        "song_raw": "It Must Have Been Love",
-        "artist_normalized": "Roxette",
-        "song_normalized": "It Must Have Been Love",
-        "musicbrainz_id": "837ad099-0203-4b0a-8a94-f8ebf6e28b8e",
+        "artist_raw": "Bad English",
+        "song_raw": "Price of Love",
+        "artist_normalized": "Bad English",
+        "song_normalized": "Price of Love",
+        "musicbrainz_id": "2f9dd64a-86f1-45fc-96bc-279bc4772c6a",
         "match_score": 100.0,
         "extraction_method": "audio_transcript",
-        "confidence": 0.95,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=1582s",
-        "source_timestamp": "00:26:22"
+        "confidence": 0.96,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=1944s",
+        "source_timestamp": "00:32:24"
       },
       {
         "rank": 6,
-        "artist_raw": "MC Hammer",
-        "song_raw": "U Can't Touch This",
-        "artist_normalized": "MC Hammer",
-        "song_normalized": "U Can’t Touch This",
-        "musicbrainz_id": "666483ed-1b7d-463b-a404-94e7bd6e38f4",
+        "artist_raw": "Billy Joel",
+        "song_raw": "I Go To Extremes",
+        "artist_normalized": "Billy Joel",
+        "song_normalized": "I Go to Extremes",
+        "musicbrainz_id": "aa1cc6d1-1d62-44c1-b323-f6ef69453b95",
         "match_score": 100.0,
-        "extraction_method": "audio_transcript",
-        "confidence": 0.95,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=1493s",
-        "source_timestamp": "00:24:53"
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=1828s",
+        "source_timestamp": "00:30:28"
       },
       {
         "rank": 7,
-        "artist_raw": "Mötley Crüe",
-        "song_raw": "Don't Go Away Mad",
-        "artist_normalized": "Mötley Crüe",
-        "song_normalized": "Don’t Go Away Mad",
-        "musicbrainz_id": "8decf868-716b-4b74-8039-aa71adfecc5d",
+        "artist_raw": "Warrant",
+        "song_raw": "Sometimes She Cries",
+        "artist_normalized": "Warrant",
+        "song_normalized": "Sometimes She Cries",
+        "musicbrainz_id": "69ed4510-d8b3-415a-9a85-7e470126ba6d",
         "match_score": 100.0,
-        "extraction_method": "audio_transcript",
-        "confidence": 0.579,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=1230s",
-        "source_timestamp": "00:20:30"
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=1790s",
+        "source_timestamp": "00:29:50"
       },
       {
         "rank": 8,
@@ -2237,42 +3150,45 @@
       },
       {
         "rank": 10,
-        "artist_raw": "Janet Jackson",
-        "song_raw": "Come Back To Me",
-        "artist_normalized": "Janet Jackson",
-        "song_normalized": "Come Back to Me",
-        "musicbrainz_id": "938d805b-822a-4429-b941-7834f270a385",
+        "artist_raw": "Alannah Myles",
+        "song_raw": "Black Velvet",
+        "artist_normalized": "Alannah Myles",
+        "song_normalized": "Black Velvet",
+        "musicbrainz_id": "c6d82350-4216-4a74-9da1-0c4abf8dcb7a",
         "match_score": 100.0,
-        "extraction_method": "audio_transcript",
-        "confidence": 0.5,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg",
-        "source_timestamp": null
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=1309s",
+        "source_timestamp": "00:21:49"
       },
       {
         "rank": 11,
-        "artist_raw": "Aerosmith",
-        "song_raw": "The Other Side",
-        "artist_normalized": "Aerosmith",
-        "song_normalized": "The Other Side",
-        "musicbrainz_id": "0b08fd58-680f-4e08-9ecc-dce859430dd7",
+        "artist_raw": "Michael Penn",
+        "song_raw": "No Myth",
+        "artist_normalized": "Michael Penn",
+        "song_normalized": "No Myth",
+        "musicbrainz_id": "75fc8af1-dad1-4ccb-9041-8cf1b9a08a54",
         "match_score": 100.0,
         "extraction_method": "hybrid",
         "confidence": 1.0,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=618s",
-        "source_timestamp": "00:10:18"
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=1190s",
+        "source_timestamp": "00:19:50",
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=N5FCUS7H84s&t=4357s"
+        ]
       },
       {
         "rank": 12,
-        "artist_raw": "Bell Biv DeVoe",
-        "song_raw": "Poison",
-        "artist_normalized": "Bell Biv Devoe",
-        "song_normalized": "Poison",
-        "musicbrainz_id": "e53ae7fd-19fd-4d68-b962-64e97e8eca7d",
+        "artist_raw": "Phil Collins",
+        "song_raw": "I Wish It Would Rain Down",
+        "artist_normalized": "Phil Collins",
+        "song_normalized": "I Wish It Would Rain Down",
+        "musicbrainz_id": "d2c133c4-9bd6-4d22-99d7-df84e7dcba79",
         "match_score": 100.0,
         "extraction_method": "hybrid",
         "confidence": 1.0,
-        "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=267s",
-        "source_timestamp": "00:04:27"
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=992s",
+        "source_timestamp": "00:16:32"
       },
       {
         "rank": 13,
@@ -2286,9 +3202,260 @@
         "confidence": 1.0,
         "source_url": "https://www.youtube.com/watch?v=h1U7q9WUltg&t=199s",
         "source_timestamp": "00:03:19"
+      },
+      {
+        "rank": 14,
+        "artist_raw": "Whitesnake",
+        "song_raw": "The Deeper The Love",
+        "artist_normalized": "Whitesnake",
+        "song_normalized": "The Deeper the Love",
+        "musicbrainz_id": "40bf1332-1c90-45fe-b1c4-f453683877f2",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.932,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=803s",
+        "source_timestamp": "00:13:23",
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=N5FCUS7H84s&t=1253s"
+        ]
+      },
+      {
+        "rank": 15,
+        "artist_raw": "D-Mob",
+        "song_raw": "C'Mon Get My Love",
+        "artist_normalized": "D Mob",
+        "song_normalized": "C'Mon Get My Love (12\" version)",
+        "musicbrainz_id": "00a4a418-ac2f-4998-9be6-19201d1ee647",
+        "match_score": 87.2,
+        "extraction_method": "hybrid",
+        "confidence": 0.982,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=752s",
+        "source_timestamp": "00:12:32",
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=N5FCUS7H84s&t=1247s"
+        ]
+      },
+      {
+        "rank": 16,
+        "artist_raw": "Aerosmith",
+        "song_raw": "Janie's Got A Gun",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "Janie’s Got a Gun",
+        "musicbrainz_id": "3a2c5485-69c7-418d-a704-100a2ca999f3",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.782,
+        "source_url": "https://www.youtube.com/watch?v=N5FCUS7H84s&t=3100s",
+        "source_timestamp": "00:51:40",
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=462s"
+        ]
+      },
+      {
+        "rank": 17,
+        "artist_raw": "Rolling Stones",
+        "song_raw": "Almost Hear You Sigh",
+        "artist_normalized": "Rolling Stones",
+        "song_normalized": "Almost Hear You Sigh",
+        "musicbrainz_id": "83e3e75e-8930-4214-af71-79801c6ae33d",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=431s",
+        "source_timestamp": "00:07:11"
+      },
+      {
+        "rank": 18,
+        "artist_raw": "Kiss",
+        "song_raw": "Forever",
+        "artist_normalized": "KISS",
+        "song_normalized": "Forever",
+        "musicbrainz_id": "1038e604-4d5d-4761-b16f-5247d1a3e5a1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.881,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=391s",
+        "source_timestamp": "00:06:31"
+      },
+      {
+        "rank": 19,
+        "artist_raw": "Eric Clapton",
+        "song_raw": "Bad Love",
+        "artist_normalized": "Eric Clapton",
+        "song_normalized": "Bad Love",
+        "musicbrainz_id": "a0be943e-0cfa-46ad-a074-76a517ea93f9",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=131s",
+        "source_timestamp": "00:02:11"
+      },
+      {
+        "rank": 20,
+        "artist_raw": "Technotronic",
+        "song_raw": "Get Up (Before The Night Is Over)",
+        "artist_normalized": "Technotronic",
+        "song_normalized": "Get Up! (Before the Night Is Over)",
+        "musicbrainz_id": "4e53f4a0-c6d1-4a4c-bc7a-59010b33602d",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY&t=42s",
+        "source_timestamp": "00:00:42"
       }
     ],
-    "notes": "partial broadcast, missing ranks 14, 15, 16, 17, 18, 19, 20; merged from 2 sources"
+    "notes": "merged from 4 sources"
+  },
+  {
+    "broadcast_id": "6f1078713d39c88c",
+    "region": "US",
+    "air_date": "1991",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk",
+        "source_timestamp_start": null,
+        "source_id": "yt:NRTvVzF3XTk"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Guns N' Roses",
+        "song_raw": "You Could Be Mine",
+        "artist_normalized": "Guns N’ Roses",
+        "song_normalized": "You Could Be Mine",
+        "musicbrainz_id": "ea4ef564-bfb3-4faa-a683-6916613fcece",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=631s",
+        "source_timestamp": "00:10:31"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Boyz II Men",
+        "song_raw": "Motownphilly",
+        "artist_normalized": "Boyz II Men",
+        "song_normalized": "Motownphilly",
+        "musicbrainz_id": "026ac793-3154-486b-94ca-cb827fff6e4b",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=25s",
+        "source_timestamp": "00:00:25"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "PAULA ABDUL",
+        "song_raw": "THE PROMISE OF A NEW DAY",
+        "artist_normalized": "Paula Abdul",
+        "song_normalized": "The Promise of a New Day",
+        "musicbrainz_id": "4233feea-85ff-490b-8522-b2de52b0cf48",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=1s",
+        "source_timestamp": "00:00:01"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "C & C MUSIC FACTORY",
+        "song_raw": "THINGS THAT MAKE YOU GO HMMM...",
+        "artist_normalized": "C+C Music Factory",
+        "song_normalized": "Things That Make You Go Hmmm",
+        "musicbrainz_id": "2e0c1fa9-d931-49f5-bcb7-c4c37dc2e581",
+        "match_score": 95.2,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=580s",
+        "source_timestamp": "00:09:40"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "SEAL",
+        "song_raw": "CRAZY",
+        "artist_normalized": "Seal",
+        "song_normalized": "Crazy",
+        "musicbrainz_id": "416e7a4f-2708-441d-8d0d-29f0cdd0efcc",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=577s",
+        "source_timestamp": "00:09:37"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "BRYAN ADAMS",
+        "song_raw": "(EVERYTHING I DO) I DO IT FOR YOU",
+        "artist_normalized": "Bryan Adams",
+        "song_normalized": "(Everything I Do) I Do It for You",
+        "musicbrainz_id": "42e6420d-4b41-4518-8a93-855ec687c576",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.476,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=573s",
+        "source_timestamp": "00:09:33"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Van Halen",
+        "song_raw": "Runaround",
+        "artist_normalized": "Van Halen",
+        "song_normalized": "Runaround",
+        "musicbrainz_id": "57825650-068b-4986-8b69-1450af5238fe",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=570s",
+        "source_timestamp": "00:09:30"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "DJ JAZZY JEFF AND THE FRESH PRINCE",
+        "song_raw": "SUMMERTIME",
+        "artist_normalized": "DJ Jazzy Jeff & the Fresh Prince",
+        "song_normalized": "Summertime",
+        "musicbrainz_id": "a0c29ce5-5818-43f8-b2a9-8f4042dabdee",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=566s",
+        "source_timestamp": "00:09:26"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "MARKY MARK & THE FUNKY BUNCH",
+        "song_raw": "GOOD VIBRATIONS",
+        "artist_normalized": "Marky Mark & the Funky Bunch",
+        "song_normalized": "Good Vibrations",
+        "musicbrainz_id": "a96d21dc-38ea-4445-8b44-197590d07d21",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=562s",
+        "source_timestamp": "00:09:22"
+      },
+      {
+        "rank": 10,
+        "artist_raw": "FIREHOUSE",
+        "song_raw": "LOVE OF A LIFETIME",
+        "artist_normalized": "FireHouse",
+        "song_normalized": "Love of a Lifetime",
+        "musicbrainz_id": "05d07ceb-a612-46c4-af4a-ff52bbbb567a",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk&t=558s",
+        "source_timestamp": "00:09:18"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 11, 12, 13, 14, 15, 16, 17, 18, 19, 20"
   },
   {
     "broadcast_id": "f58a79f60a5c8b07",
@@ -3780,15 +4947,55 @@
     "notes": ""
   },
   {
+    "broadcast_id": "e6c2c25c194fa0ef",
+    "region": "US",
+    "air_date": "1996",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=xHrNK_unr8I",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=xHrNK_unr8I",
+        "source_timestamp_start": null,
+        "source_id": "yt:xHrNK_unr8I"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 11,
+        "artist_raw": "Hootie and the Blowfish",
+        "song_raw": "Time",
+        "artist_normalized": "Hootie & the Blowfish",
+        "song_normalized": "Time",
+        "musicbrainz_id": "28aeff1b-45f1-4e17-9e00-d087f7c954ca",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.82,
+        "source_url": "https://www.youtube.com/watch?v=xHrNK_unr8I&t=4174s",
+        "source_timestamp": "01:09:34"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20"
+  },
+  {
     "broadcast_id": "e54d108f4b1a3c51",
     "region": "US",
     "air_date": "1996-09-07",
     "date_confidence": "inferred_from_title",
     "vj": null,
-    "source_type": "youtube",
-    "source_url": "https://www.youtube.com/watch?v=PGeTDfBNbhE",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/mtvs-top-20-video-countdown-september-7-1996",
     "source_timestamp_start": null,
     "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/mtvs-top-20-video-countdown-september-7-1996",
+        "source_timestamp_start": null,
+        "source_id": "ia:mtvs-top-20-video-countdown-september-7-1996"
+      },
       {
         "source_type": "youtube",
         "source_url": "https://www.youtube.com/watch?v=PGeTDfBNbhE",
@@ -4058,7 +5265,7 @@
         "source_timestamp": null
       }
     ],
-    "notes": ""
+    "notes": "merged from 2 sources"
   },
   {
     "broadcast_id": "566e181578521db3",
@@ -4347,10 +5554,16 @@
     "air_date": "1996-10-19",
     "date_confidence": "inferred_from_title",
     "vj": "Daisy Fuentes",
-    "source_type": "youtube",
-    "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
-    "source_timestamp_start": "00:00:00",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-october-19-1996",
+    "source_timestamp_start": null,
     "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-october-19-1996",
+        "source_timestamp_start": null,
+        "source_id": "ia:mtv-top-20-video-countdown-us-october-19-1996"
+      },
       {
         "source_type": "youtube",
         "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
@@ -4478,7 +5691,7 @@
       },
       {
         "rank": 10,
-        "artist_raw": "Alanis Morissette",
+        "artist_raw": "ALANIS MORISSETTE",
         "song_raw": "head over feet",
         "artist_normalized": "Alanis Morissette",
         "song_normalized": "Head Over Feet",
@@ -4486,8 +5699,11 @@
         "match_score": 100.0,
         "extraction_method": "hybrid",
         "confidence": 1.0,
-        "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8&t=82s",
-        "source_timestamp": "00:01:22"
+        "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-october-19-1996?start=84",
+        "source_timestamp": "00:01:24",
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=HHi2PlMacs8&t=82s"
+        ]
       },
       {
         "rank": 11,
@@ -4620,7 +5836,7 @@
         "source_timestamp": null
       }
     ],
-    "notes": ""
+    "notes": "merged from 2 sources"
   },
   {
     "broadcast_id": "4e87cfbad7e8d3c7",
@@ -4628,10 +5844,16 @@
     "air_date": "1996-12-07",
     "date_confidence": "inferred_from_title",
     "vj": "Simon Rex",
-    "source_type": "youtube",
-    "source_url": "https://www.youtube.com/watch?v=iFPJHsV0pes",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-december-7-1996",
     "source_timestamp_start": null,
     "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-december-7-1996",
+        "source_timestamp_start": null,
+        "source_id": "ia:mtv-top-20-video-countdown-us-december-7-1996"
+      },
       {
         "source_type": "youtube",
         "source_url": "https://www.youtube.com/watch?v=iFPJHsV0pes",
@@ -4649,9 +5871,12 @@
         "musicbrainz_id": "c1a9b8d8-275e-4241-a325-a64c850966a4",
         "match_score": 100.0,
         "extraction_method": "audio_transcript",
-        "confidence": 0.9,
-        "source_url": "https://www.youtube.com/watch?v=iFPJHsV0pes&t=130s",
-        "source_timestamp": "00:02:10"
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-december-7-1996?start=130",
+        "source_timestamp": "00:02:10",
+        "corroborating_urls": [
+          "https://www.youtube.com/watch?v=iFPJHsV0pes&t=130s"
+        ]
       },
       {
         "rank": 2,
@@ -4901,7 +6126,7 @@
         "source_timestamp": null
       }
     ],
-    "notes": ""
+    "notes": "merged from 2 sources"
   },
   {
     "broadcast_id": "148faf5208baa9f9",
@@ -5466,6 +6691,40 @@
     "notes": ""
   },
   {
+    "broadcast_id": "bb1afa86e025d47f",
+    "region": "EU",
+    "air_date": null,
+    "date_confidence": "unknown",
+    "vj": null,
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/lv_0_20231011201404",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/lv_0_20231011201404",
+        "source_timestamp_start": null,
+        "source_id": "ia:lv_0_20231011201404"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 3,
+        "artist_raw": "Jung Kook Ft. Jack Harlow",
+        "song_raw": "3D",
+        "artist_normalized": "Jung Kook feat. Jack Harlow",
+        "song_normalized": "3D",
+        "musicbrainz_id": "92a2bfc3-a633-4d7f-b496-f81b0fe0071d",
+        "match_score": 98.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.95,
+        "source_url": "https://archive.org/details/lv_0_20231011201404?start=3367",
+        "source_timestamp": "00:56:07"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20"
+  },
+  {
     "broadcast_id": "0b7f7c0cd3b9e53a",
     "region": "US",
     "air_date": null,
@@ -5653,8 +6912,8 @@
         "song_raw": "That's Life",
         "artist_normalized": "David Lee Roth",
         "song_normalized": "That's Life",
-        "musicbrainz_id": null,
-        "match_score": null,
+        "musicbrainz_id": "72e03feb-3326-452a-892a-4653c314f6d5",
+        "match_score": 100.0,
         "extraction_method": "hybrid",
         "confidence": 0.743,
         "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=2408",
@@ -5852,6 +7111,183 @@
       }
     ],
     "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17"
+  },
+  {
+    "broadcast_id": "60ba81c01df9667d",
+    "region": "US",
+    "air_date": null,
+    "date_confidence": "unknown",
+    "vj": "Chris Farley & David Spade",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown",
+        "source_timestamp_start": null,
+        "source_id": "ia:chris-farley-david-spade-top-20-countdown"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Sheryl Crow",
+        "song_raw": "Strong Enough",
+        "artist_normalized": "Sheryl Crow",
+        "song_normalized": "Strong Enough",
+        "musicbrainz_id": "e3c40541-6f21-4345-80b6-57cea4180102",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=5473",
+        "source_timestamp": "01:31:13"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Live",
+        "song_raw": "Lightning Crashes",
+        "artist_normalized": "Lïve",
+        "song_normalized": "Lightning Crashes",
+        "musicbrainz_id": "c2fed0ce-3bb5-48b3-87f9-bc1bbc376c56",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=4932",
+        "source_timestamp": "01:22:12"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Boyz II Men",
+        "song_raw": "Thank You",
+        "artist_normalized": "Boyz II Men",
+        "song_normalized": "Thank You",
+        "musicbrainz_id": "8eb0e444-3690-4900-ba58-5dd83c8f5879",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=4932",
+        "source_timestamp": "01:22:12"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "Soul For Real",
+        "song_raw": "Candy Rain",
+        "artist_normalized": "Soul for Real",
+        "song_normalized": "Candy Rain",
+        "musicbrainz_id": "321a9a73-8c9b-46c8-916a-01ed680eb8d3",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=3977",
+        "source_timestamp": "01:06:17"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Green Day",
+        "song_raw": "When I Come Around",
+        "artist_normalized": "Green Day",
+        "song_normalized": "When I Come Around",
+        "musicbrainz_id": "93c99320-1539-4c1b-92f4-13d9980f9ab4",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=3223",
+        "source_timestamp": "00:53:43"
+      },
+      {
+        "rank": 12,
+        "artist_raw": "Oasis",
+        "song_raw": "Live Forever",
+        "artist_normalized": "Oasis",
+        "song_normalized": "Live Forever",
+        "musicbrainz_id": "8b1c7393-3fa7-4866-8f58-dda661e59773",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=2186",
+        "source_timestamp": "00:36:26"
+      },
+      {
+        "rank": 13,
+        "artist_raw": "Madonna",
+        "song_raw": "Bedtime Story",
+        "artist_normalized": "Madonna",
+        "song_normalized": "Bedtime Story",
+        "musicbrainz_id": "2986df25-68ff-443d-bb83-009b53f0d90c",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=1882",
+        "source_timestamp": "00:31:22"
+      },
+      {
+        "rank": 14,
+        "artist_raw": "Dionne Farris",
+        "song_raw": "I Know",
+        "artist_normalized": "Dionne Farris",
+        "song_normalized": "I Know",
+        "musicbrainz_id": "f34f7fc7-afdf-4eec-a477-a97e561a2641",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=1703",
+        "source_timestamp": "00:28:23"
+      },
+      {
+        "rank": 15,
+        "artist_raw": "Bush",
+        "song_raw": "Everything Zen",
+        "artist_normalized": "Bush",
+        "song_normalized": "Everything Zen",
+        "musicbrainz_id": "09cc7b9a-8674-4a30-a1f5-e4f593df6b1e",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.85,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=1219",
+        "source_timestamp": "00:20:19"
+      },
+      {
+        "rank": 18,
+        "artist_raw": "Bruce Springsteen",
+        "song_raw": "Murder Incorporated",
+        "artist_normalized": "Bruce Springsteen",
+        "song_normalized": "Murder Incorporated",
+        "musicbrainz_id": "2232a430-15ab-4037-9a10-db748a276b39",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=452",
+        "source_timestamp": "00:07:32"
+      },
+      {
+        "rank": 19,
+        "artist_raw": "Brownstone",
+        "song_raw": "If You Love Me",
+        "artist_normalized": "Brownstone",
+        "song_normalized": "If You Love Me",
+        "musicbrainz_id": "c162ffd5-c0e5-4ead-99d1-689d4ae6dd4f",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=381",
+        "source_timestamp": "00:06:21"
+      },
+      {
+        "rank": 20,
+        "artist_raw": "Tom Petty",
+        "song_raw": "It's Good To Be King",
+        "artist_normalized": "Tom Petty",
+        "song_normalized": "It’s Good to Be King",
+        "musicbrainz_id": "f683c6bd-00bc-4d4a-b3bb-e287686ca6f5",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown?start=34",
+        "source_timestamp": "00:00:34"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 4, 5, 7, 8, 10, 11, 16, 17"
   },
   {
     "broadcast_id": "e4f41fb19eb2335e",

@@ -1,0 +1,46 @@
+{
+  "source_id": "yt:hTriOc8cfq4",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=hTriOc8cfq4",
+  "region": "US",
+  "air_date": "1987-12-31",
+  "date_confidence": "exact",
+  "date_conflicts": [
+    "1988-10-09"
+  ],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": ">",
+      "song_raw": ">",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 5226.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Bob Weir",
+      "song_raw": "???",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 9696.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "???",
+      "song_raw": "???",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 9696.0,
+      "alternatives": []
+    }
+  ],
+  "notes": [
+    "conflicting date evidence: 1988-10-09"
+  ]
+}

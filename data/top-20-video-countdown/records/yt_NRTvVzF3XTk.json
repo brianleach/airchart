@@ -1,0 +1,111 @@
+{
+  "source_id": "yt:NRTvVzF3XTk",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=NRTvVzF3XTk",
+  "region": "US",
+  "air_date": "1991",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Guns N' Roses",
+      "song_raw": "You Could Be Mine",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 631.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "Motownphilly",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 25.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "PAULA ABDUL",
+      "song_raw": "THE PROMISE OF A NEW DAY",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "C & C MUSIC FACTORY",
+      "song_raw": "THINGS THAT MAKE YOU GO HMMM...",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 580.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "SEAL",
+      "song_raw": "CRAZY",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 577.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "BRYAN ADAMS",
+      "song_raw": "(EVERYTHING I DO) I DO IT FOR YOU",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.476,
+      "t": 573.74,
+      "alternatives": [
+        {
+          "artist": "Bryan Adams",
+          "song": "Everything I Do",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Van Halen",
+      "song_raw": "Runaround",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.8,
+      "t": 570.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "DJ JAZZY JEFF AND THE FRESH PRINCE",
+      "song_raw": "SUMMERTIME",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 566.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "MARKY MARK & THE FUNKY BUNCH",
+      "song_raw": "GOOD VIBRATIONS",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 562.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "FIREHOUSE",
+      "song_raw": "LOVE OF A LIFETIME",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 558.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

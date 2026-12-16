@@ -1,0 +1,132 @@
+{
+  "source_id": "ia:mtv-japan-top-20-video-countdown-joex-tv-october-1987",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/mtv-japan-top-20-video-countdown-joex-tv-october-1987",
+  "region": "JP",
+  "air_date": "1987-10",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Michael Tomioka",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "John Cougar Mellencamp",
+      "song_raw": "Paper In Fire",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2820.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Whitesnake",
+      "song_raw": "Here I Go Again",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2734.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "U2",
+      "song_raw": "Where The Streets Have No Name",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2699.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Prince",
+      "song_raw": "U Got The Look",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.95,
+      "t": 2371.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "The Cars",
+      "song_raw": "You Are The Girl",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.96,
+      "t": 2341.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Dude (Looks Like A Lady)",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.95,
+      "t": 745.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Grateful Dead",
+      "song_raw": "Touch Of Grey",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.94,
+      "t": 723.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Fleetwood Mac",
+      "song_raw": "Little Lies",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.96,
+      "t": 693.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Los Lobos",
+      "song_raw": "La Bamba",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.92,
+      "t": 677.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Bryan Adams",
+      "song_raw": "Victim of Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 794.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "REO Speedwagon",
+      "song_raw": "In My Dreams",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.96,
+      "t": 433.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Europe",
+      "song_raw": "Carrie",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.95,
+      "t": 401.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Mr. Mister",
+      "song_raw": "Something Real",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 141.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

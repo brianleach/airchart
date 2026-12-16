@@ -392,3 +392,20 @@ ignores the tail, and the retried clip gave 19 entries.
   commercials, so the savings on multi-hour recordings should be much larger.
 - **Cleanup:** a finished clip's media directory and its download/frames cache entries are deleted after its record is
   written (`AIRCHART_KEEP_MEDIA=1` keeps them). Cleaning existing clips freed 3.2 GB.
+
+## 20. Long and Internet Archive queues with audio-first
+
+The remaining Dial MTV and Top 20 queues ran with `AIRCHART_AUDIO_FIRST=1` under a 10M token cap. The Top 20 batch
+stopped at 10,003,933 tokens on its last clip and was finished with a small bump. Dial MTV added two 1991 IA
+broadcasts (21 broadcasts, 106 entries); Top 20 went from 33 to 44 broadcasts and from 417 to 506 entries.
+
+Audio-first found windows for most items, but three long YouTube recordings had no countdown detectable in the
+transcript (`yt:N5FCUS7H84s` 82 min, `yt:hTriOc8cfq4` 214 min, `yt:l4WZ1G1Knwg` 315 min); they were processed whole,
+which is where most of the token spend went (2,789 of 9,527 frames sent for the 315-minute one) and yielded 11, 3 and
+3 entries. `yt:xHrNK_unr8I` is a mixed "Prime Time" tape whose only countdown line is "Number 11" at the very end; the
+2-second window it found is correct for that tape.
+
+Two Internet Archive items could not be processed: `ia:vts-01-1_20201109_2102` (Dial MTV) and
+`ia:vts-01-1_20201111_2159` (Top 20) are DVD-folder uploads of many `VTS_01_*.mp4` files; yt-dlp picks the 1-second
+`VIDEO_TS.mp4` intro, which has no audio stream. They need part-level handling. One IA download also timed out once and
+succeeded on retry.
