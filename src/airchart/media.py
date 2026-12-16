@@ -3,17 +3,62 @@
 import re
 import subprocess
 from pathlib import Path
+from urllib.parse import quote
 
+import requests
 from yt_dlp import YoutubeDL
 from yt_dlp.utils import download_range_func
 
-from . import config
+from . import config, profile
 
 WINDOW_PAD_S = 60
+
+IA_DETAILS = re.compile(r"archive\.org/details/([^/?#]+)")
+VTS_PART = re.compile(r"VTS_01_\d+\.mp4$", re.I)
+
+
+def ia_vts_parts(url: str) -> list[str]:
+    """Direct file URLs for archive.org DVD-folder items (many VTS_01_N.mp4 parts instead of one video)."""
+    m = IA_DETAILS.search(url)
+    if not m:
+        return []
+    ident = m.group(1)
+    resp = requests.get(f"https://archive.org/metadata/{ident}",
+                        headers={"User-Agent": profile.active().user_agent}, timeout=60)
+    if not resp.ok:
+        return []
+    names = sorted(f["name"] for f in resp.json().get("files", []) if VTS_PART.search(f.get("name", "")))
+    return [f"https://archive.org/download/{ident}/{quote(n, safe='/')}" for n in names]
+
+
+def _download_parts(parts: list[str], dest: Path) -> Path:
+    dest.mkdir(parents=True, exist_ok=True)
+    parts_dir = dest / "parts"
+    parts_dir.mkdir(exist_ok=True)
+    local = []
+    for i, url in enumerate(parts):
+        p = parts_dir / f"part_{i:02d}.mp4"
+        if not p.exists():
+            with requests.get(url, stream=True, timeout=120,
+                              headers={"User-Agent": profile.active().user_agent}) as r:
+                r.raise_for_status()
+                with open(p, "wb") as fh:
+                    for chunk in r.iter_content(chunk_size=1 << 20):
+                        fh.write(chunk)
+        local.append(p)
+    listing = parts_dir / "list.txt"
+    listing.write_text("".join(f"file '{p.resolve()}'\n" for p in local))
+    out = dest / "video.mp4"
+    if not out.exists():
+        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
+             "-i", str(listing), "-c", "copy", str(out)])
+    return out
 
 
 def download(url: str, dest: Path, window: tuple[float, float] | None) -> dict:
     """Fetch at most 480p (VHS sources hold nothing above that), only the countdown window when triage found one."""
+    if parts := ia_vts_parts(url):
+        return {"path": str(_download_parts(parts, dest)), "offset": 0.0}
     dest.mkdir(parents=True, exist_ok=True)
     opts = {
         "quiet": True,

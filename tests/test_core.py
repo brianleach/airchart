@@ -386,3 +386,21 @@ def test_empty_broadcasts_are_not_exported(monkeypatch):
     rec["entries"] = []
     out, review, _ = build.merge([rec], None)
     assert out == [] and review == []
+
+
+def test_ia_vts_parts_lists_the_dvd_parts_in_order(monkeypatch):
+    from airchart import media
+
+    class Resp:
+        ok = True
+        def json(self):
+            return {"files": [
+                {"name": "MTV 1986-04-18/Disc 1/VIDEO_TS/VIDEO_TS.mp4"},
+                {"name": "MTV 1986-04-18/Disc 1/VIDEO_TS/VTS_01_2.mp4"},
+                {"name": "MTV 1986-04-18/Disc 1/VIDEO_TS/VTS_01_1.mp4"},
+                {"name": "notes.txt"},
+            ]}
+    monkeypatch.setattr(media.requests, "get", lambda *a, **k: Resp())
+    parts = media.ia_vts_parts("https://archive.org/details/vts-01-1_20201109_2102")
+    assert [p.rsplit("/", 1)[-1] for p in parts] == ["VTS_01_1.mp4", "VTS_01_2.mp4"]
+    assert media.ia_vts_parts("https://www.youtube.com/watch?v=x") == []
