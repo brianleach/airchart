@@ -68,6 +68,10 @@ TOKEN_BUDGET = int(os.environ.get("AIRCHART_TOKEN_BUDGET", "50000"))
 # documented way past YouTube's "confirm you're not a bot" check. Keep the file private.
 COOKIES = Path(os.environ.get("AIRCHART_COOKIES", Path.home() / ".config" / "airchart" / "cookies.txt"))
 
+# For long recordings with no known countdown window: download audio only, transcribe locally, ask the text model
+# for the countdown window, then download just that part of the video. Saves most of the video download and vision cost.
+AUDIO_FIRST = os.environ.get("AIRCHART_AUDIO_FIRST", "").lower() in ("1", "true", "yes")
+
 
 def yt_dlp_options() -> dict:
     """Shared yt-dlp options: the signed-in cookies file when present, and node as a JS runtime.

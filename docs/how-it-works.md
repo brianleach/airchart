@@ -70,6 +70,14 @@ human already said it was.
 - One lower-third crop every 2 seconds, plus one full frame per 6 seconds at hard cuts. `mpdecimate` drops frames with
   no visible change, which removes held slates and freeze frames but keeps nearly every crop on moving VHS footage.
 
+## Long recordings without a window
+
+When triage cannot find a countdown window (common on multi-hour broadcasts and Internet Archive items) and
+`AIRCHART_AUDIO_FIRST=1`, the pipeline downloads audio only, transcribes it locally, asks the text model for the
+countdown start and end from the transcript, then downloads just that part of the video. The transcript is sliced to
+the downloaded window before rank extraction and fusion. This trades a little text-model input for most of the video
+download and vision cost.
+
 ## Text gate
 
 Most sampled frames contain no text at all: they are the middle of a music video. MTV drew its music-video chyron as

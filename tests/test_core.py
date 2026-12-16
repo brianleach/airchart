@@ -323,3 +323,35 @@ def test_yt_dlp_calls_pass_the_cookies_file_when_present(monkeypatch, tmp_path):
     with pytest.raises(RuntimeError, match="produced no file"):  # the fake writes no video; opts were still passed
         media.download("u", tmp_path / "d", None)
     assert seen["opts"]["cookiefile"] == str(cookies)
+
+
+def test_audio_first_finds_the_window_and_slices_the_transcript(monkeypatch, tmp_path):
+    from airchart import pipeline
+    from airchart.state import State
+
+    state = State(tmp_path / "s.sqlite", tmp_path / "cache")
+    monkeypatch.setattr(config, "AUDIO_FIRST", True)
+    audio_file = tmp_path / "audio.m4a"; audio_file.write_bytes(b"x")
+    monkeypatch.setattr(pipeline.media, "download_audio", lambda url, dest: {"path": str(audio_file)})
+    monkeypatch.setattr(pipeline.media, "extract_audio", lambda src, wav: wav)
+    transcript = [{"start": 0.0, "end": 1.0, "text": "ads"},
+                  {"start": 100.0, "end": 101.0, "text": "number one"},
+                  {"start": 300.0, "end": 301.0, "text": "after"}]
+    monkeypatch.setattr(pipeline.audio, "transcribe", lambda wav: transcript)
+    monkeypatch.setattr(pipeline.audio, "find_window", lambda segs: {"start_seconds": 90.0, "end_seconds": 250.0, "reason": ""})
+    windows = []
+    def fake_download(url, dest, window):
+        windows.append(window)
+        return {"path": str(tmp_path / "v.mp4"), "offset": max(0.0, window[0] - pipeline.media.WINDOW_PAD_S)}
+    monkeypatch.setattr(pipeline.media, "download", fake_download)
+    monkeypatch.setattr(pipeline.media, "lower_third_frames", lambda v, d: [])
+    monkeypatch.setattr(pipeline.media, "scene_frames", lambda v, d: [])
+    monkeypatch.setattr(pipeline.vision, "read_frames", lambda s, f: [])
+    monkeypatch.setattr(pipeline.textgate, "keep", lambda f: f)
+    seen = {}
+    monkeypatch.setattr(pipeline.audio, "announcements", lambda t: seen.setdefault("t", t) and
+                        {"announcements": [], "vj_name": None, "spoken_date_clues": []})
+    result = pipeline.extract_media(state, {"source_id": "yt:a", "url": "u"}, None, use_llm=True)
+    assert windows == [(90.0, 250.0)]
+    assert result["offset"] == 30.0
+    assert [s["start"] for s in seen["t"]] == [70.0, 270.0]

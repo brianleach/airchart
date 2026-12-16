@@ -36,6 +36,25 @@ def download(url: str, dest: Path, window: tuple[float, float] | None) -> dict:
     return {"path": str(files[0]), "offset": offset}
 
 
+def download_audio(url: str, dest: Path) -> dict:
+    """Audio-only download, for finding the countdown window in a long recording before fetching any video."""
+    dest.mkdir(parents=True, exist_ok=True)
+    opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "noprogress": True,
+        "format": "bestaudio/best",
+        "outtmpl": str(dest / "audio.%(ext)s"),
+        **config.yt_dlp_options(),
+    }
+    with YoutubeDL(opts) as ydl:
+        ydl.download([url])
+    files = [p for p in dest.glob("audio.*") if p.suffix not in {".part", ".ytdl"}]
+    if not files:
+        raise RuntimeError(f"yt-dlp produced no audio file for {url}")
+    return {"path": str(files[0])}
+
+
 def run(cmd: list[str]) -> subprocess.CompletedProcess:
     proc = subprocess.run(cmd, capture_output=True, text=True)
     if proc.returncode != 0:
