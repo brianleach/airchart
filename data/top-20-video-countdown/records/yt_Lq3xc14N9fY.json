@@ -1,0 +1,258 @@
+{
+  "source_id": "yt:Lq3xc14N9fY",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=Lq3xc14N9fY",
+  "region": "US",
+  "air_date": "1990-06-30",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Kurt Loder, Downtown Julie Brown, Ray, Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Janet Jackson",
+      "song_raw": "Escapade",
+      "extraction_method": "hybrid",
+      "confidence": 0.993,
+      "t": 2558.0,
+      "alternatives": [
+        {
+          "artist": "Fine Young Cannibals",
+          "song": "She Drives Me Crazy",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "artist_raw": "The B-52's",
+      "song_raw": "Roam",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2251.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Roxette",
+      "song_raw": "Dangerous",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2221.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Paula Abdul",
+      "song_raw": "Opposites Attract",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.658,
+      "t": 1981.0,
+      "alternatives": [
+        {
+          "artist": "Guns N' Roses",
+          "song": "Sweet Child o' Mine",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Bad English",
+      "song_raw": "Price of Love",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.96,
+      "t": 1944.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Billy Joel",
+      "song_raw": "I Go To Extremes",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1828.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Warrant",
+      "song_raw": "Sometimes She Cries",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1790.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Joan Jett",
+      "song_raw": "Dirty Deeds",
+      "extraction_method": "hybrid",
+      "confidence": 0.773,
+      "t": 1614.0,
+      "alternatives": [
+        {
+          "artist": "Jane's Addiction",
+          "song": "Been Caught Stealing",
+          "support": 1
+        },
+        {
+          "artist": "Warrant",
+          "song": "Sometimes She Cries",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Richard Marx",
+      "song_raw": "Too Late to Say Goodbye",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 1567.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Alannah Myles",
+      "song_raw": "Black Velvet",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1309.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Michael Penn",
+      "song_raw": "No Myth",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1190.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Phil Collins",
+      "song_raw": "I Wish It Would Rain Down",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 992.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Jermaine Jackson",
+      "song_raw": "Dynamite",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.192,
+      "t": 948.0,
+      "alternatives": [
+        {
+          "artist": "Rod Stewart",
+          "song": "Downtown Train",
+          "support": 1
+        },
+        {
+          "artist": "Soul Asylum",
+          "song": "Somebody to Shove",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Whitesnake",
+      "song_raw": "The Deeper The Love",
+      "extraction_method": "hybrid",
+      "confidence": 0.832,
+      "t": 803.0,
+      "alternatives": [
+        {
+          "artist": "The Rolling Stones",
+          "song": "Almost Hear You Sigh",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "artist_raw": "D-Mob",
+      "song_raw": "C'Mon Get My Love",
+      "extraction_method": "hybrid",
+      "confidence": 0.882,
+      "t": 752.0,
+      "alternatives": [
+        {
+          "artist": "D Mob",
+          "song": "C'Mon Get My Love",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Janie's Got a Gun",
+      "extraction_method": "hybrid",
+      "confidence": 0.657,
+      "t": 462.0,
+      "alternatives": [
+        {
+          "artist": "Eric Clapton",
+          "song": "Bad Love",
+          "support": 1
+        },
+        {
+          "artist": "Arrested Development",
+          "song": "Tennessee",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Rolling Stones",
+      "song_raw": "Almost Hear You Sigh",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 431.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Kiss",
+      "song_raw": "Forever",
+      "extraction_method": "hybrid",
+      "confidence": 0.881,
+      "t": 391.0,
+      "alternatives": [
+        {
+          "artist": "Joan Jett",
+          "song": "Dirty Deeds",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Eric Clapton",
+      "song_raw": "Bad Love",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 131.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Technotronic",
+      "song_raw": "Get Up (Before The Night Is Over)",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 42.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

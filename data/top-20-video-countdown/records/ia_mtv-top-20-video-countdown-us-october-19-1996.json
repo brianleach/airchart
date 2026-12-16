@@ -1,0 +1,24 @@
+{
+  "source_id": "ia:mtv-top-20-video-countdown-us-october-19-1996",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-october-19-1996",
+  "region": "US",
+  "air_date": "1996-10-19",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 10,
+      "artist_raw": "ALANIS MORISSETTE",
+      "song_raw": "head over feet",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 84.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

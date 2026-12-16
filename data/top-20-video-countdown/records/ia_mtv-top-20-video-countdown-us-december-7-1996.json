@@ -1,0 +1,24 @@
+{
+  "source_id": "ia:mtv-top-20-video-countdown-us-december-7-1996",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/mtv-top-20-video-countdown-us-december-7-1996",
+  "region": "US",
+  "air_date": "1996-12-07",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Dr. Dre",
+      "song_raw": "Been There Done That",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 130.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

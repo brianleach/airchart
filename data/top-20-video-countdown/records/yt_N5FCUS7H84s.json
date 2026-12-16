@@ -1,0 +1,131 @@
+{
+  "source_id": "yt:N5FCUS7H84s",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=N5FCUS7H84s",
+  "region": "US",
+  "air_date": "1990-06-30",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": null,
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 2,
+      "artist_raw": "The B-52's",
+      "song_raw": "Roam",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.6,
+      "t": 2514.054884,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Bad English",
+      "song_raw": "When I See You Smile",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 2114.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Joan Jett",
+      "song_raw": "Dirty Deeds",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.86,
+      "t": 1622.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Jesus Jones",
+      "song_raw": "Right Here Right Now",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.242,
+      "t": 468.0,
+      "alternatives": [
+        {
+          "artist": "Alannah Myles",
+          "song": "Black Velvet",
+          "support": 1
+        },
+        {
+          "artist": "Lionel Richie",
+          "song": "Dancing on the Ceiling",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Michael Penn",
+      "song_raw": "No Myth",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.7,
+      "t": 4357.381318,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Warrant",
+      "song_raw": "Sometimes She Cries",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 2493.656941,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Michael Penn",
+      "song_raw": "No Myth",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.72,
+      "t": 1263.370501,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Whitesnake",
+      "song_raw": "The Deeper the Love",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.75,
+      "t": 1253.755759,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "D Mob",
+      "song_raw": "C'mon Get My Love",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 1247.746545,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Janie's Got A Gun",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.682,
+      "t": 3100.0,
+      "alternatives": [
+        {
+          "artist": "The Rolling Stones",
+          "song": "Almost Hear You Sigh",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Eric Clapton",
+      "song_raw": "Bad Love",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.72,
+      "t": 1234.960272,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

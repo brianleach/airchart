@@ -1,0 +1,46 @@
+{
+  "source_id": "yt:l4WZ1G1Knwg",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=l4WZ1G1Knwg",
+  "region": "US",
+  "air_date": "1988-10-09",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [
+    "1987"
+  ],
+  "vj": "Adam Curry",
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Bangles",
+      "song_raw": "Walk Like An Egyptian",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 6244.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "R.E.M.",
+      "song_raw": "The One I Love",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 2016.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Def Leppard",
+      "song_raw": "Pour Some Sugar On Me",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "t": 2016.0,
+      "alternatives": []
+    }
+  ],
+  "notes": [
+    "conflicting date evidence: 1987"
+  ]
+}

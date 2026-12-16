@@ -1,0 +1,123 @@
+{
+  "source_id": "ia:chris-farley-david-spade-top-20-countdown",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/chris-farley-david-spade-top-20-countdown",
+  "region": "US",
+  "air_date": null,
+  "date_confidence": "unknown",
+  "date_conflicts": [],
+  "vj": "Chris Farley & David Spade",
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "Strong Enough",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 5473.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Live",
+      "song_raw": "Lightning Crashes",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4932.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "Thank You",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4932.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Soul For Real",
+      "song_raw": "Candy Rain",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 3977.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Green Day",
+      "song_raw": "When I Come Around",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 3223.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Oasis",
+      "song_raw": "Live Forever",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 2186.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Madonna",
+      "song_raw": "Bedtime Story",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1882.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Dionne Farris",
+      "song_raw": "I Know",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1703.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Bush",
+      "song_raw": "Everything Zen",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.85,
+      "t": 1219.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Bruce Springsteen",
+      "song_raw": "Murder Incorporated",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 452.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Brownstone",
+      "song_raw": "If You Love Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 381.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Tom Petty",
+      "song_raw": "It's Good To Be King",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 34.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}
