@@ -1,0 +1,213 @@
+{
+  "source_id": "ia:1986.12.13_MTV_Top_20_Video_Count_Down_with_VJ_Mark_Goodman_December_1986",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/1986.12.13_MTV_Top_20_Video_Count_Down_with_VJ_Mark_Goodman_December_1986",
+  "region": "US",
+  "air_date": null,
+  "date_confidence": "unknown",
+  "date_conflicts": [],
+  "vj": "Mark Goodman",
+  "source_timestamp_start": 6.0,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "WHITNEY HOUSTON",
+      "song_raw": "Saving All My Love For You",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 2636.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "The Cars",
+      "song_raw": "Tonight She Comes",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4629.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "JOHN COUGAR MELLENCAMP",
+      "song_raw": "Small Town",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4629.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "ZZ TOP",
+      "song_raw": "Sleeping Bag",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4626.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "MR. MISTER",
+      "song_raw": "Broken Wings",
+      "extraction_method": "hybrid",
+      "confidence": 0.753,
+      "t": 4614.0,
+      "alternatives": [
+        {
+          "artist": "Madonna",
+          "song": "Dress You Up",
+          "support": 2
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "artist_raw": "BAND-AID",
+      "song_raw": "Do They Know It's Christmas?",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.79,
+      "t": 2600.0,
+      "alternatives": [
+        {
+          "artist": "PETE TOWNSHEND",
+          "song": "Face The Face",
+          "support": 3
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "artist_raw": "PHIL COLLINS & MARILYN MARTIN",
+      "song_raw": "Separate-Lives",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4612.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "LIONEL RICHIE",
+      "song_raw": "Say You Say Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4607.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Eddie Murphy",
+      "song_raw": "Party All The Time",
+      "extraction_method": "hybrid",
+      "confidence": 0.886,
+      "t": 4602.0,
+      "alternatives": [
+        {
+          "artist": "Arcadia",
+          "song": "Election Day",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Mike & the Mechanics",
+      "song_raw": "Silent Running",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 4596.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "ARCADIA",
+      "song_raw": "Election Day",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 493.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "PAT BENATAR",
+      "song_raw": "Sex As A Weapon",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 442.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Heart",
+      "song_raw": "Never",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.9,
+      "t": 808.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Asia",
+      "song_raw": "Go",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 806.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Wang Chung",
+      "song_raw": "To Live & Die In L.A.",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 799.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Survivor",
+      "song_raw": "Burning Heart",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 798.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Scritti Politti",
+      "song_raw": "Perfect Way",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 793.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Starship",
+      "song_raw": "We Built This City",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 790.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "The Alarm",
+      "song_raw": "Strength",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 786.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Dionne & Friends",
+      "song_raw": "That's What Friends Are For",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 781.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

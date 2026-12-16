@@ -1099,6 +1099,66 @@
     "notes": "partial broadcast, missing ranks 10"
   },
   {
+    "broadcast_id": "67a144e011376ee9",
+    "region": "EU",
+    "air_date": "1991",
+    "date_confidence": "inferred_from_title",
+    "vj": "Ray Cokes",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/mtv-1991",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/mtv-1991",
+        "source_timestamp_start": null,
+        "source_id": "ia:mtv-1991"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "New Kids on the Block",
+        "song_raw": "Games",
+        "artist_normalized": "New Kids on the Block",
+        "song_normalized": "Games",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-1991?start=1552",
+        "source_timestamp": "00:25:52"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Vanilla Ice",
+        "song_raw": "Play That Funky Music",
+        "artist_normalized": "Vanilla Ice",
+        "song_normalized": "Play That Funky Music",
+        "musicbrainz_id": "5d710111-e14a-4432-8bd7-652cf014a6ed",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/mtv-1991?start=960",
+        "source_timestamp": "00:16:00"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Candyman",
+        "song_raw": "Knockin' Boots",
+        "artist_normalized": "Candyman",
+        "song_normalized": "Knockin' Boots",
+        "musicbrainz_id": "430892b6-f0b8-4e35-9758-2a9b30a30cd1",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.95,
+        "source_url": "https://archive.org/details/mtv-1991?start=748",
+        "source_timestamp": "00:12:28"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 3, 5, 6, 7, 8, 9, 10"
+  },
+  {
     "broadcast_id": "74eae896e084ca67",
     "region": "EU",
     "air_date": "1991",
@@ -1165,6 +1225,92 @@
       }
     ],
     "notes": "partial broadcast, missing ranks 1, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "b69ace1f5062d8cc",
+    "region": "US",
+    "air_date": "1991",
+    "date_confidence": "inferred_from_title",
+    "vj": "Andrew Datto",
+    "source_type": "internet_archive",
+    "source_url": "https://archive.org/details/1991-dial-mtv",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "internet_archive",
+        "source_url": "https://archive.org/details/1991-dial-mtv",
+        "source_timestamp_start": null,
+        "source_id": "ia:1991-dial-mtv"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 4,
+        "artist_raw": "Warrant",
+        "song_raw": "Uncle Tom's Cabin",
+        "artist_normalized": "Warrant",
+        "song_normalized": "Uncle Tom’s Cabin",
+        "musicbrainz_id": "f45214bd-5c57-4dbd-91ce-355ca0c37724",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.93,
+        "source_url": "https://archive.org/details/1991-dial-mtv?start=3093",
+        "source_timestamp": "00:51:33"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Drivin' N' Cryin'",
+        "song_raw": "Fly Me Courageous",
+        "artist_normalized": "Drivin’ N’ Cryin’",
+        "song_normalized": "Fly Me Courageous",
+        "musicbrainz_id": "ef834da0-f8e6-44e0-b30b-4f4d8a916301",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/1991-dial-mtv?start=1940",
+        "source_timestamp": "00:32:20"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Gerardo",
+        "song_raw": "Rico Suave",
+        "artist_normalized": "Gerardo",
+        "song_normalized": "Rico Suave",
+        "musicbrainz_id": "49909a50-a712-4f1c-8761-08866400bd93",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.9,
+        "source_url": "https://archive.org/details/1991-dial-mtv?start=1512",
+        "source_timestamp": "00:25:12"
+      },
+      {
+        "rank": 11,
+        "artist_raw": "Cinderella",
+        "song_raw": "Heartbreak Station",
+        "artist_normalized": "Cinderella",
+        "song_normalized": "Heartbreak Station",
+        "musicbrainz_id": "37544945-9169-4b04-aa7a-4c5d79cd475c",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/1991-dial-mtv?start=404",
+        "source_timestamp": "00:06:44"
+      },
+      {
+        "rank": 12,
+        "artist_raw": "Great White",
+        "song_raw": "Call It Rock N' Roll",
+        "artist_normalized": "Great White",
+        "song_normalized": "Call It Rock ’n’ Roll",
+        "musicbrainz_id": "08973027-49be-417a-9646-29eb1f94da3c",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://archive.org/details/1991-dial-mtv?start=160",
+        "source_timestamp": "00:02:40"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 3, 5, 6, 9, 10"
   },
   {
     "broadcast_id": "c9ea0213571f023b",

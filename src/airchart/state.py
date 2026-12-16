@@ -24,7 +24,7 @@ class State:
         self.cache_dir = cache_dir or config.CACHE
         db_path = db_path or config.DATA / "state.sqlite"
         db_path.parent.mkdir(parents=True, exist_ok=True)
-        self.db = sqlite3.connect(db_path)
+        self.db = sqlite3.connect(db_path, timeout=30)
         self.db.execute(
             """CREATE TABLE IF NOT EXISTS artifacts (
                 stage TEXT NOT NULL, key TEXT NOT NULL, status TEXT NOT NULL,

@@ -1,5 +1,14 @@
 [
   {
+    "reason": "conflicting_dates",
+    "broadcast_id": "0528d9b9673ae926",
+    "source_url": "https://archive.org/details/20250803_20250803_1559",
+    "chosen": "1985-11-23",
+    "other": [
+      "1986"
+    ]
+  },
+  {
     "reason": "rank_conflict",
     "broadcast_id": "d301fd7a2cc571c8",
     "rank": 1,
@@ -40,6 +49,248 @@
     "other": [
       "1995"
     ]
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 4,
+      "artist_raw": "Huey Lewis",
+      "song_raw": "Hip to Be Square",
+      "artist_normalized": "Huey Lewis and the News",
+      "song_normalized": "Hip to Be Square",
+      "musicbrainz_id": "8e63cee9-5cca-4e45-979b-e8dbb7e179d5",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.7,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=2580",
+      "source_timestamp": "00:43:00"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 10,
+      "artist_raw": "David Lee Roth",
+      "song_raw": "That's Life",
+      "artist_normalized": "David Lee Roth",
+      "song_normalized": "That's Life",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "hybrid",
+      "confidence": 0.743,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=2408",
+      "source_timestamp": "00:40:08"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 12,
+      "artist_raw": "David Lee Roth",
+      "song_raw": "That's Life",
+      "artist_normalized": "David Lee Roth",
+      "song_normalized": "That's Life",
+      "musicbrainz_id": "72e03feb-3326-452a-892a-4653c314f6d5",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.662,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=1255",
+      "source_timestamp": "00:20:55"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 13,
+      "artist_raw": "Wang Chung",
+      "song_raw": "Everybody Have Fun Tonight",
+      "artist_normalized": "Wang Chung",
+      "song_normalized": "Everybody Have Fun Tonight",
+      "musicbrainz_id": "59219afb-695c-4b04-8f6c-59949b896a71",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.483,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=2580",
+      "source_timestamp": "00:43:00"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 15,
+      "artist_raw": "ERIC CLAPTON",
+      "song_raw": "It's In The Way That You Use It",
+      "artist_normalized": "Eric Clapton",
+      "song_normalized": "It’s in the Way That You Use It",
+      "musicbrainz_id": "c5f29588-5d11-490c-8238-6b50591e265c",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.562,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=2580",
+      "source_timestamp": "00:43:00"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 17,
+      "artist_raw": "Robbie Nevil",
+      "song_raw": "C'est La Vie",
+      "artist_normalized": "Robbie Nevil",
+      "song_normalized": "C’est la Vie",
+      "musicbrainz_id": "87ddb7c8-4aff-4090-b455-f7842a2d98f9",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.566,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=738",
+      "source_timestamp": "00:12:18"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "Steve Miller",
+      "song_raw": "I Want To Make The World Turn Around",
+      "artist_normalized": "Steve Miller Band",
+      "song_normalized": "I Want to Make the World Turn Around",
+      "musicbrainz_id": "978f67b9-1fa2-4d6a-b9e5-8a0dab9372b8",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.636,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=1973",
+      "source_timestamp": "00:32:53"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "1384cfa286734f4f",
+    "entry": {
+      "rank": 20,
+      "artist_raw": "Glass Tiger",
+      "song_raw": "Someday",
+      "artist_normalized": "Glass Tiger",
+      "song_normalized": "Someday",
+      "musicbrainz_id": "1bebd947-65f3-478c-aa04-e7412dddebcd",
+      "match_score": 100.0,
+      "extraction_method": "hybrid",
+      "confidence": 0.749,
+      "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=1713",
+      "source_timestamp": "00:28:33"
+    }
+  },
+  {
+    "reason": "duplicate_song",
+    "broadcast_id": "1384cfa286734f4f",
+    "ranks": [
+      10,
+      12
+    ],
+    "candidates": [
+      {
+        "rank": 10,
+        "artist_raw": "David Lee Roth",
+        "song_raw": "That's Life",
+        "artist_normalized": "David Lee Roth",
+        "song_normalized": "That's Life",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "hybrid",
+        "confidence": 0.743,
+        "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=2408",
+        "source_timestamp": "00:40:08"
+      },
+      {
+        "rank": 12,
+        "artist_raw": "David Lee Roth",
+        "song_raw": "That's Life",
+        "artist_normalized": "David Lee Roth",
+        "song_normalized": "That's Life",
+        "musicbrainz_id": "72e03feb-3326-452a-892a-4653c314f6d5",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.662,
+        "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=1255",
+        "source_timestamp": "00:20:55"
+      }
+    ]
+  },
+  {
+    "reason": "duplicate_song",
+    "broadcast_id": "1384cfa286734f4f",
+    "ranks": [
+      15,
+      18
+    ],
+    "candidates": [
+      {
+        "rank": 15,
+        "artist_raw": "ERIC CLAPTON",
+        "song_raw": "It's In The Way That You Use It",
+        "artist_normalized": "Eric Clapton",
+        "song_normalized": "It’s in the Way That You Use It",
+        "musicbrainz_id": "c5f29588-5d11-490c-8238-6b50591e265c",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.562,
+        "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=2580",
+        "source_timestamp": "00:43:00"
+      },
+      {
+        "rank": 18,
+        "artist_raw": "Eric Clapton",
+        "song_raw": "It's In The Way That You Use It",
+        "artist_normalized": "Eric Clapton",
+        "song_normalized": "It’s in the Way That You Use It",
+        "musicbrainz_id": "c5f29588-5d11-490c-8238-6b50591e265c",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 0.814,
+        "source_url": "https://archive.org/details/1986.12.19_MTV_50_Minutes_of_Top_20_Countdown_Syndicated_with_VJ_Mark_Goodman_De?start=315",
+        "source_timestamp": "00:05:15"
+      }
+    ]
+  },
+  {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "0528d9b9673ae926",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "Robert Tepper",
+      "song_raw": "No Easy Way Out",
+      "artist_normalized": "Robert Tepper",
+      "song_normalized": "No Easy Way Out",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "source_url": "https://archive.org/details/20250803_20250803_1559?start=13149",
+      "source_timestamp": "03:39:09"
+    }
+  },
+  {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "0528d9b9673ae926",
+    "entry": {
+      "rank": 20,
+      "artist_raw": "Sly Fox",
+      "song_raw": "Let's Go All The Way",
+      "artist_normalized": "Sly Fox",
+      "song_normalized": "Let's Go All The Way",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "source_url": "https://archive.org/details/20250803_20250803_1559?start=13070",
+      "source_timestamp": "03:37:50"
+    }
   },
   {
     "reason": "low_confidence",
@@ -2696,9 +2947,9 @@
       "artist_raw": "All-4-One",
       "song_raw": "I Love You (Club Mix)",
       "artist_normalized": "All-4-One",
-      "song_normalized": "I Love You (Club Mix)",
-      "musicbrainz_id": null,
-      "match_score": null,
+      "song_normalized": "I Can Love You Like That (R&B mix)",
+      "musicbrainz_id": "f6f2c932-575a-4c37-b6c3-5a55ed5c3e19",
+      "match_score": 80.9,
       "extraction_method": "audio_transcript",
       "confidence": 0.35,
       "source_url": "https://www.youtube.com/watch?v=ydmIl6IiE34&t=1118s",

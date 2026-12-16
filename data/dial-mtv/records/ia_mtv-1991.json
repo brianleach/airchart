@@ -1,0 +1,42 @@
+{
+  "source_id": "ia:mtv-1991",
+  "source_type": "internet_archive",
+  "source_url": "https://archive.org/details/mtv-1991",
+  "region": "EU",
+  "air_date": "1991",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Ray Cokes",
+  "source_timestamp_start": null,
+  "segment_kind": "full_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "New Kids on the Block",
+      "song_raw": "Games",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 1552.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Vanilla Ice",
+      "song_raw": "Play That Funky Music",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 960.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Candyman",
+      "song_raw": "Knockin' Boots",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 748.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

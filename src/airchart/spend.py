@@ -18,7 +18,7 @@ def db_path() -> Path:
 def connect() -> sqlite3.Connection:
     path = db_path()
     path.parent.mkdir(parents=True, exist_ok=True)
-    db = sqlite3.connect(path)
+    db = sqlite3.connect(path, timeout=30)
     db.execute("""CREATE TABLE IF NOT EXISTS calls (
         at TEXT NOT NULL, provider TEXT NOT NULL, requested TEXT NOT NULL, served TEXT,
         purpose TEXT NOT NULL, prompt_tokens INTEGER NOT NULL, completion_tokens INTEGER NOT NULL)""")
