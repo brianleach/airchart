@@ -293,6 +293,35 @@ The 1987-04-24 "vidcheck" clip produced one entry. The vision model read two chy
 "Endless Night" and Sammy Hagar "Winner Takes It All", but neither carries a rank and the VJ named none, so by design
 neither became an entry.
 
+## 15. Third Dial MTV batch: the rest of the YouTube queue
+
+Eleven clips under a 1,550,000 token cap. It spent 424,106 tokens: 12 announcement calls and 47 frame batches.
+The archive went from 9 broadcasts and 61 entries to 20 and 98.
+
+| Clip | Date | Region | Entries |
+|---|---|---|---|
+| `yt:XLf0uOfcDGw` | 1989-06-26 | US | 10 |
+| `yt:rGMPKRa9Je0` | 1990-05 | US | 9 |
+| `yt:7C2CJSvPCG0` | 1991 | US | 1 |
+| `yt:FHmear8AlgA` | 1991 | EU | 1 |
+| `yt:uIviUblVi0Q` | 1991 | EU | 0 |
+| `yt:SVMiw6R0n-M` | 1993 | EU | 4 |
+| `yt:xXcDAmzyrqs` | 1993 | EU | 2 |
+| `yt:ys5smXKV4b0` | 1993 | EU | 2 |
+| `yt:DusDrKSP89E` | undated | US | 4 |
+| `yt:aYB1k2CFh7s` | undated | US | 1 |
+| `yt:pG14OCQlSJI` | 1994 | EU | 3 |
+
+The two long US broadcasts are complete charts with no unconfirmed entries. The short MTV Europe fragments
+and the undated clips mostly yield partial charts. Two things to look at later:
+
+- `yt:uIviUblVi0Q` is a broadcast with zero entries. It is a mixed VHS reel where triage found a countdown window
+  but neither voice nor titles produced a rank.
+- `yt:pG14OCQlSJI`, "Dial MTV May 1994", was the clip triage itself flagged as outside the documented run. It came
+  out as 1994 EU with 3 entries, which fits MTV Europe carrying the name past 1993.
+
+Whisper ran on `large-v3-turbo` with 16 threads for this batch. It kept up with the 11 clips in under 15 minutes of
+transcription, against roughly 45 minutes per 26 minutes of audio for the default `large-v3` with 4 threads.
 ## 16. YouTube's bot check on the Top 20 triage
 
 Triage of 121 Top 20 candidates classified 75 and failed 46: 45 YouTube uploads returned "Sign in to confirm you're

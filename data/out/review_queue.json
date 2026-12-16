@@ -157,6 +157,91 @@
     }
   },
   {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "7ec0f95d76f67df5",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Poison",
+      "song_raw": "Life Goes On",
+      "artist_normalized": "Poison",
+      "song_normalized": "Life Goes On",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.96,
+      "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=352s",
+      "source_timestamp": "00:05:52"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "7ec0f95d76f67df5",
+    "entry": {
+      "rank": 2,
+      "artist_raw": "Trixter",
+      "song_raw": "Surrender",
+      "artist_normalized": "Trixter",
+      "song_normalized": "Surrender",
+      "musicbrainz_id": "0d487e84-c267-4cc1-81e1-59661cf82d38",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=24s",
+      "source_timestamp": "00:00:24"
+    }
+  },
+  {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "7ec0f95d76f67df5",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "Petе Loran",
+      "song_raw": "Where's the Party?",
+      "artist_normalized": "Petе Loran",
+      "song_normalized": "Where's the Party?",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=20s",
+      "source_timestamp": "00:00:20"
+    }
+  },
+  {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "7ec0f95d76f67df5",
+    "entry": {
+      "rank": 6,
+      "artist_raw": "Petе Loran",
+      "song_raw": "Whеrе's thе Paarty? (AKA Wnere's de Parly)",
+      "artist_normalized": "Petе Loran",
+      "song_normalized": "Whеrе's thе Paarty? (AKA Wnere's de Parly)",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.8,
+      "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=20s",
+      "source_timestamp": "00:00:20"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "74eae896e084ca67",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "Prince",
+      "song_raw": "Cream",
+      "artist_normalized": "Prince",
+      "song_normalized": "Cream",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.72,
+      "source_url": "https://www.youtube.com/watch?v=FHmear8AlgA&t=72s",
+      "source_timestamp": "00:01:12"
+    }
+  },
+  {
     "reason": "low_confidence",
     "broadcast_id": "e8678ddd8ab34388",
     "entry": {
@@ -187,6 +272,40 @@
       "extraction_method": "audio_transcript",
       "confidence": 0.5,
       "source_url": "https://www.youtube.com/watch?v=KbnnKL2_vZo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "92d5442c4f56fe28",
+    "entry": {
+      "rank": 12,
+      "artist_raw": "Dangerous Toys",
+      "song_raw": "Teasin' and Pleasin'",
+      "artist_normalized": "Dangerous Toys",
+      "song_normalized": "Teasin' and Pleasin",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.93,
+      "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=945s",
+      "source_timestamp": "00:15:45"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0438c1262d99c628",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "KISS",
+      "song_raw": "Turn On The Night",
+      "artist_normalized": "KISS",
+      "song_normalized": "Turn On the Night",
+      "musicbrainz_id": "e43ff30c-7c7c-4af1-aaa0-c99b26fd80c6",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=aYB1k2CFh7s",
       "source_timestamp": null
     }
   },
@@ -277,6 +396,23 @@
   },
   {
     "reason": "low_confidence",
+    "broadcast_id": "8c232feddbe077f5",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Take That",
+      "song_raw": "unidentified Take That video",
+      "artist_normalized": "Take That",
+      "song_normalized": "unidentified Take That video",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=pG14OCQlSJI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
     "broadcast_id": "f38aa78b9207fa76",
     "entry": {
       "rank": 8,
@@ -324,6 +460,23 @@
       "confidence": 0.5,
       "source_url": "https://www.youtube.com/watch?v=vtCjBaWFt88",
       "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "a8bb9dcb3d8a84d2",
+    "entry": {
+      "rank": 3,
+      "artist_raw": "Take That",
+      "song_raw": "Why Can't I Wake Up With You",
+      "artist_normalized": "Take That",
+      "song_normalized": "Why Can’t I Wake Up With You",
+      "musicbrainz_id": "b48b7347-461e-460e-815c-3126fbf73fb3",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.7,
+      "source_url": "https://www.youtube.com/watch?v=xXcDAmzyrqs&t=5029s",
+      "source_timestamp": "01:23:49"
     }
   }
 ]

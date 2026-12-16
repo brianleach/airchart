@@ -1,0 +1,51 @@
+{
+  "source_id": "yt:SVMiw6R0n-M",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=SVMiw6R0n-M",
+  "region": "EU",
+  "air_date": "1993",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Rebecca De Ruvo",
+  "source_timestamp_start": null,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 2,
+      "artist_raw": "BON JOVI",
+      "song_raw": "IN THESE ARMS",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 154.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Take That",
+      "song_raw": "Why Can't I Wake Up With You",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "t": 129.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "GUNS N' ROSES",
+      "song_raw": "CIVIL WAR",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 51.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "2 Unlimited",
+      "song_raw": "Tribal Dance",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.85,
+      "t": 44.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,24 @@
+{
+  "source_id": "yt:FHmear8AlgA",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=FHmear8AlgA",
+  "region": "EU",
+  "air_date": "1991",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Rebecca De Ruvo",
+  "source_timestamp_start": 57.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 5,
+      "artist_raw": "Prince",
+      "song_raw": "Cream",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.72,
+      "t": 72.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

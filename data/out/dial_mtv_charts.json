@@ -94,6 +94,157 @@
     "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7"
   },
   {
+    "broadcast_id": "92d5442c4f56fe28",
+    "region": "US",
+    "air_date": "1989-06-26",
+    "date_confidence": "inferred_from_title",
+    "vj": "Adam Curry",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw",
+    "source_timestamp_start": "00:11:58",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw",
+        "source_timestamp_start": "00:11:58",
+        "source_id": "yt:XLf0uOfcDGw"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 3,
+        "artist_raw": "Warrant",
+        "song_raw": "Heaven",
+        "artist_normalized": "Warrant",
+        "song_normalized": "Heaven",
+        "musicbrainz_id": "9d9927ab-bfa2-41f4-aa74-1becca68218b",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.98,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1929s",
+        "source_timestamp": "00:32:09"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "Bon Jovi",
+        "song_raw": "Lay Your Hands On Me",
+        "artist_normalized": "Bon Jovi",
+        "song_normalized": "Lay Your Hands on Me",
+        "musicbrainz_id": "0efa8a29-9126-4bb0-825e-4a0ca0137085",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.98,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1659s",
+        "source_timestamp": "00:27:39"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Bang Tango",
+        "song_raw": "Someone Like You",
+        "artist_normalized": "Bang Tango",
+        "song_normalized": "Someone Like You",
+        "musicbrainz_id": "5b0de409-4f6e-4036-b311-35987a5cb7e1",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.96,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1648s",
+        "source_timestamp": "00:27:28"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "Badlands",
+        "song_raw": "Dreams in the Dark",
+        "artist_normalized": "Badlands",
+        "song_normalized": "Dreams in the Dark",
+        "musicbrainz_id": "571387e7-3d26-4a6e-80d2-ee3d3be5b67f",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.88,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1635s",
+        "source_timestamp": "00:27:15"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Great White",
+        "song_raw": "Once Bitten, Twice Shy",
+        "artist_normalized": "Great White",
+        "song_normalized": "Once Bitten Twice Shy",
+        "musicbrainz_id": "d59a2963-f53d-4d19-9baa-1230c9f894dc",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.84,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1423s",
+        "source_timestamp": "00:23:43"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "Martika",
+        "song_raw": "Toy Soldiers",
+        "artist_normalized": "Martika",
+        "song_normalized": "Toy Soldiers",
+        "musicbrainz_id": "79a2fc39-271c-4662-a9d3-905009675ac6",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.98,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1415s",
+        "source_timestamp": "00:23:35"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "White Lion",
+        "song_raw": "Little Fighter",
+        "artist_normalized": "White Lion",
+        "song_normalized": "Little Fighter",
+        "musicbrainz_id": "60feecd2-a222-48da-a88b-4ce571187f9a",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.97,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1170s",
+        "source_timestamp": "00:19:30"
+      },
+      {
+        "rank": 10,
+        "artist_raw": "Tora Tora",
+        "song_raw": "Walkin' Shoes",
+        "artist_normalized": "Tora Tora",
+        "song_normalized": "Walkin’ Shoes",
+        "musicbrainz_id": "90509cd2-e865-48a8-8d50-cafc2c419c71",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1160s",
+        "source_timestamp": "00:19:20"
+      },
+      {
+        "rank": 11,
+        "artist_raw": "Debbie Gibson",
+        "song_raw": "No More Rhyme",
+        "artist_normalized": "Debbie Gibson",
+        "song_normalized": "No More Rhyme",
+        "musicbrainz_id": "0c7430fb-c086-455a-8f7a-aef54daf5a17",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.96,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=1150s",
+        "source_timestamp": "00:19:10"
+      },
+      {
+        "rank": 12,
+        "artist_raw": "Dangerous Toys",
+        "song_raw": "Teasin' and Pleasin'",
+        "artist_normalized": "Dangerous Toys",
+        "song_normalized": "Teasin' and Pleasin",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.93,
+        "source_url": "https://www.youtube.com/watch?v=XLf0uOfcDGw&t=945s",
+        "source_timestamp": "00:15:45"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2"
+  },
+  {
     "broadcast_id": "d1b4b13bd7182e55",
     "region": "US",
     "air_date": "1989-08-30",
@@ -560,6 +711,144 @@
     "notes": "partial broadcast, missing ranks 10"
   },
   {
+    "broadcast_id": "b899ebcc0f396d37",
+    "region": "US",
+    "air_date": "1990-05",
+    "date_confidence": "inferred_from_title",
+    "vj": "Andy Ingkavet",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0",
+    "source_timestamp_start": "00:00:55",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0",
+        "source_timestamp_start": "00:00:55",
+        "source_id": "yt:rGMPKRa9Je0"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Motley Crue",
+        "song_raw": "Without You",
+        "artist_normalized": "Mötley Crüe",
+        "song_normalized": "Without You",
+        "musicbrainz_id": "dd0a5e9f-2c96-444c-b095-7a467898ccf1",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.95,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=81s",
+        "source_timestamp": "00:01:21"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "SLAUGHTER",
+        "song_raw": "UP ALL NIGHT",
+        "artist_normalized": "Slaughter",
+        "song_normalized": "Up All Night",
+        "musicbrainz_id": "8b46eeec-ef6d-4048-bb77-1e6b08f94396",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.9,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Faster Pussycat",
+        "song_raw": "House of Pain",
+        "artist_normalized": "Faster Pussycat",
+        "song_normalized": "House of Pain",
+        "musicbrainz_id": "6004feec-2be7-4ee0-8545-731663f26fd4",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.93,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "KISS",
+        "song_raw": "FOREVER",
+        "artist_normalized": "KISS",
+        "song_normalized": "Forever",
+        "musicbrainz_id": "1038e604-4d5d-4761-b16f-5247d1a3e5a1",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.9,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Tommy Page",
+        "song_raw": "I'll Be Your Everything",
+        "artist_normalized": "Tommy Page",
+        "song_normalized": "I’ll Be Your Everything",
+        "musicbrainz_id": "1a67fb0c-9ed1-4907-9d19-e984761a04b1",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.92,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "JANET JACKSON",
+        "song_raw": "ALRIGHT",
+        "artist_normalized": "Janet Jackson",
+        "song_normalized": "Alright",
+        "musicbrainz_id": "75a35a7e-762c-42a0-9d0d-c73970c7b795",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.9,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      },
+      {
+        "rank": 7,
+        "artist_raw": "Aerosmith",
+        "song_raw": "What It Takes",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "What It Takes",
+        "musicbrainz_id": "2b86dbad-840e-4407-9687-a9a719b57287",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.93,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      },
+      {
+        "rank": 8,
+        "artist_raw": "MADONNA",
+        "song_raw": "VOGUE",
+        "artist_normalized": "Madonna",
+        "song_normalized": "Vogue",
+        "musicbrainz_id": "1111fd1f-7868-40a5-9dec-15dcd9b175a3",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.9,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      },
+      {
+        "rank": 9,
+        "artist_raw": "Danger Danger",
+        "song_raw": "Bang Bang",
+        "artist_normalized": "Danger Danger",
+        "song_normalized": "Bang Bang",
+        "musicbrainz_id": "403afdc7-98bc-4bcf-be56-50c4663c94d1",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.93,
+        "source_url": "https://www.youtube.com/watch?v=rGMPKRa9Je0&t=66s",
+        "source_timestamp": "00:01:06"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 10"
+  },
+  {
     "broadcast_id": "465454616aef2a92",
     "region": "US",
     "air_date": "1990-06-01",
@@ -810,6 +1099,94 @@
     "notes": "partial broadcast, missing ranks 10"
   },
   {
+    "broadcast_id": "27997e766d38cc90",
+    "region": "EU",
+    "air_date": "1991",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=uIviUblVi0Q",
+    "source_timestamp_start": "00:03:39",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=uIviUblVi0Q",
+        "source_timestamp_start": "00:03:39",
+        "source_id": "yt:uIviUblVi0Q"
+      }
+    ],
+    "entries": [],
+    "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "74eae896e084ca67",
+    "region": "EU",
+    "air_date": "1991",
+    "date_confidence": "inferred_from_title",
+    "vj": "Rebecca De Ruvo",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=FHmear8AlgA",
+    "source_timestamp_start": "00:00:57",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=FHmear8AlgA",
+        "source_timestamp_start": "00:00:57",
+        "source_id": "yt:FHmear8AlgA"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 5,
+        "artist_raw": "Prince",
+        "song_raw": "Cream",
+        "artist_normalized": "Prince",
+        "song_normalized": "Cream",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.72,
+        "source_url": "https://www.youtube.com/watch?v=FHmear8AlgA&t=72s",
+        "source_timestamp": "00:01:12"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 3, 4, 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "7225e93a737de5e0",
+    "region": "US",
+    "air_date": "1991",
+    "date_confidence": "inferred_from_title",
+    "vj": "Adam Curry",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=7C2CJSvPCG0",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=7C2CJSvPCG0",
+        "source_timestamp_start": null,
+        "source_id": "yt:7C2CJSvPCG0"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 2,
+        "artist_raw": "Nelson",
+        "song_raw": "Only Time Will Tell",
+        "artist_normalized": "Nelson",
+        "song_normalized": "Tracy’s Song / Only Time Will Tell",
+        "musicbrainz_id": "d978b9ce-dae2-4787-a31a-d34efed0219b",
+        "match_score": 87.3,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.97,
+        "source_url": "https://www.youtube.com/watch?v=7C2CJSvPCG0&t=239s",
+        "source_timestamp": "00:03:59"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  {
     "broadcast_id": "c9ea0213571f023b",
     "region": "EU",
     "air_date": "1992-07-21",
@@ -923,6 +1300,173 @@
     "notes": "region inferred; partial broadcast, missing ranks 6, 7, 8, 9, 10; merged from 3 sources"
   },
   {
+    "broadcast_id": "005a9c38115d299d",
+    "region": "EU",
+    "air_date": "1993",
+    "date_confidence": "inferred_from_title",
+    "vj": "Rebecca De Ruvo",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=SVMiw6R0n-M",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=SVMiw6R0n-M",
+        "source_timestamp_start": null,
+        "source_id": "yt:SVMiw6R0n-M"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 2,
+        "artist_raw": "BON JOVI",
+        "song_raw": "IN THESE ARMS",
+        "artist_normalized": "Bon Jovi",
+        "song_normalized": "In These Arms",
+        "musicbrainz_id": "328fe0e4-7287-43bf-80c7-46170eae2a3a",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=SVMiw6R0n-M&t=154s",
+        "source_timestamp": "00:02:34"
+      },
+      {
+        "rank": 3,
+        "artist_raw": "Take That",
+        "song_raw": "Why Can't I Wake Up With You",
+        "artist_normalized": "Take That",
+        "song_normalized": "Why Can’t I Wake Up With You",
+        "musicbrainz_id": "b48b7347-461e-460e-815c-3126fbf73fb3",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.97,
+        "source_url": "https://www.youtube.com/watch?v=SVMiw6R0n-M&t=129s",
+        "source_timestamp": "00:02:09"
+      },
+      {
+        "rank": 4,
+        "artist_raw": "GUNS N' ROSES",
+        "song_raw": "CIVIL WAR",
+        "artist_normalized": "Guns N’ Roses",
+        "song_normalized": "Civil War",
+        "musicbrainz_id": "19b2b231-89a8-4e8d-a300-b1634c5ac87f",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=SVMiw6R0n-M&t=51s",
+        "source_timestamp": "00:00:51"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "2 Unlimited",
+        "song_raw": "Tribal Dance",
+        "artist_normalized": "2 Unlimited",
+        "song_normalized": "Tribal Dance",
+        "musicbrainz_id": "6271a919-9ddf-49b2-b7b0-054c28af91ce",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.85,
+        "source_url": "https://www.youtube.com/watch?v=SVMiw6R0n-M&t=44s",
+        "source_timestamp": "00:00:44"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "2240f3a258287cf6",
+    "region": "EU",
+    "air_date": "1993",
+    "date_confidence": "inferred_from_title",
+    "vj": "Rebecca de Ruvo (MTV Europe)",
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=ys5smXKV4b0",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=ys5smXKV4b0",
+        "source_timestamp_start": null,
+        "source_id": "yt:ys5smXKV4b0"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Bon Jovi",
+        "song_raw": "Bed of Roses",
+        "artist_normalized": "Bon Jovi",
+        "song_normalized": "Bed of Roses",
+        "musicbrainz_id": "cee0dbc3-dee8-469f-bf48-2340f21e5a2b",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.9,
+        "source_url": "https://www.youtube.com/watch?v=ys5smXKV4b0&t=33s",
+        "source_timestamp": "00:00:33"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Guns N' Roses",
+        "song_raw": "Dead Horse",
+        "artist_normalized": "Guns N’ Roses",
+        "song_normalized": "Dead Horse",
+        "musicbrainz_id": "51f73984-da17-48b2-b83d-ecd867b8325e",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.97,
+        "source_url": "https://www.youtube.com/watch?v=ys5smXKV4b0&t=0s",
+        "source_timestamp": "00:00:00"
+      }
+    ],
+    "notes": "region inferred; partial broadcast, missing ranks 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "a8bb9dcb3d8a84d2",
+    "region": "EU",
+    "air_date": "1993",
+    "date_confidence": "inferred_from_title",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=xXcDAmzyrqs",
+    "source_timestamp_start": "01:23:28",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=xXcDAmzyrqs",
+        "source_timestamp_start": "01:23:28",
+        "source_id": "yt:xXcDAmzyrqs"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 3,
+        "artist_raw": "Take That",
+        "song_raw": "Why Can't I Wake Up With You",
+        "artist_normalized": "Take That",
+        "song_normalized": "Why Can’t I Wake Up With You",
+        "musicbrainz_id": "b48b7347-461e-460e-815c-3126fbf73fb3",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.7,
+        "source_url": "https://www.youtube.com/watch?v=xXcDAmzyrqs&t=5029s",
+        "source_timestamp": "01:23:49"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "2 UNLIMITED",
+        "song_raw": "TRIBAL DANCE",
+        "artist_normalized": "2 Unlimited",
+        "song_normalized": "Tribal Dance",
+        "musicbrainz_id": "6271a919-9ddf-49b2-b7b0-054c28af91ce",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=xXcDAmzyrqs&t=5025s",
+        "source_timestamp": "01:23:45"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 1, 2, 4, 6, 7, 8, 9, 10"
+  },
+  {
     "broadcast_id": "e8678ddd8ab34388",
     "region": "EU",
     "air_date": "1993-04-29",
@@ -1007,5 +1551,172 @@
       }
     ],
     "notes": "conflicting date evidence: 1993-04-30; partial broadcast, missing ranks 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "8c232feddbe077f5",
+    "region": "EU",
+    "air_date": "1994",
+    "date_confidence": "exact",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=pG14OCQlSJI",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=pG14OCQlSJI",
+        "source_timestamp_start": null,
+        "source_id": "yt:pG14OCQlSJI"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Take That",
+        "song_raw": "unidentified Take That video",
+        "artist_normalized": "Take That",
+        "song_normalized": "unidentified Take That video",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=pG14OCQlSJI",
+        "source_timestamp": null
+      },
+      {
+        "rank": 4,
+        "artist_raw": "AEROSMITH",
+        "song_raw": "CRAZY",
+        "artist_normalized": "Aerosmith",
+        "song_normalized": "Crazy",
+        "musicbrainz_id": "48ade205-8866-49ab-aeee-1de90b25e688",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=pG14OCQlSJI&t=273s",
+        "source_timestamp": "00:04:33"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "2 Unlimited",
+        "song_raw": "The Real Thing",
+        "artist_normalized": "2 Unlimited",
+        "song_normalized": "The Real Thing",
+        "musicbrainz_id": "2ddd7a0e-fd36-4425-b4f5-e151387833ec",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=pG14OCQlSJI&t=38s",
+        "source_timestamp": "00:00:38"
+      }
+    ],
+    "notes": "region inferred; partial broadcast, missing ranks 2, 3, 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "0438c1262d99c628",
+    "region": "US",
+    "air_date": null,
+    "date_confidence": "unknown",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=aYB1k2CFh7s",
+    "source_timestamp_start": null,
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=aYB1k2CFh7s",
+        "source_timestamp_start": null,
+        "source_id": "yt:aYB1k2CFh7s"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "KISS",
+        "song_raw": "Turn On The Night",
+        "artist_normalized": "KISS",
+        "song_normalized": "Turn On the Night",
+        "musicbrainz_id": "e43ff30c-7c7c-4af1-aaa0-c99b26fd80c6",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=aYB1k2CFh7s",
+        "source_timestamp": null
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 2, 3, 4, 5, 6, 7, 8, 9, 10"
+  },
+  {
+    "broadcast_id": "7ec0f95d76f67df5",
+    "region": "US",
+    "air_date": null,
+    "date_confidence": "unknown",
+    "vj": null,
+    "source_type": "youtube",
+    "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E",
+    "source_timestamp_start": "00:00:24",
+    "sources": [
+      {
+        "source_type": "youtube",
+        "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E",
+        "source_timestamp_start": "00:00:24",
+        "source_id": "yt:DusDrKSP89E"
+      }
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "artist_raw": "Poison",
+        "song_raw": "Life Goes On",
+        "artist_normalized": "Poison",
+        "song_normalized": "Life Goes On",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.96,
+        "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=352s",
+        "source_timestamp": "00:05:52"
+      },
+      {
+        "rank": 2,
+        "artist_raw": "Trixter",
+        "song_raw": "Surrender",
+        "artist_normalized": "Trixter",
+        "song_normalized": "Surrender",
+        "musicbrainz_id": "0d487e84-c267-4cc1-81e1-59661cf82d38",
+        "match_score": 100.0,
+        "extraction_method": "audio_transcript",
+        "confidence": 0.5,
+        "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=24s",
+        "source_timestamp": "00:00:24"
+      },
+      {
+        "rank": 5,
+        "artist_raw": "Petе Loran",
+        "song_raw": "Where's the Party?",
+        "artist_normalized": "Petе Loran",
+        "song_normalized": "Where's the Party?",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=20s",
+        "source_timestamp": "00:00:20"
+      },
+      {
+        "rank": 6,
+        "artist_raw": "Petе Loran",
+        "song_raw": "Whеrе's thе Paarty? (AKA Wnere's de Parly)",
+        "artist_normalized": "Petе Loran",
+        "song_normalized": "Whеrе's thе Paarty? (AKA Wnere's de Parly)",
+        "musicbrainz_id": null,
+        "match_score": null,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.8,
+        "source_url": "https://www.youtube.com/watch?v=DusDrKSP89E&t=20s",
+        "source_timestamp": "00:00:20"
+      }
+    ],
+    "notes": "partial broadcast, missing ranks 3, 4, 7, 8, 9, 10"
   }
 ]
