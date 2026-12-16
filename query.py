@@ -4,7 +4,7 @@ import argparse
 import sqlite3
 from pathlib import Path
 
-DB = Path(__file__).parent / "data" / "out" / "dial_mtv.sqlite"
+DB = Path(__file__).parent / "data" / "dial-mtv" / "out" / "dial_mtv.sqlite"
 
 
 def main() -> None:

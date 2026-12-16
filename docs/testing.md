@@ -26,7 +26,7 @@ Covered:
 The ffmpeg dependent tests skip cleanly when ffmpeg is missing.
 
 `tests/conftest.py` points `config.DATA` at a temporary directory for every test, so no test can write to the real
-`data/spend.sqlite` or `data/state.sqlite`.
+`data/spend.sqlite` or a profile's `data/<profile>/state.sqlite`.
 
 ## Checking that a test actually guards something
 
@@ -48,7 +48,7 @@ mkdir -p /tmp/airchart-smoke && cd /tmp/airchart-smoke
 export AIRCHART_HOME=/tmp/airchart-smoke
 uv --project ~/code/airchart run airchart status     # exits silently, creates the state DB
 uv --project ~/code/airchart run airchart add "https://www.youtube.com/watch?v=..."
-uv --project ~/code/airchart run airchart export     # writes data/out with zero rows
+uv --project ~/code/airchart run airchart export     # writes data/dial-mtv/out with zero rows
 ```
 
 This exercises argument parsing, the state database and the whole export path without spending anything.

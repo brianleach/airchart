@@ -12,7 +12,7 @@ class BudgetExceeded(RuntimeError):
 
 
 def db_path() -> Path:
-    return config.DATA / "spend.sqlite"
+    return config.SPEND
 
 
 def connect() -> sqlite3.Connection:

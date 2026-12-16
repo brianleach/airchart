@@ -170,18 +170,24 @@ def write_sqlite(path: Path, broadcasts: list[dict]) -> None:
     db.close()
 
 
+def export_prefix() -> str:
+    """File-name stem for this show's export: dial-mtv becomes dial_mtv, so Dial MTV keeps its old names."""
+    return profile.active().slug.replace("-", "_")
+
+
 def export(state: State, out_dir: Path | None = None) -> dict:
     out_dir = out_dir or config.OUT
     out_dir.mkdir(parents=True, exist_ok=True)
+    prefix = export_prefix()
     broadcasts, review, validation = merge(load_records(), state)
-    (out_dir / "dial_mtv_charts.json").write_text(json.dumps(broadcasts, indent=2, ensure_ascii=False))
-    with open(out_dir / "dial_mtv_charts.csv", "w", newline="") as fh:
+    (out_dir / f"{prefix}_charts.json").write_text(json.dumps(broadcasts, indent=2, ensure_ascii=False))
+    with open(out_dir / f"{prefix}_charts.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=CSV_FIELDS, extrasaction="ignore")
         w.writeheader()
         for b in broadcasts:
             for e in b["entries"]:
                 w.writerow({**{k: b[k] for k in ("broadcast_id", "region", "air_date", "date_confidence", "vj", "notes")}, **e})
-    write_sqlite(out_dir / "dial_mtv.sqlite", broadcasts)
+    write_sqlite(out_dir / f"{prefix}.sqlite", broadcasts)
     (out_dir / "review_queue.json").write_text(json.dumps(review, indent=2, ensure_ascii=False))
     (out_dir / "validation.json").write_text(json.dumps(validation, indent=2, ensure_ascii=False))
     return {"broadcasts": len(broadcasts), "entries": sum(len(b["entries"]) for b in broadcasts),

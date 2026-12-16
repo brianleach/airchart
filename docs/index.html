@@ -31,6 +31,12 @@
         <p>Viewer-request countdowns from MTV's phone-in show, where the host read the chart between videos.</p>
         <p class="card-stats" id="dial-mtv-stats">Open the archive</p>
       </a>
+      <a class="card" href="top-20-video-countdown/">
+        <h3>MTV Top 20 Video Countdown</h3>
+        <p class="card-sub">MTV US 1984 to 1998, plus MTV Japan and Europe editions kept separate</p>
+        <p>The weekly twenty most requested videos, read from the host's countdown and the on-screen chart positions.</p>
+        <p class="card-stats" id="top20-stats">Open the archive</p>
+      </a>
     </div>
   </section>
 
@@ -75,12 +81,14 @@
 
 <script>
   // Show the size of each archive on its card, if the data file is reachable.
-  fetch("data/dial-mtv/dial_mtv_charts.json").then((r) => r.ok ? r.json() : null).then((d) => {
-    if (!d) return;
-    const entries = d.reduce((n, b) => n + b.entries.length, 0);
-    document.getElementById("dial-mtv-stats").textContent =
-      `${d.length} broadcasts, ${entries} chart entries`;
-  }).catch(() => {});
+  for (const [id, url] of [["dial-mtv-stats", "data/dial-mtv/dial_mtv_charts.json"],
+                            ["top20-stats", "data/top-20-video-countdown/top_20_video_countdown_charts.json"]]) {
+    fetch(url).then((r) => r.ok ? r.json() : null).then((d) => {
+      if (!d) return;
+      const entries = d.reduce((n, b) => n + b.entries.length, 0);
+      document.getElementById(id).textContent = `${d.length} broadcasts, ${entries} chart entries`;
+    }).catch(() => {});
+  }
 </script>
 </body>
 </html>

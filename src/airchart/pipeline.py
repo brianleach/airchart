@@ -12,7 +12,6 @@ from .state import State
 from .triage import triage_one
 
 log = logging.getLogger(__name__)
-RECORDS = config.DATA / "records"
 
 
 def media_dir(sid: str) -> Path:
@@ -132,6 +131,7 @@ def make_record(cand: dict, triage: dict, window: tuple[float, float] | None, ob
         "entries": fuse(obs),
         "notes": notes,
     }
-    RECORDS.mkdir(parents=True, exist_ok=True)
-    (RECORDS / f"{sid.replace(':', '_')}.json").write_text(json.dumps(record, indent=2, ensure_ascii=False))
+    records = config.DATA / "records"
+    records.mkdir(parents=True, exist_ok=True)
+    (records / f"{sid.replace(':', '_')}.json").write_text(json.dumps(record, indent=2, ensure_ascii=False))
     return record
