@@ -1,0 +1,111 @@
+{
+  "source_id": "yt:fRJ3gMQfla8",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=fRJ3gMQfla8",
+  "region": "US",
+  "air_date": "1987-01-10",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Carolynne Heldman",
+  "source_timestamp_start": 16.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 11,
+      "artist_raw": "Bon Jovi",
+      "song_raw": "Living on a Prayer",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 413.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Eric Clapton",
+      "song_raw": "It's In The Way That You Use It",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 364.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "Benjamin Orr (The Cars)",
+      "song_raw": "Stay the Night",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 358.0,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Glass Tiger",
+      "song_raw": "Someday",
+      "extraction_method": "hybrid",
+      "confidence": 0.933,
+      "t": 350.0,
+      "alternatives": [
+        {
+          "artist": "Glass Tiger",
+          "song": ">>CUT<<",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Huey Lewis and the News",
+      "song_raw": "Hip to Be Square",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 337.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Steve Miller Band",
+      "song_raw": "I Want to Make the World Turn Around",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 155.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Billy Idol",
+      "song_raw": "To Be A Lover",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 135.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Kansas",
+      "song_raw": "All I Wanted",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 130.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Peter Gabriel",
+      "song_raw": "Big Time",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 107.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Survivor",
+      "song_raw": "Is This Love?",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 86.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

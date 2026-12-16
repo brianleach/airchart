@@ -1,6 +1,1383 @@
 [
   {
     "reason": "low_confidence",
+    "broadcast_id": "c26f8fb4558ae934",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Ugly Kid Joe",
+      "song_raw": "Cats in the Cradle",
+      "artist_normalized": "Ugly Kid Joe",
+      "song_normalized": "Cats in the Cradle",
+      "musicbrainz_id": "230e7b08-29ce-437d-b2d1-0b9351853207",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=4RC6kFqXtp4&t=140s",
+      "source_timestamp": "00:02:20"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "c26f8fb4558ae934",
+    "entry": {
+      "rank": 8,
+      "artist_raw": "Sting",
+      "song_raw": "If I Ever Lose My Faith in You",
+      "artist_normalized": "Sting",
+      "song_normalized": "If I Ever Lose My Faith in You",
+      "musicbrainz_id": "b83b5ff7-8d06-468f-b82c-07c1243a135f",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=4RC6kFqXtp4&t=133s",
+      "source_timestamp": "00:02:13"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "c26f8fb4558ae934",
+    "entry": {
+      "rank": 18,
+      "artist_raw": "Vanessa Williams and Brian McKnight",
+      "song_raw": "Love Is",
+      "artist_normalized": "Vanessa Williams & Brian McKnight",
+      "song_normalized": "Love Is",
+      "musicbrainz_id": "dcdfb1fa-2a31-4df6-8252-eaf24307dd32",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.65,
+      "source_url": "https://www.youtube.com/watch?v=4RC6kFqXtp4&t=0s",
+      "source_timestamp": "00:00:00"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "c26f8fb4558ae934",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "Spin Doctors",
+      "song_raw": "Two Princes",
+      "artist_normalized": "Spin Doctors",
+      "song_normalized": "Two Princes",
+      "musicbrainz_id": "ca43ebd7-d46b-44c2-bb7f-50ba30a8cf7a",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=4RC6kFqXtp4&t=0s",
+      "source_timestamp": "00:00:00"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Puff Daddy",
+      "song_raw": "Can't Nobody Hold Me Down",
+      "artist_normalized": "Puff Daddy Featuring Mase",
+      "song_normalized": "Can't Nobody Hold Me Down",
+      "musicbrainz_id": "677acff4-4d33-495b-9be5-065cc5fca3ba",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.55,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI&t=81s",
+      "source_timestamp": "00:01:21"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 2,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Falling in Love (Is Hard on the Kness)",
+      "artist_normalized": "Aerosmith",
+      "song_normalized": "Falling in Love (Is Hard on the Knees)",
+      "musicbrainz_id": "bf93ce54-00c2-4de3-9171-7a70f5854c71",
+      "match_score": 98.6,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 4,
+      "artist_raw": "Babyface",
+      "song_raw": "Everytime I Close My Eyes",
+      "artist_normalized": "Babyface",
+      "song_normalized": "Everytime I Close My Eyes",
+      "musicbrainz_id": "2e456548-1d54-4f30-8e58-e89400d1b2c6",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "Monica",
+      "song_raw": "For You I Will [Space Jam Soundtrack]",
+      "artist_normalized": "Monica",
+      "song_normalized": "For You I Will (Instrumental)",
+      "musicbrainz_id": "b2c29c7a-a742-4af3-b8a7-eca5051e4166",
+      "match_score": 82.3,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 6,
+      "artist_raw": "Collective Soul",
+      "song_raw": "Precious Declaration",
+      "artist_normalized": "Collective Soul",
+      "song_normalized": "Precious Declaration",
+      "musicbrainz_id": "6ead1956-ceb0-43a1-8d85-20fded369087",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 7,
+      "artist_raw": "The Verve Pipe",
+      "song_raw": "The Freshmen",
+      "artist_normalized": "The Verve Pipe",
+      "song_normalized": "The Freshmen",
+      "musicbrainz_id": "9abca5c3-13dc-439e-af3a-0ef0f51cf907",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "U2",
+      "song_raw": "Staring at the Sun",
+      "artist_normalized": "U2",
+      "song_normalized": "Staring at the Sun",
+      "musicbrainz_id": "65887060-d75e-4130-8ae5-6053a32b1a0f",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 10,
+      "artist_raw": "Sublime",
+      "song_raw": "Santeria",
+      "artist_normalized": "Sublime",
+      "song_normalized": "Santeria",
+      "musicbrainz_id": "338c522b-b65b-482f-acec-a073dfe16f21",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 11,
+      "artist_raw": "The Notorious B.I.G.",
+      "song_raw": "Hypnotize (feat. Puff Daddy)",
+      "artist_normalized": "The Notorious B.I.G.",
+      "song_normalized": "Hypnotize (feat. Puff Daddy)",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 12,
+      "artist_raw": "The Offspring",
+      "song_raw": "Gone Away",
+      "artist_normalized": "The Offspring",
+      "song_normalized": "Gone Away",
+      "musicbrainz_id": "c15182d4-7992-4309-ac46-2e5eed8d42ed",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 13,
+      "artist_raw": "Jewel",
+      "song_raw": "You Were Meant for Me",
+      "artist_normalized": "Jewel",
+      "song_normalized": "You Were Meant for Me",
+      "musicbrainz_id": "ee5320a7-43dc-40dc-a1e9-0ebaf5581040",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 14,
+      "artist_raw": "Jamiroquai",
+      "song_raw": "Virtual Insanity",
+      "artist_normalized": "Jamiroquai",
+      "song_normalized": "Virtual Insanity",
+      "musicbrainz_id": "c93baaf3-b4ba-4464-bbb5-27dc1f3c45e3",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 15,
+      "artist_raw": "Beck",
+      "song_raw": "The New Pollution",
+      "artist_normalized": "Beck",
+      "song_normalized": "The New Pollution",
+      "musicbrainz_id": "aa9135c4-0499-4d75-9caf-4e2025caf388",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 16,
+      "artist_raw": "Hanson",
+      "song_raw": "MMMBop",
+      "artist_normalized": "Hanson",
+      "song_normalized": "MMMBop",
+      "musicbrainz_id": "c5327cd9-3f46-4439-bb9d-290a6ee8e494",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 17,
+      "artist_raw": "Squirrel Nut Zippers",
+      "song_raw": "Hell",
+      "artist_normalized": "Squirrel Nut Zippers",
+      "song_normalized": "Hell",
+      "musicbrainz_id": "d61f5090-b243-4910-a109-411fcb4a4a0b",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 18,
+      "artist_raw": "Fiona Apple",
+      "song_raw": "Sleep to Dream",
+      "artist_normalized": "Fiona Apple",
+      "song_normalized": "Sleep to Dream",
+      "musicbrainz_id": "9ae4e23c-12aa-4531-8d8d-3254a865b301",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "Everyday Is a Winding Road",
+      "artist_normalized": "Sheryl Crow",
+      "song_normalized": "Everyday Is a Winding Road",
+      "musicbrainz_id": "15ada349-6c3c-447a-8e63-e7b6e3030c97",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "148faf5208baa9f9",
+    "entry": {
+      "rank": 20,
+      "artist_raw": "Live",
+      "song_raw": "Freaks",
+      "artist_normalized": "Lïve",
+      "song_normalized": "Freaks",
+      "musicbrainz_id": "c7d64877-731d-4808-84bc-426087becb78",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=69IJBNn6fFI",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "The Fugees",
+      "song_raw": "Ready or Not",
+      "artist_normalized": "The Fugees",
+      "song_normalized": "Ready or Not",
+      "musicbrainz_id": "077c2fd3-500a-4ae1-bd0a-74d605a3afe9",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8&t=168s",
+      "source_timestamp": "00:02:48"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 2,
+      "artist_raw": "Metallica",
+      "song_raw": "Hero of the Day",
+      "artist_normalized": "Metallica",
+      "song_normalized": "Hero of the Day",
+      "musicbrainz_id": "c8361f8a-ece3-4ad0-a5a6-4bb6d06083b9",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 3,
+      "artist_raw": "Blackstreet feat. Dr. Dre & Queen Pen",
+      "song_raw": "No Diggity",
+      "artist_normalized": "Blackstreet feat. Dr. Dre & Queen Pen",
+      "song_normalized": "No Diggity",
+      "musicbrainz_id": "4e9ce9e6-93c3-4554-a3c2-4b42ff243b2d",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 4,
+      "artist_raw": "Keith Sweat feat. Kut Klose",
+      "song_raw": "Twisted",
+      "artist_normalized": "Keith Sweat Feat. Kut Klose",
+      "song_normalized": "Twisted",
+      "musicbrainz_id": "5ab38490-c1b6-4726-a35d-5b0aa17372d4",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "Rage Against the Machine",
+      "song_raw": "People of the Sun",
+      "artist_normalized": "Rage Against the Machine",
+      "song_normalized": "People of the Sun",
+      "musicbrainz_id": "4df1baca-6bcd-4340-9eef-0b913b4bc3cb",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 6,
+      "artist_raw": "Donna Lewis",
+      "song_raw": "I Love You Always Forever",
+      "artist_normalized": "Donna Lewis",
+      "song_normalized": "I Love You Always Forever",
+      "musicbrainz_id": "fa1f12b2-153e-4cee-8792-1e31eb3b4fbf",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 7,
+      "artist_raw": "Sublime",
+      "song_raw": "What I Got",
+      "artist_normalized": "Sublime",
+      "song_normalized": "What I Got",
+      "musicbrainz_id": "2723227e-76e7-4c09-a1ea-530f9823c038",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 8,
+      "artist_raw": "No Doubt",
+      "song_raw": "Don't Speak",
+      "artist_normalized": "No Doubt",
+      "song_normalized": "Don’t Speak",
+      "musicbrainz_id": "db7bbe8d-1849-4bcb-a4f1-ab6996567283",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "Bone Thugs-n-Harmony",
+      "song_raw": "Days of Our Livez (Set It Off Soundtrack)",
+      "artist_normalized": "Bone Thugs‐n‐Harmony",
+      "song_normalized": "Days of Our Livez (instrumental)",
+      "musicbrainz_id": "e69afeda-b3b8-445c-aa4e-137ecdd10fc7",
+      "match_score": 84.8,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 11,
+      "artist_raw": "311",
+      "song_raw": "Down",
+      "artist_normalized": "311",
+      "song_normalized": "Down",
+      "musicbrainz_id": "84c4fa63-7f56-4323-ad6f-83239c2ca064",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 12,
+      "artist_raw": "Sheryl Crow",
+      "song_raw": "If It Makes You Happy",
+      "artist_normalized": "Sheryl Crow",
+      "song_normalized": "If It Makes You Happy",
+      "musicbrainz_id": "142f5985-d04b-4721-af90-bdd81a25f8bf",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 13,
+      "artist_raw": "Counting Crows",
+      "song_raw": "Angels of the Silences",
+      "artist_normalized": "Counting Crows",
+      "song_normalized": "Angels of the Silences",
+      "musicbrainz_id": "a8ae9a00-cbca-48c0-812d-049c9533502a",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 14,
+      "artist_raw": "Ghost Town DJ's",
+      "song_raw": "My Boo",
+      "artist_normalized": "Ghost Town DJ’s",
+      "song_normalized": "My Boo",
+      "musicbrainz_id": "d6dd9d36-1d66-4f5f-b65f-456c33f0866d",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 15,
+      "artist_raw": "The Wallflowers",
+      "song_raw": "6th Avenue Heartache",
+      "artist_normalized": "The Wallflowers",
+      "song_normalized": "6th Avenue Heartache",
+      "musicbrainz_id": "70c0766a-0a68-4ee5-82d6-e8cbc707fda4",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 16,
+      "artist_raw": "Dr. Dre",
+      "song_raw": "Been There, Done That",
+      "artist_normalized": "Dr. Dre",
+      "song_normalized": "Been There Done That",
+      "musicbrainz_id": "c1a9b8d8-275e-4241-a325-a64c850966a4",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 17,
+      "artist_raw": "R.E.M.",
+      "song_raw": "Bittersweet Me",
+      "artist_normalized": "R.E.M.",
+      "song_normalized": "Bittersweet Me",
+      "musicbrainz_id": "27aa9c91-bbe5-4f2a-a25e-58473183df82",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 18,
+      "artist_raw": "Salt N' Pepa",
+      "song_raw": "Champagne (Bulletproof Soundtrack)",
+      "artist_normalized": "Salt N' Pepa",
+      "song_normalized": "Champagne (Bulletproof Soundtrack)",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "Hootie & the Blowfish",
+      "song_raw": "Sad Caper",
+      "artist_normalized": "Hootie & the Blowfish",
+      "song_normalized": "Sad Caper",
+      "musicbrainz_id": "53ea0a2c-a896-4581-abc2-3e97f04d1ecf",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "b68d798ebcf1c20d",
+    "entry": {
+      "rank": 20,
+      "artist_raw": "Madonna",
+      "song_raw": "You Must Love Me (Evita Soundtrack)",
+      "artist_normalized": "Madonna",
+      "song_normalized": "You Must Love Me (single version)",
+      "musicbrainz_id": "9496b991-c541-4914-994d-0d5702e64f98",
+      "match_score": 84.4,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=HHi2PlMacs8",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Nas",
+      "song_raw": "If I Ruled the World (Imagine That) (feat. Lauryn Hill)",
+      "artist_normalized": "Nas",
+      "song_normalized": "If I Ruled the World (Imagine That) (clean mix)",
+      "musicbrainz_id": "8d859840-8011-4d51-b369-db4b276a9ad6",
+      "match_score": 91.9,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 2,
+      "artist_raw": "311",
+      "song_raw": "Down",
+      "artist_normalized": "311",
+      "song_normalized": "Down",
+      "musicbrainz_id": "84c4fa63-7f56-4323-ad6f-83239c2ca064",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 3,
+      "artist_raw": "The Fugees",
+      "song_raw": "Ready or Not",
+      "artist_normalized": "The Fugees",
+      "song_normalized": "Ready or Not",
+      "musicbrainz_id": "077c2fd3-500a-4ae1-bd0a-74d605a3afe9",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 4,
+      "artist_raw": "Soundgarden",
+      "song_raw": "Burden in My Hand",
+      "artist_normalized": "Soundgarden",
+      "song_normalized": "Burden in My Hand",
+      "musicbrainz_id": "5acc38e3-376b-4fe4-b41d-d37cb5dfb8f4",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "LL Cool J feat. Total",
+      "song_raw": "Loungin'",
+      "artist_normalized": "LL Cool J feat. Total",
+      "song_normalized": "Loungin' (remix)",
+      "musicbrainz_id": "8c2f2e4b-a9f1-4703-bbfe-fac2a90fb593",
+      "match_score": 85.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 6,
+      "artist_raw": "Metallica",
+      "song_raw": "Hero of the Day",
+      "artist_normalized": "Metallica",
+      "song_normalized": "Hero of the Day",
+      "musicbrainz_id": "c8361f8a-ece3-4ad0-a5a6-4bb6d06083b9",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 7,
+      "artist_raw": "Beck",
+      "song_raw": "Where It's At",
+      "artist_normalized": "Beck",
+      "song_normalized": "Where It’s At",
+      "musicbrainz_id": "469402af-ea47-430f-9f85-69cd5c8deba1",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "Butthole Surfers",
+      "song_raw": "Pepper",
+      "artist_normalized": "Butthole Surfers",
+      "song_normalized": "Pepper",
+      "musicbrainz_id": "f860cc97-ae4e-47a1-9c93-d25a1d93c8f3",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 10,
+      "artist_raw": "Salt N' Pepa",
+      "song_raw": "Champagne (Bulletproof Soundtrack)",
+      "artist_normalized": "Salt N' Pepa",
+      "song_normalized": "Champagne (Bulletproof Soundtrack)",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.294,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo&t=63s",
+      "source_timestamp": "00:01:03"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 11,
+      "artist_raw": "Oasis",
+      "song_raw": "Don't Look Back in Anger",
+      "artist_normalized": "Oasis",
+      "song_normalized": "Don't Look Back in Anger",
+      "musicbrainz_id": "bfca0539-7ef0-4f03-a44c-d11233e415a7",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 12,
+      "artist_raw": "Eric Clapton",
+      "song_raw": "Change the World (Phenomenon Soundtrack)",
+      "artist_normalized": "Eric Clapton",
+      "song_normalized": "Change the World (Phenomenon Soundtrack)",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 13,
+      "artist_raw": "R.E.M.",
+      "song_raw": "E-Bow the Letter",
+      "artist_normalized": "R.E.M.",
+      "song_normalized": "E‐Bow the Letter",
+      "musicbrainz_id": "5f63ab16-2c39-40cb-a161-45bea1a8c912",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 14,
+      "artist_raw": "Keith Sweat feat. Kut Klose",
+      "song_raw": "Twisted",
+      "artist_normalized": "Keith Sweat Feat. Kut Klose",
+      "song_normalized": "Twisted",
+      "musicbrainz_id": "5ab38490-c1b6-4726-a35d-5b0aa17372d4",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 15,
+      "artist_raw": "Rage Against the Machine",
+      "song_raw": "People of the Sun",
+      "artist_normalized": "Rage Against the Machine",
+      "song_normalized": "People of the Sun",
+      "musicbrainz_id": "4df1baca-6bcd-4340-9eef-0b913b4bc3cb",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 16,
+      "artist_raw": "Tom Petty and the Heartbreakers",
+      "song_raw": "Walls (Circus) (She's the One Soundtrack)",
+      "artist_normalized": "Tom Petty and the Heartbreakers",
+      "song_normalized": "Walls (Circus) (She's the One Soundtrack)",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 17,
+      "artist_raw": "The Wallflowers",
+      "song_raw": "6th Avenue Heartache",
+      "artist_normalized": "The Wallflowers",
+      "song_normalized": "6th Avenue Heartache",
+      "musicbrainz_id": "70c0766a-0a68-4ee5-82d6-e8cbc707fda4",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 18,
+      "artist_raw": "Quad City DJ's",
+      "song_raw": "C'mon N' Ride It (The Train)",
+      "artist_normalized": "Quad City DJ’s",
+      "song_normalized": "C'Mon 'n Ride It (The Train)",
+      "musicbrainz_id": "2af055b9-d201-4dcb-b98a-71c92d6c8e85",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "Sublime",
+      "song_raw": "What I Got",
+      "artist_normalized": "Sublime",
+      "song_normalized": "What I Got",
+      "musicbrainz_id": "2723227e-76e7-4c09-a1ea-530f9823c038",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "566e181578521db3",
+    "entry": {
+      "rank": 20,
+      "artist_raw": "Alice in Chains",
+      "song_raw": "Over Now",
+      "artist_normalized": "Alice in Chains",
+      "song_normalized": "Over Now",
+      "musicbrainz_id": "8b5884cc-238a-472f-994c-8cec3499384a",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "unresolved_musicbrainz",
+    "broadcast_id": "d301fd7a2cc571c8",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "New Kids on the Block",
+      "song_raw": "unknown (VJ says 'Guess who it is' but never names the song on air)",
+      "artist_normalized": "New Kids on the Block",
+      "song_normalized": "unknown (VJ says 'Guess who it is' but never names the song on air)",
+      "musicbrainz_id": null,
+      "match_score": null,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "source_url": "https://www.youtube.com/watch?v=Og_1g8QnjLY&t=526s",
+      "source_timestamp": "00:08:46"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "e3fda164af5338c4",
+    "entry": {
+      "rank": 13,
+      "artist_raw": "All-4-One",
+      "song_raw": "I Swear",
+      "artist_normalized": "All‐4‐One",
+      "song_normalized": "I Swear",
+      "musicbrainz_id": "07d72d39-e6d5-4154-9505-da790657dad7",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.64,
+      "source_url": "https://www.youtube.com/watch?v=Sln5h7-UHl4&t=287s",
+      "source_timestamp": "00:04:47"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "e3fda164af5338c4",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "John Mellencamp and Me'Shell Ndegéocello",
+      "song_raw": "Wild Night",
+      "artist_normalized": "John Mellencamp & Me’Shell NdegéOcello",
+      "song_normalized": "Wild Night",
+      "musicbrainz_id": "6cea6a83-eca8-466d-9c67-c77f7af3dd62",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.45,
+      "source_url": "https://www.youtube.com/watch?v=Sln5h7-UHl4&t=58s",
+      "source_timestamp": "00:00:58"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Chumbawamba",
+      "song_raw": "Tubthumping",
+      "artist_normalized": "Chumbawamba",
+      "song_normalized": "Tubthumping",
+      "musicbrainz_id": "492c08d3-36ec-4092-993f-cc08ccd9099b",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 2,
+      "artist_raw": "Usher",
+      "song_raw": "You Make Me Wanna...",
+      "artist_normalized": "Usher",
+      "song_normalized": "You Make Me Wanna…",
+      "musicbrainz_id": "28b55838-b327-4462-99c8-c97f00f623b3",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 3,
+      "artist_raw": "Mariah Carey",
+      "song_raw": "Butterfly",
+      "artist_normalized": "Mariah Carey",
+      "song_normalized": "Butterfly",
+      "musicbrainz_id": "fae9a04c-0522-4553-8f71-49ef6a8107af",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 4,
+      "artist_raw": "Oasis",
+      "song_raw": "Don't Go Away",
+      "artist_normalized": "Oasis",
+      "song_normalized": "Don’t Go Away",
+      "musicbrainz_id": "aa2882c8-2e40-4ede-bc03-64ce9ac87c39",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 5,
+      "artist_raw": "LL Cool J",
+      "song_raw": "Phenomenon",
+      "artist_normalized": "LL Cool J",
+      "song_normalized": "Phenomenon",
+      "musicbrainz_id": "db8c137c-da67-45ec-8919-ec9a81e71727",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 8,
+      "artist_raw": "The Verve",
+      "song_raw": "Bitter Sweet Symphony",
+      "artist_normalized": "The Verve",
+      "song_normalized": "Bitter Sweet Symphony",
+      "musicbrainz_id": "8b6d9029-1990-4660-bd57-24b5bc0fb626",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 9,
+      "artist_raw": "Robyn",
+      "song_raw": "Show Me Love",
+      "artist_normalized": "Robyn",
+      "song_normalized": "Show Me Love",
+      "musicbrainz_id": "f82409d1-52b0-4597-b08f-e3b4b39b5c66",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 10,
+      "artist_raw": "Salt N' Pepa",
+      "song_raw": "R U Ready",
+      "artist_normalized": "Salt‐N‐Pepa",
+      "song_normalized": "R U Ready",
+      "musicbrainz_id": "61c43056-387b-4dcc-9cf6-f1eb0f415d0c",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 11,
+      "artist_raw": "Radiohead",
+      "song_raw": "Karma Police",
+      "artist_normalized": "Radiohead",
+      "song_normalized": "Karma Police",
+      "musicbrainz_id": "433ec987-4a51-44d0-a01d-9a3e0aee107c",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 12,
+      "artist_raw": "Spice Girls",
+      "song_raw": "Spice Up Your Life",
+      "artist_normalized": "Spice Girls",
+      "song_normalized": "Spice Up Your Life",
+      "musicbrainz_id": "434dd212-de66-4061-b6a1-67ac1a1083cb",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 13,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "4 Seasons Of Loneliness",
+      "artist_normalized": "Boyz II Men",
+      "song_normalized": "4 Seasons of Loneliness",
+      "musicbrainz_id": "d2a7bf56-b783-4de8-82ef-604566f5dbf4",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 14,
+      "artist_raw": "The Wallflowers",
+      "song_raw": "Three Marlenas",
+      "artist_normalized": "The Wallflowers",
+      "song_normalized": "Three Marlenas",
+      "musicbrainz_id": "9e7d7e99-6fce-430c-a0a3-2ad658716389",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 15,
+      "artist_raw": "Allure Feat. 112",
+      "song_raw": "All Cried Out",
+      "artist_normalized": "Allure feat. 112",
+      "song_normalized": "All Cried Out",
+      "musicbrainz_id": "237b2739-751e-40a8-ae53-06adc67c96cf",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 16,
+      "artist_raw": "Everclear",
+      "song_raw": "Everything To Everyone",
+      "artist_normalized": "Everclear",
+      "song_normalized": "Everything to Everyone",
+      "musicbrainz_id": "26362792-deba-4729-92e5-2fbe285024dc",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 17,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Pink",
+      "artist_normalized": "Aerosmith",
+      "song_normalized": "Pink",
+      "musicbrainz_id": "dc2aef2f-fe23-4ad6-a6e3-44f5b81b096c",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 18,
+      "artist_raw": "Smash Mouth",
+      "song_raw": "Walkin' On The Sun",
+      "artist_normalized": "Smash Mouth",
+      "song_normalized": "Walkin’ on the Sun",
+      "musicbrainz_id": "65cedc54-6aea-4af1-9f3a-9f83f06bcb48",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 19,
+      "artist_raw": "Boyz II Men",
+      "song_raw": "A Song For Mama",
+      "artist_normalized": "Boyz II Men",
+      "song_normalized": "A Song for Mama",
+      "musicbrainz_id": "fcdc70bc-4c04-4824-852f-517771fef3ff",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "0b7b6593c28fc2e7",
+    "entry": {
+      "rank": 20,
+      "artist_raw": "Bush",
+      "song_raw": "Mouth",
+      "artist_normalized": "Bush",
+      "song_normalized": "Mouth",
+      "musicbrainz_id": "09fde0a5-8825-4286-8d06-b4db29b05dd0",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=U3rqpQLGbyk",
+      "source_timestamp": null
+    }
+  },
+  {
+    "reason": "low_confidence",
     "broadcast_id": "252a2eeb2e7477e1",
     "entry": {
       "rank": 7,
@@ -105,6 +1482,76 @@
   },
   {
     "reason": "low_confidence",
+    "broadcast_id": "4da6047cbc34de67",
+    "entry": {
+      "rank": 1,
+      "artist_raw": "Sinead O'Connor",
+      "song_raw": "Nothing Compares 2 U",
+      "artist_normalized": "Sinéad O’Connor",
+      "song_normalized": "Nothing Compares 2 U",
+      "musicbrainz_id": "28274912-90dc-450b-8879-99671821964b",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=jEnrdiqynd0&t=1008s",
+      "source_timestamp": "00:16:48"
+    }
+  },
+  {
+    "reason": "low_confidence",
+    "broadcast_id": "4da6047cbc34de67",
+    "entry": {
+      "rank": 6,
+      "artist_raw": "Madonna",
+      "song_raw": "Vogue",
+      "artist_normalized": "Madonna",
+      "song_normalized": "Vogue",
+      "musicbrainz_id": "e70099cd-8b6f-4021-9303-4f5415c4a4aa",
+      "match_score": 100.0,
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "source_url": "https://www.youtube.com/watch?v=jEnrdiqynd0&t=148s",
+      "source_timestamp": "00:02:28"
+    }
+  },
+  {
+    "reason": "duplicate_song",
+    "broadcast_id": "4da6047cbc34de67",
+    "ranks": [
+      14,
+      17
+    ],
+    "candidates": [
+      {
+        "rank": 14,
+        "artist_raw": "Tommy Page",
+        "song_raw": "I'll Be Your Everything",
+        "artist_normalized": "Tommy Page",
+        "song_normalized": "I’ll Be Your Everything",
+        "musicbrainz_id": "1a67fb0c-9ed1-4907-9d19-e984761a04b1",
+        "match_score": 100.0,
+        "extraction_method": "chyron_vlm",
+        "confidence": 0.92,
+        "source_url": "https://www.youtube.com/watch?v=efXrEZgFPG4&t=436s",
+        "source_timestamp": "00:07:16"
+      },
+      {
+        "rank": 17,
+        "artist_raw": "Tommy Page",
+        "song_raw": "I'll Be Your Everything",
+        "artist_normalized": "Tommy Page",
+        "song_normalized": "I’ll Be Your Everything",
+        "musicbrainz_id": "1a67fb0c-9ed1-4907-9d19-e984761a04b1",
+        "match_score": 100.0,
+        "extraction_method": "hybrid",
+        "confidence": 1.0,
+        "source_url": "https://www.youtube.com/watch?v=efXrEZgFPG4&t=434s",
+        "source_timestamp": "00:07:14"
+      }
+    ]
+  },
+  {
+    "reason": "low_confidence",
     "broadcast_id": "00cc33dd2afc73aa",
     "entry": {
       "rank": 10,
@@ -155,20 +1602,20 @@
     }
   },
   {
-    "reason": "unresolved_musicbrainz",
-    "broadcast_id": "e2e82a936ff81559",
+    "reason": "low_confidence",
+    "broadcast_id": "c14fef273b8f280b",
     "entry": {
-      "rank": 19,
-      "artist_raw": "April Wine",
-      "song_raw": "This Could Be the Right One",
-      "artist_normalized": "April Wine",
-      "song_normalized": "This Could Be the Right One",
-      "musicbrainz_id": null,
-      "match_score": null,
+      "rank": 6,
+      "artist_raw": "Cyndi Lauper",
+      "song_raw": "Time After Time",
+      "artist_normalized": "Cyndi Lauper",
+      "song_normalized": "Time After Time",
+      "musicbrainz_id": "bcf6170c-8d13-4f0b-aa2f-486c8d5b42aa",
+      "match_score": 100.0,
       "extraction_method": "audio_transcript",
-      "confidence": 0.97,
-      "source_url": "https://www.youtube.com/watch?v=q6LWeVkzTTA&t=78s",
-      "source_timestamp": "00:01:18"
+      "confidence": 0.527,
+      "source_url": "https://www.youtube.com/watch?v=nJEGcmVJTgQ&t=283s",
+      "source_timestamp": "00:04:43"
     }
   }
 ]

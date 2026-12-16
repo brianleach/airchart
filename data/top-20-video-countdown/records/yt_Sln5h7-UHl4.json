@@ -1,0 +1,207 @@
+{
+  "source_id": "yt:Sln5h7-UHl4",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=Sln5h7-UHl4",
+  "region": "US",
+  "air_date": "1994",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "John Sencio",
+  "source_timestamp_start": 21.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Aerosmith",
+      "song_raw": "Crazy",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 717.0,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "Madonna",
+      "song_raw": "I'll Remember",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.85,
+      "t": 671.0,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "Janet Jackson",
+      "song_raw": "Anytime, Anyplace",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 666.0,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Collective Soul",
+      "song_raw": "Shine",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 605.0,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "Warren G and Nate Dogg",
+      "song_raw": "Regulate",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 600.0,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Toni Braxton",
+      "song_raw": "You Mean the World to Me",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 525.0,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Snoop Doggy Dogg",
+      "song_raw": "Doggy Dogg World",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.8,
+      "t": 485.0,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Mariah Carey",
+      "song_raw": "Anytime You Need a Friend",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 462.0,
+      "alternatives": []
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Green Day",
+      "song_raw": "Longview",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 407.0,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Ace of Base",
+      "song_raw": "Don't Turn Around",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 395.0,
+      "alternatives": []
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Counting Crows",
+      "song_raw": "Around Here",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 376.0,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Domino",
+      "song_raw": "Sweet Potato Pie",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "t": 320.0,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "All-4-One",
+      "song_raw": "I Swear",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.64,
+      "t": 287.0,
+      "alternatives": [
+        {
+          "artist": "All For One",
+          "song": "I Swear",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Pink Floyd",
+      "song_raw": "Take It Back",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.9,
+      "t": 282.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Stone Temple Pilots",
+      "song_raw": "Vasoline",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 183.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Coolio",
+      "song_raw": "Fantastic Voyage",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "t": 178.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Candlebox",
+      "song_raw": "Far Behind",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.97,
+      "t": 115.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Big Mountain",
+      "song_raw": "Baby I Love Your Way",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.95,
+      "t": 96.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "John Mellencamp and Me'Shell Ndegéocello",
+      "song_raw": "Wild Night",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.45,
+      "t": 58.0,
+      "alternatives": [
+        {
+          "artist": "John Mellencamp & Michelle Ndegeocello",
+          "song": "Wild Knight",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Beastie Boys",
+      "song_raw": "Sabotage",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.98,
+      "t": 44.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

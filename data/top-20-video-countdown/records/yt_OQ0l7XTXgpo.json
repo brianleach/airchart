@@ -1,0 +1,207 @@
+{
+  "source_id": "yt:OQ0l7XTXgpo",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=OQ0l7XTXgpo",
+  "region": "US",
+  "air_date": "1996-09-14",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Daisy Fuentes",
+  "source_timestamp_start": 0.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 1,
+      "artist_raw": "Nas",
+      "song_raw": "If I Ruled the World (Imagine That) (feat. Lauryn Hill)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 2,
+      "artist_raw": "311",
+      "song_raw": "Down",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 3,
+      "artist_raw": "The Fugees",
+      "song_raw": "Ready or Not",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 4,
+      "artist_raw": "Soundgarden",
+      "song_raw": "Burden in My Hand",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 5,
+      "artist_raw": "LL Cool J feat. Total",
+      "song_raw": "Loungin'",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 6,
+      "artist_raw": "Metallica",
+      "song_raw": "Hero of the Day",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 7,
+      "artist_raw": "Beck",
+      "song_raw": "Where It's At",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 8,
+      "artist_raw": "Dave Matthews Band",
+      "song_raw": "So Much To Say",
+      "extraction_method": "hybrid",
+      "confidence": 0.944,
+      "t": 78.0,
+      "alternatives": [
+        {
+          "artist": "Salt-N-Pepa (heard as \"S&P's band\")",
+          "song": "\"So Much to Say\" (as heard; likely garbled)",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "artist_raw": "Butthole Surfers",
+      "song_raw": "Pepper",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 10,
+      "artist_raw": "Salt N' Pepa",
+      "song_raw": "Champagne (Bulletproof Soundtrack)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.294,
+      "t": 63.0,
+      "alternatives": [
+        {
+          "artist": "Salt-N-Pepa",
+          "song": "\"Champagne\" (as heard; likely garbled — could be another Salt-N-Pepa title such as \"Expression\")",
+          "support": 1
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "artist_raw": "Oasis",
+      "song_raw": "Don't Look Back in Anger",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 12,
+      "artist_raw": "Eric Clapton",
+      "song_raw": "Change the World (Phenomenon Soundtrack)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 13,
+      "artist_raw": "R.E.M.",
+      "song_raw": "E-Bow the Letter",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 14,
+      "artist_raw": "Keith Sweat feat. Kut Klose",
+      "song_raw": "Twisted",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Rage Against the Machine",
+      "song_raw": "People of the Sun",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Tom Petty and the Heartbreakers",
+      "song_raw": "Walls (Circus) (She's the One Soundtrack)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "The Wallflowers",
+      "song_raw": "6th Avenue Heartache",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Quad City DJ's",
+      "song_raw": "C'mon N' Ride It (The Train)",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Sublime",
+      "song_raw": "What I Got",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Alice in Chains",
+      "song_raw": "Over Now",
+      "extraction_method": "audio_transcript",
+      "confidence": 0.5,
+      "t": null,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}

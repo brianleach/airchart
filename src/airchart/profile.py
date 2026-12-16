@@ -24,6 +24,7 @@ class Profile:
     last_year: int
     regions: dict[str, str]
     region_hints: dict[str, re.Pattern]
+    hints_in_title_only: bool
     default_region: str
     late_region: tuple[int, str] | None
     expected_ranks: int
@@ -58,6 +59,7 @@ def load(slug: str) -> Profile:
         last_year=raw["years"][1],
         regions=dict(raw["regions"]["names"]),
         region_hints={r: re.compile(p, re.I) for r, p in raw["regions"].get("hints", {}).items()},
+        hints_in_title_only=raw["regions"].get("hints_scope") == "title",
         default_region=raw["regions"]["default"],
         late_region=(late["year"], late["region"]) if late else None,
         expected_ranks=raw["ranks"]["expected"],

@@ -16,7 +16,9 @@ user_agent = "Airchart/0.1 (archival research script)"
 # below admits them, and triage is told to report the region so they are not merged with the US chart.
 names = { US = "MTV US", JP = "MTV Japan", EU = "MTV Europe" }
 default = "US"
-hints = { JP = '\bmtv\s+japan\b|日本|年', EU = '\bmtv\s+europe\b' }
+# Only the title: many uploads list a US air date in the title and an MTV Europe repeat in the description.
+hints_scope = "title"
+hints = { US = '\(US\)', JP = '\bmtv\s+japan\b|日本|年', EU = '\bmtv\s+europe\b' }
 
 [ranks]
 expected = 20   # a full countdown

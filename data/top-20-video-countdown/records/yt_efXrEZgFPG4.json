@@ -1,0 +1,78 @@
+{
+  "source_id": "yt:efXrEZgFPG4",
+  "source_type": "youtube",
+  "source_url": "https://www.youtube.com/watch?v=efXrEZgFPG4",
+  "region": "US",
+  "air_date": "1990-04-21",
+  "date_confidence": "inferred_from_title",
+  "date_conflicts": [],
+  "vj": "Robert Rusler",
+  "source_timestamp_start": 52.0,
+  "segment_kind": "partial_countdown",
+  "entries": [
+    {
+      "rank": 14,
+      "artist_raw": "Tommy Page",
+      "song_raw": "I'll Be Your Everything",
+      "extraction_method": "chyron_vlm",
+      "confidence": 0.92,
+      "t": 436.0,
+      "alternatives": []
+    },
+    {
+      "rank": 15,
+      "artist_raw": "Wilson Phillips",
+      "song_raw": "Hold On",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 768.0,
+      "alternatives": []
+    },
+    {
+      "rank": 16,
+      "artist_raw": "Fleetwood Mac",
+      "song_raw": "Save Me",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 666.0,
+      "alternatives": []
+    },
+    {
+      "rank": 17,
+      "artist_raw": "Tommy Page",
+      "song_raw": "I'll Be Your Everything",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 434.0,
+      "alternatives": []
+    },
+    {
+      "rank": 18,
+      "artist_raw": "Calloway",
+      "song_raw": "I Wanna Be Rich",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 345.0,
+      "alternatives": []
+    },
+    {
+      "rank": 19,
+      "artist_raw": "Adam Ant",
+      "song_raw": "Room At The Top",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 101.0,
+      "alternatives": []
+    },
+    {
+      "rank": 20,
+      "artist_raw": "Jude Cole",
+      "song_raw": "Baby It's Tonight",
+      "extraction_method": "hybrid",
+      "confidence": 1.0,
+      "t": 52.0,
+      "alternatives": []
+    }
+  ],
+  "notes": []
+}
